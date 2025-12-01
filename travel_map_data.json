@@ -1,0 +1,5223 @@
+{
+  "total_photos": 1477,
+  "clusters": 170,
+  "cluster_data": [
+    {
+      "lat": 46.7,
+      "lon": 7.9,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "71CA6423-9D17-4A99-938F-16473935B2D6",
+          "filename": "71CA6423-9D17-4A99-938F-16473935B2D6.jpeg",
+          "lat": 46.68519666666667,
+          "lon": 7.8552800000000005
+        }
+      ],
+      "place_name": "Lake Brienz"
+    },
+    {
+      "lat": 47.3,
+      "lon": 11.6,
+      "count": 15,
+      "photos": [
+        {
+          "uuid": "A1CFC027-6313-4733-9F1B-67CEFBE1BE46",
+          "filename": "A1CFC027-6313-4733-9F1B-67CEFBE1BE46.jpeg",
+          "lat": 47.29455333333333,
+          "lon": 11.600555
+        },
+        {
+          "uuid": "093C8D48-43A7-4746-8E40-C3020306851B",
+          "filename": "093C8D48-43A7-4746-8E40-C3020306851B.jpeg",
+          "lat": 47.294955,
+          "lon": 11.600891666666667
+        },
+        {
+          "uuid": "73EB8988-00D9-4F33-BAFA-3C3CBE65176A",
+          "filename": "73EB8988-00D9-4F33-BAFA-3C3CBE65176A.jpeg",
+          "lat": 47.294286666666665,
+          "lon": 11.600645
+        },
+        {
+          "uuid": "A24E3C79-3BD4-470B-AE89-6525BB0191FA",
+          "filename": "A24E3C79-3BD4-470B-AE89-6525BB0191FA.jpeg",
+          "lat": 47.29343333333333,
+          "lon": 11.600213333333333
+        },
+        {
+          "uuid": "923DAE43-A245-470C-B7A8-378811C7E78B",
+          "filename": "923DAE43-A245-470C-B7A8-378811C7E78B.jpeg",
+          "lat": 47.294108333333334,
+          "lon": 11.600471666666667
+        },
+        {
+          "uuid": "1990A6B6-C413-4CDE-9939-6B6344EEBC97",
+          "filename": "1990A6B6-C413-4CDE-9939-6B6344EEBC97.jpeg",
+          "lat": 47.294133333333335,
+          "lon": 11.60145
+        },
+        {
+          "uuid": "87B0255B-F8C1-493B-AE34-FB7BF10C71BA",
+          "filename": "87B0255B-F8C1-493B-AE34-FB7BF10C71BA.jpeg",
+          "lat": 47.29358333333333,
+          "lon": 11.6005
+        },
+        {
+          "uuid": "7D329A00-81C9-4B07-B017-2886B4284C84",
+          "filename": "7D329A00-81C9-4B07-B017-2886B4284C84.jpeg",
+          "lat": 47.293396666666666,
+          "lon": 11.600241666666667
+        },
+        {
+          "uuid": "14751A8E-82CD-4C08-B114-C93C559075D5",
+          "filename": "14751A8E-82CD-4C08-B114-C93C559075D5.jpeg",
+          "lat": 47.294133333333335,
+          "lon": 11.60145
+        },
+        {
+          "uuid": "D2431577-B20C-4D79-9B4E-05EF9316009A",
+          "filename": "D2431577-B20C-4D79-9B4E-05EF9316009A.jpeg",
+          "lat": 47.294113333333335,
+          "lon": 11.600438333333333
+        }
+      ],
+      "place_name": "Fritzens"
+    },
+    {
+      "lat": 45.4,
+      "lon": 11.0,
+      "count": 9,
+      "photos": [
+        {
+          "uuid": "1354415C-397E-4ADF-A3EF-9B7493368554",
+          "filename": "1354415C-397E-4ADF-A3EF-9B7493368554.jpeg",
+          "lat": 45.44054666666667,
+          "lon": 10.987296666666667
+        },
+        {
+          "uuid": "2FC03B2F-7FEA-4407-9A96-B178C62E911E",
+          "filename": "2FC03B2F-7FEA-4407-9A96-B178C62E911E.jpeg",
+          "lat": 45.44027,
+          "lon": 10.999721666666666
+        },
+        {
+          "uuid": "2E184BAC-A811-4C18-B3C4-8E81B6CAFFAB",
+          "filename": "2E184BAC-A811-4C18-B3C4-8E81B6CAFFAB.jpeg",
+          "lat": 45.440108333333335,
+          "lon": 10.98732
+        },
+        {
+          "uuid": "AA5E7F23-4063-4F7D-A272-ABCD1356322C",
+          "filename": "AA5E7F23-4063-4F7D-A272-ABCD1356322C.jpeg",
+          "lat": 45.44027,
+          "lon": 10.999721666666666
+        },
+        {
+          "uuid": "C01A2897-1461-44FF-A9E1-10DDD0CC2768",
+          "filename": "C01A2897-1461-44FF-A9E1-10DDD0CC2768.jpeg",
+          "lat": 45.440288333333335,
+          "lon": 10.999716666666666
+        },
+        {
+          "uuid": "B8EF882E-9C55-47F6-BDB5-04A6295C7302",
+          "filename": "B8EF882E-9C55-47F6-BDB5-04A6295C7302.jpeg",
+          "lat": 45.437595,
+          "lon": 10.99132
+        },
+        {
+          "uuid": "FB4BE9EF-E3EB-4A7C-8FA4-CF06263C9FEF",
+          "filename": "FB4BE9EF-E3EB-4A7C-8FA4-CF06263C9FEF.jpeg",
+          "lat": 45.438428333333334,
+          "lon": 10.993425
+        },
+        {
+          "uuid": "C3AA1AA1-837F-4899-BE2A-ABC5567CC9C9",
+          "filename": "C3AA1AA1-837F-4899-BE2A-ABC5567CC9C9.jpeg",
+          "lat": 45.43913666666667,
+          "lon": 10.989155
+        },
+        {
+          "uuid": "45699CE9-B454-4AEF-B752-1C55ADA76B6F",
+          "filename": "45699CE9-B454-4AEF-B752-1C55ADA76B6F.jpeg",
+          "lat": 45.44021166666667,
+          "lon": 10.987378333333334
+        }
+      ],
+      "place_name": "Verona"
+    },
+    {
+      "lat": 51.5,
+      "lon": -0.0,
+      "count": 85,
+      "photos": [
+        {
+          "uuid": "E82C2367-FB5E-4121-AF26-54666B410B6D",
+          "filename": "E82C2367-FB5E-4121-AF26-54666B410B6D.jpeg",
+          "lat": 51.49789666666667,
+          "lon": -0.021233333333333333
+        },
+        {
+          "uuid": "423476BF-4AC5-4F58-908F-EB04D4A496F0",
+          "filename": "423476BF-4AC5-4F58-908F-EB04D4A496F0.jpeg",
+          "lat": 51.49400833333333,
+          "lon": -0.01041945
+        },
+        {
+          "uuid": "517E733D-38EE-4FAA-9225-74B684769AE1",
+          "filename": "517E733D-38EE-4FAA-9225-74B684769AE1.jpeg",
+          "lat": 51.50442833333334,
+          "lon": -0.015391666666666666
+        },
+        {
+          "uuid": "4797AEF3-2DB7-41D5-B098-94893230AC42",
+          "filename": "4797AEF3-2DB7-41D5-B098-94893230AC42.jpeg",
+          "lat": 51.49812166666667,
+          "lon": -0.021622166666666668
+        },
+        {
+          "uuid": "2A98CDD1-E4B5-456D-874C-C066F571F247",
+          "filename": "2A98CDD1-E4B5-456D-874C-C066F571F247.jpeg",
+          "lat": 51.497953333333335,
+          "lon": -0.021247166666666664
+        },
+        {
+          "uuid": "8D09EDA6-55CF-4964-B3CC-D0D5864508EB",
+          "filename": "8D09EDA6-55CF-4964-B3CC-D0D5864508EB.jpeg",
+          "lat": 51.49809166666667,
+          "lon": -0.02183883333333333
+        },
+        {
+          "uuid": "72B1A5C4-6AE7-4A1E-B1B0-09721DB03550",
+          "filename": "72B1A5C4-6AE7-4A1E-B1B0-09721DB03550.jpeg",
+          "lat": 51.505925,
+          "lon": -0.0184945
+        },
+        {
+          "uuid": "6B2BDB65-2962-410A-88F9-500AD71A056D",
+          "filename": "6B2BDB65-2962-410A-88F9-500AD71A056D.jpeg",
+          "lat": 51.50477,
+          "lon": -0.016275
+        },
+        {
+          "uuid": "42E4AB11-947C-4FD4-BAD1-0A145D5EA796",
+          "filename": "42E4AB11-947C-4FD4-BAD1-0A145D5EA796.jpeg",
+          "lat": 51.498086666666666,
+          "lon": -0.021875
+        },
+        {
+          "uuid": "901E16FA-827F-4548-A17C-FC1E5B1A02FB",
+          "filename": "901E16FA-827F-4548-A17C-FC1E5B1A02FB.jpeg",
+          "lat": 51.50582833333333,
+          "lon": -0.018766666666666664
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 48.8,
+      "lon": 9.2,
+      "count": 16,
+      "photos": [
+        {
+          "uuid": "CBD6F9E9-5E53-4844-887A-E5FEC3235479",
+          "filename": "CBD6F9E9-5E53-4844-887A-E5FEC3235479.jpeg",
+          "lat": 48.806105,
+          "lon": 9.2069
+        },
+        {
+          "uuid": "240D0F62-C8FD-451E-8489-E0C348704EDE",
+          "filename": "240D0F62-C8FD-451E-8489-E0C348704EDE.jpeg",
+          "lat": 48.80459166666667,
+          "lon": 9.2085
+        },
+        {
+          "uuid": "78A1ABAF-0BFF-42EA-8806-F00501105DE3",
+          "filename": "78A1ABAF-0BFF-42EA-8806-F00501105DE3.jpeg",
+          "lat": 48.804658333333336,
+          "lon": 9.208478333333334
+        },
+        {
+          "uuid": "11E87083-A74D-485F-8FDA-990DAECB4FE4",
+          "filename": "11E87083-A74D-485F-8FDA-990DAECB4FE4.jpeg",
+          "lat": 48.808011666666665,
+          "lon": 9.23107
+        },
+        {
+          "uuid": "32B0B4DB-5670-4BD8-A297-5CE536832BE8",
+          "filename": "32B0B4DB-5670-4BD8-A297-5CE536832BE8.jpeg",
+          "lat": 48.806155,
+          "lon": 9.196836666666666
+        },
+        {
+          "uuid": "4BDDCE22-8C5C-4843-9621-BEF071046EE2",
+          "filename": "4BDDCE22-8C5C-4843-9621-BEF071046EE2.jpeg",
+          "lat": 48.8063,
+          "lon": 9.205841666666666
+        },
+        {
+          "uuid": "094F1A61-F853-4641-A811-55A3E008B340",
+          "filename": "094F1A61-F853-4641-A811-55A3E008B340.jpeg",
+          "lat": 48.80611666666667,
+          "lon": 9.196741666666666
+        },
+        {
+          "uuid": "577C5DEA-4E1E-4330-9AB5-28FC1C6B5252",
+          "filename": "577C5DEA-4E1E-4330-9AB5-28FC1C6B5252.jpeg",
+          "lat": 48.804325,
+          "lon": 9.204186666666667
+        },
+        {
+          "uuid": "A10EF0FD-77F3-4316-A3B5-D5772E301A46",
+          "filename": "A10EF0FD-77F3-4316-A3B5-D5772E301A46.jpeg",
+          "lat": 48.80460333333333,
+          "lon": 9.2085
+        },
+        {
+          "uuid": "84F8092A-E870-479E-989C-553C241FD57A",
+          "filename": "84F8092A-E870-479E-989C-553C241FD57A.jpeg",
+          "lat": 48.805996666666665,
+          "lon": 9.196855
+        }
+      ],
+      "place_name": "Stuttgart"
+    },
+    {
+      "lat": 54.0,
+      "lon": -2.8,
+      "count": 48,
+      "photos": [
+        {
+          "uuid": "59BD0191-7A76-4DAF-8DC5-1E5141FA59FD",
+          "filename": "59BD0191-7A76-4DAF-8DC5-1E5141FA59FD.jpeg",
+          "lat": 54.0459445,
+          "lon": -2.7896466666666666
+        },
+        {
+          "uuid": "F4AEBD5C-52B8-4B6E-8A49-350013642929",
+          "filename": "F4AEBD5C-52B8-4B6E-8A49-350013642929.jpeg",
+          "lat": 54.00414721666667,
+          "lon": -2.7888133333333336
+        },
+        {
+          "uuid": "32BE0013-19FC-4A91-9375-DA667D9583E0",
+          "filename": "32BE0013-19FC-4A91-9375-DA667D9583E0.jpeg",
+          "lat": 54.04592783333333,
+          "lon": -2.789711666666667
+        },
+        {
+          "uuid": "C910D065-64AF-4F5F-B790-6273EEA461A1",
+          "filename": "C910D065-64AF-4F5F-B790-6273EEA461A1.jpeg",
+          "lat": 54.04600283333333,
+          "lon": -2.78967
+        },
+        {
+          "uuid": "CECA4322-EFC6-4F7F-A2E6-F06B3B25C773",
+          "filename": "CECA4322-EFC6-4F7F-A2E6-F06B3B25C773.jpeg",
+          "lat": 54.044722166666666,
+          "lon": -2.783145
+        },
+        {
+          "uuid": "2C2FBA48-89D4-4E2E-BA14-6E3B1C43FA37",
+          "filename": "2C2FBA48-89D4-4E2E-BA14-6E3B1C43FA37.jpeg",
+          "lat": 54.004075,
+          "lon": -2.7887283333333333
+        },
+        {
+          "uuid": "EF0A2222-B79D-4BE8-BADC-06A598CEA466",
+          "filename": "EF0A2222-B79D-4BE8-BADC-06A598CEA466.jpeg",
+          "lat": 54.0476195,
+          "lon": -2.8012366666666666
+        },
+        {
+          "uuid": "D5B6D726-9D51-4372-979C-DFB3BC15B69A",
+          "filename": "D5B6D726-9D51-4372-979C-DFB3BC15B69A.jpeg",
+          "lat": 54.00426945,
+          "lon": -2.7871883333333334
+        },
+        {
+          "uuid": "41DF3D9C-1BD5-4648-B1D6-75FD3DA3B713",
+          "filename": "41DF3D9C-1BD5-4648-B1D6-75FD3DA3B713.jpeg",
+          "lat": 54.01242778333334,
+          "lon": -2.7837966666666665
+        },
+        {
+          "uuid": "E6F4C824-9B3F-4993-98C7-4106B8DC6939",
+          "filename": "E6F4C824-9B3F-4993-98C7-4106B8DC6939.jpeg",
+          "lat": 54.012433333333334,
+          "lon": -2.783786666666667
+        }
+      ],
+      "place_name": "Lancaster"
+    },
+    {
+      "lat": 50.1,
+      "lon": 14.4,
+      "count": 14,
+      "photos": [
+        {
+          "uuid": "58E436EF-E88A-4CED-9FF3-A0B8B8C8B21C",
+          "filename": "58E436EF-E88A-4CED-9FF3-A0B8B8C8B21C.jpeg",
+          "lat": 50.0908445,
+          "lon": 14.400428333333334
+        },
+        {
+          "uuid": "7CA229AF-568B-4DBA-AFE0-24EF2F33ECF6",
+          "filename": "7CA229AF-568B-4DBA-AFE0-24EF2F33ECF6.jpeg",
+          "lat": 50.088863833333335,
+          "lon": 14.39793
+        },
+        {
+          "uuid": "E3B652EF-FCCA-4CAF-9DC8-BE6326748E02",
+          "filename": "E3B652EF-FCCA-4CAF-9DC8-BE6326748E02.jpeg",
+          "lat": 50.089102833333335,
+          "lon": 14.398645
+        },
+        {
+          "uuid": "64592463-63A1-4D83-AC42-C22C07DBDF68",
+          "filename": "64592463-63A1-4D83-AC42-C22C07DBDF68.jpeg",
+          "lat": 50.0889805,
+          "lon": 14.397955
+        },
+        {
+          "uuid": "6BC6868A-F698-42A5-8288-506C26C163E3",
+          "filename": "6BC6868A-F698-42A5-8288-506C26C163E3.jpeg",
+          "lat": 50.084075,
+          "lon": 14.417366666666666
+        },
+        {
+          "uuid": "7785E5AB-C325-4AB8-9FD3-2F146961841C",
+          "filename": "7785E5AB-C325-4AB8-9FD3-2F146961841C.jpeg",
+          "lat": 50.086025,
+          "lon": 14.406645
+        },
+        {
+          "uuid": "CCC5398E-3DB9-445A-94A2-240A40C2E687",
+          "filename": "CCC5398E-3DB9-445A-94A2-240A40C2E687.jpeg",
+          "lat": 50.08681383333333,
+          "lon": 14.408811666666667
+        },
+        {
+          "uuid": "A836638A-90BF-4FAA-A46C-0D455D193FA1",
+          "filename": "A836638A-90BF-4FAA-A46C-0D455D193FA1.jpeg",
+          "lat": 50.07571383333333,
+          "lon": 14.414291666666667
+        },
+        {
+          "uuid": "62EC1CA5-9909-43F3-8459-50909B51E9B1",
+          "filename": "62EC1CA5-9909-43F3-8459-50909B51E9B1.jpeg",
+          "lat": 50.0891445,
+          "lon": 14.39862
+        },
+        {
+          "uuid": "BA3A7F29-0F53-4420-A924-C4E2B8C66253",
+          "filename": "BA3A7F29-0F53-4420-A924-C4E2B8C66253.jpeg",
+          "lat": 50.087666666666664,
+          "lon": 14.421136666666667
+        }
+      ],
+      "place_name": "Capital City of Prague"
+    },
+    {
+      "lat": 48.1,
+      "lon": 11.6,
+      "count": 10,
+      "photos": [
+        {
+          "uuid": "2E5FBE49-3BAC-460A-85A0-C42708787EA4",
+          "filename": "2E5FBE49-3BAC-460A-85A0-C42708787EA4.jpeg",
+          "lat": 48.14533333333333,
+          "lon": 11.5865
+        },
+        {
+          "uuid": "90D13C11-5359-45BB-9AB7-6EDB7B29F325",
+          "filename": "90D13C11-5359-45BB-9AB7-6EDB7B29F325.jpeg",
+          "lat": 48.1365445,
+          "lon": 11.574541666666667
+        },
+        {
+          "uuid": "A169C35D-A1E0-42A8-8B40-CA0CE0A8517B",
+          "filename": "A169C35D-A1E0-42A8-8B40-CA0CE0A8517B.jpeg",
+          "lat": 48.13668883333333,
+          "lon": 11.575636666666666
+        },
+        {
+          "uuid": "43F8AB88-449F-4DB5-A549-387FCBD99D9F",
+          "filename": "43F8AB88-449F-4DB5-A549-387FCBD99D9F.jpeg",
+          "lat": 48.13675,
+          "lon": 11.575066666666666
+        },
+        {
+          "uuid": "A5070BD9-83D2-4C73-BA5E-CDEB5DD60250",
+          "filename": "A5070BD9-83D2-4C73-BA5E-CDEB5DD60250.jpeg",
+          "lat": 48.13603883333333,
+          "lon": 11.576338333333334
+        },
+        {
+          "uuid": "7CF49952-3C29-4139-9A67-87E76E2EF2DC",
+          "filename": "7CF49952-3C29-4139-9A67-87E76E2EF2DC.jpeg",
+          "lat": 48.13715,
+          "lon": 11.575688333333334
+        },
+        {
+          "uuid": "EDBCCFDF-D214-419F-918F-810998D608C0",
+          "filename": "EDBCCFDF-D214-419F-918F-810998D608C0.jpeg",
+          "lat": 48.13692783333333,
+          "lon": 11.576258333333334
+        },
+        {
+          "uuid": "913A0F3B-1B09-4721-B8BB-2ADEFD95EFC0",
+          "filename": "913A0F3B-1B09-4721-B8BB-2ADEFD95EFC0.jpeg",
+          "lat": 48.10669716666666,
+          "lon": 11.563836666666667
+        },
+        {
+          "uuid": "D7DA3A1C-30C1-42B1-856D-3443B109FAEB",
+          "filename": "D7DA3A1C-30C1-42B1-856D-3443B109FAEB.jpeg",
+          "lat": 48.109316666666665,
+          "lon": 11.56788
+        },
+        {
+          "uuid": "3C6E6986-8E79-47C8-AD6E-73A7FEDB91FB",
+          "filename": "3C6E6986-8E79-47C8-AD6E-73A7FEDB91FB.jpeg",
+          "lat": 48.1332555,
+          "lon": 11.576141666666667
+        }
+      ],
+      "place_name": "Munich"
+    },
+    {
+      "lat": 47.3,
+      "lon": 11.4,
+      "count": 18,
+      "photos": [
+        {
+          "uuid": "175DD9BE-BF50-43A4-A460-8AD8C70A3769",
+          "filename": "175DD9BE-BF50-43A4-A460-8AD8C70A3769.jpeg",
+          "lat": 47.265411666666665,
+          "lon": 11.394266666666667
+        },
+        {
+          "uuid": "58664EC2-38B9-4281-9064-BC330B939C68",
+          "filename": "58664EC2-38B9-4281-9064-BC330B939C68.jpeg",
+          "lat": 47.26572,
+          "lon": 11.393986666666667
+        },
+        {
+          "uuid": "6B7C9B64-DB49-4E5C-BA7F-0B2EE0D96A51",
+          "filename": "6B7C9B64-DB49-4E5C-BA7F-0B2EE0D96A51.jpeg",
+          "lat": 47.26701666666666,
+          "lon": 11.397708333333334
+        },
+        {
+          "uuid": "D8F15C2F-B442-4CFA-87E3-28BA852676E6",
+          "filename": "D8F15C2F-B442-4CFA-87E3-28BA852676E6.jpeg",
+          "lat": 47.26861666666667,
+          "lon": 11.393138333333333
+        },
+        {
+          "uuid": "02574FEB-F24D-4FD1-998A-190A47243A42",
+          "filename": "02574FEB-F24D-4FD1-998A-190A47243A42.jpeg",
+          "lat": 47.265361666666664,
+          "lon": 11.394175
+        },
+        {
+          "uuid": "0405C51D-897D-4775-929C-14533178D081",
+          "filename": "0405C51D-897D-4775-929C-14533178D081.jpeg",
+          "lat": 47.26259666666667,
+          "lon": 11.392461666666666
+        },
+        {
+          "uuid": "7EDC4FCF-2B62-4D2F-A066-F3DFC0479DF1",
+          "filename": "7EDC4FCF-2B62-4D2F-A066-F3DFC0479DF1.jpeg",
+          "lat": 47.28598,
+          "lon": 11.400013333333334
+        },
+        {
+          "uuid": "4D27C506-8827-4E87-B740-DE373E39B250",
+          "filename": "4D27C506-8827-4E87-B740-DE373E39B250.jpeg",
+          "lat": 47.275128333333335,
+          "lon": 11.397086666666667
+        },
+        {
+          "uuid": "29FF7476-7CA1-4A09-9B14-62F199F72F8A",
+          "filename": "29FF7476-7CA1-4A09-9B14-62F199F72F8A.jpeg",
+          "lat": 47.26329166666667,
+          "lon": 11.399911666666666
+        },
+        {
+          "uuid": "52B166F4-EDEC-406B-9BD6-E8CA88AF42F9",
+          "filename": "52B166F4-EDEC-406B-9BD6-E8CA88AF42F9.jpeg",
+          "lat": 47.256996666666666,
+          "lon": 11.400283333333334
+        }
+      ],
+      "place_name": "Innsbruck"
+    },
+    {
+      "lat": 45.4,
+      "lon": 12.3,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "0857D2FD-E18D-4795-845E-4F957FE26731",
+          "filename": "0857D2FD-E18D-4795-845E-4F957FE26731.jpeg",
+          "lat": 45.43353666666667,
+          "lon": 12.340528333333333
+        },
+        {
+          "uuid": "ECD81679-DA15-483F-8FFC-1B7622842769",
+          "filename": "ECD81679-DA15-483F-8FFC-1B7622842769.jpeg",
+          "lat": 45.437641666666664,
+          "lon": 12.335733333333334
+        },
+        {
+          "uuid": "5258DCD6-3A20-4D1C-916B-3215B5A44F3F",
+          "filename": "5258DCD6-3A20-4D1C-916B-3215B5A44F3F.jpeg",
+          "lat": 45.44203666666667,
+          "lon": 12.332821666666666
+        },
+        {
+          "uuid": "722CC822-6505-44A0-85A2-2AE8248D15CF",
+          "filename": "722CC822-6505-44A0-85A2-2AE8248D15CF.jpeg",
+          "lat": 45.438433333333336,
+          "lon": 12.337003333333334
+        },
+        {
+          "uuid": "0A0764F9-EEC8-469C-83F0-39824B9C64F2",
+          "filename": "0A0764F9-EEC8-469C-83F0-39824B9C64F2.jpeg",
+          "lat": 45.44349666666667,
+          "lon": 12.330236666666666
+        },
+        {
+          "uuid": "E9A6B850-8C91-4373-A039-3E8E269FCFB3",
+          "filename": "E9A6B850-8C91-4373-A039-3E8E269FCFB3.jpeg",
+          "lat": 45.44203666666667,
+          "lon": 12.332821666666666
+        }
+      ],
+      "place_name": "Venice"
+    },
+    {
+      "lat": 54.1,
+      "lon": -2.8,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "68CB663D-31C6-4F13-B33C-7033438AD91A",
+          "filename": "68CB663D-31C6-4F13-B33C-7033438AD91A.jpeg",
+          "lat": 54.0508695,
+          "lon": -2.7940216666666666
+        },
+        {
+          "uuid": "05EAFBC4-CFDC-4C5B-B7EF-547AE969BB33",
+          "filename": "05EAFBC4-CFDC-4C5B-B7EF-547AE969BB33.jpeg",
+          "lat": 54.05078616666667,
+          "lon": -2.7938333333333336
+        }
+      ],
+      "place_name": "Lancaster"
+    },
+    {
+      "lat": 47.6,
+      "lon": 13.0,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "D258B289-C266-4461-A3D2-1F68D4D143E3",
+          "filename": "D258B289-C266-4461-A3D2-1F68D4D143E3.jpeg",
+          "lat": 47.60977166666667,
+          "lon": 13.046108333333333
+        },
+        {
+          "uuid": "1431A23E-3860-4B8C-9A9F-0ED78D7A1847",
+          "filename": "1431A23E-3860-4B8C-9A9F-0ED78D7A1847.jpeg",
+          "lat": 47.55982,
+          "lon": 12.986671666666666
+        },
+        {
+          "uuid": "E5CAF7A0-6193-4EFE-9FA6-4931BD23AB9E",
+          "filename": "E5CAF7A0-6193-4EFE-9FA6-4931BD23AB9E.jpeg",
+          "lat": 47.611691666666665,
+          "lon": 13.0409805
+        },
+        {
+          "uuid": "A8A1CEA5-FF7A-4486-90C7-A92ABE56559C",
+          "filename": "A8A1CEA5-FF7A-4486-90C7-A92ABE56559C.jpeg",
+          "lat": 47.61008833333333,
+          "lon": 13.0451195
+        },
+        {
+          "uuid": "51E74794-39C0-4C59-9AB9-9472B0C5625A",
+          "filename": "51E74794-39C0-4C59-9AB9-9472B0C5625A.jpeg",
+          "lat": 47.610345,
+          "lon": 13.044211166666667
+        },
+        {
+          "uuid": "3ED3B095-FE08-4A70-9606-0ADA867BD19A",
+          "filename": "3ED3B095-FE08-4A70-9606-0ADA867BD19A.jpeg",
+          "lat": 47.56017166666667,
+          "lon": 12.987191666666666
+        }
+      ],
+      "place_name": "Sch\u00f6nau am K\u00f6nigssee"
+    },
+    {
+      "lat": 51.5,
+      "lon": -0.9,
+      "count": 144,
+      "photos": [
+        {
+          "uuid": "43FAE80E-9569-44E1-8941-8B95159F5798",
+          "filename": "43FAE80E-9569-44E1-8941-8B95159F5798.jpeg",
+          "lat": 51.45614666666667,
+          "lon": -0.8943533333333333
+        },
+        {
+          "uuid": "9E7B6B19-329C-43BD-8FE8-2FCF43B8640A",
+          "filename": "9E7B6B19-329C-43BD-8FE8-2FCF43B8640A.heic",
+          "lat": 51.45601666666666,
+          "lon": -0.8941083333333334
+        },
+        {
+          "uuid": "ED397269-F596-4ADE-9DA9-DC1692774127",
+          "filename": "ED397269-F596-4ADE-9DA9-DC1692774127.heic",
+          "lat": 51.456055,
+          "lon": -0.8941549999999999
+        },
+        {
+          "uuid": "2FCA5093-4E13-4428-9128-96B91A030A48",
+          "filename": "2FCA5093-4E13-4428-9128-96B91A030A48.heic",
+          "lat": 51.456086666666664,
+          "lon": -0.8941549999999999
+        },
+        {
+          "uuid": "06AF03A8-1CCC-4960-B6F9-74BE78D00EE3",
+          "filename": "06AF03A8-1CCC-4960-B6F9-74BE78D00EE3.heic",
+          "lat": 51.45610833333333,
+          "lon": -0.8941583333333334
+        },
+        {
+          "uuid": "19C06F58-6400-463D-9CB4-1ED957760126",
+          "filename": "19C06F58-6400-463D-9CB4-1ED957760126.heic",
+          "lat": 51.45606166666666,
+          "lon": -0.8941333333333333
+        },
+        {
+          "uuid": "0C533F95-2FC3-419D-BCB8-CD3F185BE21F",
+          "filename": "0C533F95-2FC3-419D-BCB8-CD3F185BE21F.heic",
+          "lat": 51.45610833333333,
+          "lon": -0.8941583333333334
+        },
+        {
+          "uuid": "78D36C76-2DA3-47A1-ACA1-D1F99306BA97",
+          "filename": "78D36C76-2DA3-47A1-ACA1-D1F99306BA97.heic",
+          "lat": 51.45606166666666,
+          "lon": -0.89418
+        },
+        {
+          "uuid": "D091BFE7-AFFE-4488-A2BA-2D41130C7B78",
+          "filename": "D091BFE7-AFFE-4488-A2BA-2D41130C7B78.heic",
+          "lat": 51.45607833333333,
+          "lon": -0.894175
+        },
+        {
+          "uuid": "D3AF109C-B624-4ED3-9166-E770C1340C1A",
+          "filename": "D3AF109C-B624-4ED3-9166-E770C1340C1A.heic",
+          "lat": 51.45594666666667,
+          "lon": -0.8941866666666667
+        }
+      ],
+      "place_name": "South Oxfordshire"
+    },
+    {
+      "lat": 48.9,
+      "lon": 2.3,
+      "count": 57,
+      "photos": [
+        {
+          "uuid": "221E0850-D74A-4A7B-948E-96A7538A8FDD",
+          "filename": "221E0850-D74A-4A7B-948E-96A7538A8FDD.jpeg",
+          "lat": 48.85663666666667,
+          "lon": 2.34115
+        },
+        {
+          "uuid": "4AF319F8-2070-4B73-858C-A19E152A317A",
+          "filename": "4AF319F8-2070-4B73-858C-A19E152A317A.jpeg",
+          "lat": 48.85816166666667,
+          "lon": 2.294791666666667
+        },
+        {
+          "uuid": "836A1AD5-F46A-4C69-87EA-34439E26970D",
+          "filename": "836A1AD5-F46A-4C69-87EA-34439E26970D.jpeg",
+          "lat": 48.858333333333334,
+          "lon": 2.29458
+        },
+        {
+          "uuid": "5803B135-D77A-443F-9FA5-814563415F57",
+          "filename": "5803B135-D77A-443F-9FA5-814563415F57.jpeg",
+          "lat": 48.85815,
+          "lon": 2.2940416666666668
+        },
+        {
+          "uuid": "1DF2FAAF-39D0-4CDF-96E0-EABD3C32BAE3",
+          "filename": "1DF2FAAF-39D0-4CDF-96E0-EABD3C32BAE3.jpeg",
+          "lat": 48.85323666666667,
+          "lon": 2.3495616666666668
+        },
+        {
+          "uuid": "986AADB9-12B1-49E7-9E60-EA0CF42E682C",
+          "filename": "986AADB9-12B1-49E7-9E60-EA0CF42E682C.jpeg",
+          "lat": 48.858246666666666,
+          "lon": 2.2942033333333334
+        },
+        {
+          "uuid": "C64B9F3F-AC88-46DE-862C-F1519FB54354",
+          "filename": "C64B9F3F-AC88-46DE-862C-F1519FB54354.jpeg",
+          "lat": 48.85343833333334,
+          "lon": 2.3485416666666667
+        },
+        {
+          "uuid": "0C6AB0FA-09AB-4C82-B75D-549298F205F0",
+          "filename": "0C6AB0FA-09AB-4C82-B75D-549298F205F0.jpeg",
+          "lat": 48.858628333333336,
+          "lon": 2.3407033333333334
+        },
+        {
+          "uuid": "C741E951-137E-48DA-9B6D-398757E4C044",
+          "filename": "C741E951-137E-48DA-9B6D-398757E4C044.jpeg",
+          "lat": 48.86238,
+          "lon": 2.3367133333333334
+        },
+        {
+          "uuid": "E7351C8C-3804-47D6-BE1F-E2A53E2DD9F6",
+          "filename": "E7351C8C-3804-47D6-BE1F-E2A53E2DD9F6.jpeg",
+          "lat": 48.85821166666667,
+          "lon": 2.2945283333333335
+        }
+      ],
+      "place_name": "Clichy"
+    },
+    {
+      "lat": 51.8,
+      "lon": -1.2,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "DC4AE685-9AD2-4A32-83F4-09B506809E23",
+          "filename": "DC4AE685-9AD2-4A32-83F4-09B506809E23.jpeg",
+          "lat": 51.82431166666667,
+          "lon": -1.2428883333333334
+        }
+      ],
+      "place_name": "Cherwell District"
+    },
+    {
+      "lat": 49.6,
+      "lon": 6.1,
+      "count": 24,
+      "photos": [
+        {
+          "uuid": "4E1FA962-070D-4706-9993-287EADA4FEE4",
+          "filename": "4E1FA962-070D-4706-9993-287EADA4FEE4.jpeg",
+          "lat": 49.61103333333333,
+          "lon": 6.133727833333333
+        },
+        {
+          "uuid": "2305FE81-491A-4B48-975E-3CFF7C324920",
+          "filename": "2305FE81-491A-4B48-975E-3CFF7C324920.jpeg",
+          "lat": 49.61125833333333,
+          "lon": 6.1292555
+        },
+        {
+          "uuid": "BA7A453D-A907-4151-87A7-3A787028E19C",
+          "filename": "BA7A453D-A907-4151-87A7-3A787028E19C.jpeg",
+          "lat": 49.61113,
+          "lon": 6.136538833333334
+        },
+        {
+          "uuid": "08698209-DE29-4E0F-BAB5-09B70B4B89FA",
+          "filename": "08698209-DE29-4E0F-BAB5-09B70B4B89FA.jpeg",
+          "lat": 49.61127166666667,
+          "lon": 6.133552833333333
+        },
+        {
+          "uuid": "7FEEED08-0A24-4443-BE20-FD4B4E5C0325",
+          "filename": "7FEEED08-0A24-4443-BE20-FD4B4E5C0325.jpeg",
+          "lat": 49.609786666666665,
+          "lon": 6.132641666666666
+        },
+        {
+          "uuid": "782530CD-7A74-4CE8-8702-276163A3F51D",
+          "filename": "782530CD-7A74-4CE8-8702-276163A3F51D.jpeg",
+          "lat": 49.61062166666667,
+          "lon": 6.1328388333333335
+        },
+        {
+          "uuid": "8EF0FF61-2A3E-49E6-9393-5BEB2BADBC54",
+          "filename": "8EF0FF61-2A3E-49E6-9393-5BEB2BADBC54.jpeg",
+          "lat": 49.61156166666667,
+          "lon": 6.135825
+        },
+        {
+          "uuid": "01DFC858-1DC2-40BB-B077-D7FE462C6263",
+          "filename": "01DFC858-1DC2-40BB-B077-D7FE462C6263.jpeg",
+          "lat": 49.61118333333334,
+          "lon": 6.136183333333333
+        },
+        {
+          "uuid": "C0711C81-8714-4251-9CB9-B3DD6A88502C",
+          "filename": "C0711C81-8714-4251-9CB9-B3DD6A88502C.jpeg",
+          "lat": 49.61128333333333,
+          "lon": 6.135666666666666
+        },
+        {
+          "uuid": "8F7A8584-2703-4C61-B16E-24D96FAF0D80",
+          "filename": "8F7A8584-2703-4C61-B16E-24D96FAF0D80.jpeg",
+          "lat": 49.60869666666667,
+          "lon": 6.135583333333333
+        }
+      ],
+      "place_name": "Luxembourg"
+    },
+    {
+      "lat": 47.5,
+      "lon": 19.1,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "F5D148F0-F6FE-47D4-927A-701D20DC67C1",
+          "filename": "F5D148F0-F6FE-47D4-927A-701D20DC67C1.jpeg",
+          "lat": 47.498628333333336,
+          "lon": 19.070191666666666
+        },
+        {
+          "uuid": "D4CAF4F7-310F-4C4B-9134-8934AD631623",
+          "filename": "D4CAF4F7-310F-4C4B-9134-8934AD631623.jpeg",
+          "lat": 47.50179166666667,
+          "lon": 19.050775
+        },
+        {
+          "uuid": "1B80C68C-C1C1-4C86-9A86-3E8999949BB3",
+          "filename": "1B80C68C-C1C1-4C86-9A86-3E8999949BB3.jpeg",
+          "lat": 47.498695,
+          "lon": 19.0702305
+        },
+        {
+          "uuid": "BFED6431-D810-4DEA-ADB6-ACCB389F6FAE",
+          "filename": "BFED6431-D810-4DEA-ADB6-ACCB389F6FAE.jpeg",
+          "lat": 47.500708333333336,
+          "lon": 19.052488833333335
+        }
+      ],
+      "place_name": "Budapest"
+    },
+    {
+      "lat": 54.2,
+      "lon": -2.8,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "E265227F-6048-45C4-A9DD-6473859297C3",
+          "filename": "E265227F-6048-45C4-A9DD-6473859297C3.jpeg",
+          "lat": 54.198805,
+          "lon": -2.8250166666666665
+        },
+        {
+          "uuid": "86C1CAAE-68E0-49E5-9BE3-F22C6EF3BBEA",
+          "filename": "86C1CAAE-68E0-49E5-9BE3-F22C6EF3BBEA.jpeg",
+          "lat": 54.198805,
+          "lon": -2.8250166666666665
+        }
+      ],
+      "place_name": "Westmorland and Furness"
+    },
+    {
+      "lat": 48.8,
+      "lon": 2.1,
+      "count": 17,
+      "photos": [
+        {
+          "uuid": "F7146053-7E98-4392-A918-5D1339C566C5",
+          "filename": "F7146053-7E98-4392-A918-5D1339C566C5.jpeg",
+          "lat": 48.805213333333334,
+          "lon": 2.1183916666666667
+        },
+        {
+          "uuid": "4BD41D0B-0D58-444A-8AA7-23AB83B4139E",
+          "filename": "4BD41D0B-0D58-444A-8AA7-23AB83B4139E.jpeg",
+          "lat": 48.805011666666665,
+          "lon": 2.1204638333333334
+        },
+        {
+          "uuid": "6DD71B8E-F7DF-410A-902F-206C6BAD4ECA",
+          "filename": "6DD71B8E-F7DF-410A-902F-206C6BAD4ECA.jpeg",
+          "lat": 48.803846666666665,
+          "lon": 2.1195555
+        },
+        {
+          "uuid": "7381A8E9-1A74-47B5-BB23-4894110C1E58",
+          "filename": "7381A8E9-1A74-47B5-BB23-4894110C1E58.jpeg",
+          "lat": 48.803405,
+          "lon": 2.1203695
+        },
+        {
+          "uuid": "BEF79E4F-9A3D-4DF2-A044-5CC236D2DC00",
+          "filename": "BEF79E4F-9A3D-4DF2-A044-5CC236D2DC00.jpeg",
+          "lat": 48.80528666666667,
+          "lon": 2.117958333333333
+        },
+        {
+          "uuid": "7329A029-9724-4234-BE38-EAD8FF98F290",
+          "filename": "7329A029-9724-4234-BE38-EAD8FF98F290.jpeg",
+          "lat": 48.80532,
+          "lon": 2.1215805
+        },
+        {
+          "uuid": "07950534-671D-4351-ADE3-B0EFAC8B2D73",
+          "filename": "07950534-671D-4351-ADE3-B0EFAC8B2D73.jpeg",
+          "lat": 48.805011666666665,
+          "lon": 2.1204638333333334
+        },
+        {
+          "uuid": "E8CA8AFB-999B-498B-A9F0-B1BBAF8C8332",
+          "filename": "E8CA8AFB-999B-498B-A9F0-B1BBAF8C8332.jpeg",
+          "lat": 48.805095,
+          "lon": 2.1184305
+        },
+        {
+          "uuid": "D4D1760D-F2BC-4236-9D1D-09751A97ADC3",
+          "filename": "D4D1760D-F2BC-4236-9D1D-09751A97ADC3.jpeg",
+          "lat": 48.805328333333335,
+          "lon": 2.1215888333333335
+        },
+        {
+          "uuid": "A5CF8246-CA32-4C47-8D05-EF2C4C4B278C",
+          "filename": "A5CF8246-CA32-4C47-8D05-EF2C4C4B278C.jpeg",
+          "lat": 48.804878333333335,
+          "lon": 2.119311166666667
+        }
+      ],
+      "place_name": "Versailles"
+    },
+    {
+      "lat": 54.0,
+      "lon": -1.5,
+      "count": 8,
+      "photos": [
+        {
+          "uuid": "A23C7FBB-7FA7-4CB5-AF94-763E3BD6EEEB",
+          "filename": "A23C7FBB-7FA7-4CB5-AF94-763E3BD6EEEB.jpeg",
+          "lat": 54.00730555,
+          "lon": -1.4699216666666666
+        },
+        {
+          "uuid": "1A95A8F7-E2A5-4EFA-9137-C133337E9117",
+          "filename": "1A95A8F7-E2A5-4EFA-9137-C133337E9117.jpeg",
+          "lat": 54.006152783333334,
+          "lon": -1.4699966666666666
+        },
+        {
+          "uuid": "393F3B29-2E73-41F1-A780-C296CED4800C",
+          "filename": "393F3B29-2E73-41F1-A780-C296CED4800C.jpeg",
+          "lat": 54.00715278333333,
+          "lon": -1.46948
+        },
+        {
+          "uuid": "B2DE4B50-331F-4C68-85DE-C3B5F731AE83",
+          "filename": "B2DE4B50-331F-4C68-85DE-C3B5F731AE83.jpeg",
+          "lat": 54.00728611666667,
+          "lon": -1.4699716666666667
+        },
+        {
+          "uuid": "F13ABE9A-4C2F-4B4F-A66E-538AD5BFCD7D",
+          "filename": "F13ABE9A-4C2F-4B4F-A66E-538AD5BFCD7D.jpeg",
+          "lat": 54.00740833333333,
+          "lon": -1.4687616666666665
+        },
+        {
+          "uuid": "550C7CFB-3853-4FB8-AF1E-750691EB0E26",
+          "filename": "550C7CFB-3853-4FB8-AF1E-750691EB0E26.jpeg",
+          "lat": 54.00754445,
+          "lon": -1.4670133333333333
+        },
+        {
+          "uuid": "DFE2892D-62C4-4046-A367-6F3F50F5145C",
+          "filename": "DFE2892D-62C4-4046-A367-6F3F50F5145C.jpeg",
+          "lat": 54.00731388333333,
+          "lon": -1.4698866666666666
+        },
+        {
+          "uuid": "493D4DD6-D327-4F3E-8467-800554CD421C",
+          "filename": "493D4DD6-D327-4F3E-8467-800554CD421C.jpeg",
+          "lat": 54.00736666666667,
+          "lon": -1.4694783333333334
+        }
+      ],
+      "place_name": "North Yorkshire"
+    },
+    {
+      "lat": 48.2,
+      "lon": 16.4,
+      "count": 16,
+      "photos": [
+        {
+          "uuid": "C6212850-9BAE-40C2-9634-A3CC14BF5A26",
+          "filename": "C6212850-9BAE-40C2-9634-A3CC14BF5A26.jpeg",
+          "lat": 48.20506666666667,
+          "lon": 16.3616
+        },
+        {
+          "uuid": "C362B98C-AED9-4E77-AC8C-A58DBF4C8AF4",
+          "filename": "C362B98C-AED9-4E77-AC8C-A58DBF4C8AF4.jpeg",
+          "lat": 48.20679166666667,
+          "lon": 16.364158333333332
+        },
+        {
+          "uuid": "CDDCC167-B3F5-4EAB-9E4B-7617B6F60875",
+          "filename": "CDDCC167-B3F5-4EAB-9E4B-7617B6F60875.jpeg",
+          "lat": 48.19885,
+          "lon": 16.371446666666667
+        },
+        {
+          "uuid": "7EB9CBCD-B982-4D86-A2E4-C0C6B2148A19",
+          "filename": "7EB9CBCD-B982-4D86-A2E4-C0C6B2148A19.jpeg",
+          "lat": 48.18956166666667,
+          "lon": 16.381246666666666
+        },
+        {
+          "uuid": "FDEA5269-579E-4DEE-AEBE-0E3774BE834A",
+          "filename": "FDEA5269-579E-4DEE-AEBE-0E3774BE834A.jpeg",
+          "lat": 48.192433333333334,
+          "lon": 16.380371666666665
+        },
+        {
+          "uuid": "F22F70E9-516F-4BB3-9BE7-CE22668A27D7",
+          "filename": "F22F70E9-516F-4BB3-9BE7-CE22668A27D7.jpeg",
+          "lat": 48.20762,
+          "lon": 16.366425
+        },
+        {
+          "uuid": "6B930165-F6E8-4163-ACBC-2897ADD3C339",
+          "filename": "6B930165-F6E8-4163-ACBC-2897ADD3C339.jpeg",
+          "lat": 48.19891666666667,
+          "lon": 16.370695
+        },
+        {
+          "uuid": "872B4C95-D15E-48D9-9980-D74CAAB29E60",
+          "filename": "872B4C95-D15E-48D9-9980-D74CAAB29E60.jpeg",
+          "lat": 48.20520833333333,
+          "lon": 16.366613333333333
+        },
+        {
+          "uuid": "076F9B59-07B1-44A9-9F84-08A125112672",
+          "filename": "076F9B59-07B1-44A9-9F84-08A125112672.jpeg",
+          "lat": 48.210163333333334,
+          "lon": 16.3656
+        },
+        {
+          "uuid": "3638F815-1704-4A65-A6BD-1759EB7B1781",
+          "filename": "3638F815-1704-4A65-A6BD-1759EB7B1781.jpeg",
+          "lat": 48.20267166666667,
+          "lon": 16.367833333333333
+        }
+      ],
+      "place_name": "Vienna"
+    },
+    {
+      "lat": 51.5,
+      "lon": -0.3,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "2C451AF6-A75F-49F1-8E86-119A54C8F968",
+          "filename": "2C451AF6-A75F-49F1-8E86-119A54C8F968.jpeg",
+          "lat": 51.455395,
+          "lon": -0.2661833333333333
+        },
+        {
+          "uuid": "0243295F-12C5-4364-B5E7-22FC427422BF",
+          "filename": "0243295F-12C5-4364-B5E7-22FC427422BF.jpeg",
+          "lat": 51.455395,
+          "lon": -0.2661833333333333
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 30.7,
+      "lon": 75.7,
+      "count": 13,
+      "photos": [
+        {
+          "uuid": "896A418B-12D8-4D94-BCCA-11A638149689",
+          "filename": "896A418B-12D8-4D94-BCCA-11A638149689.jpeg",
+          "lat": 30.748013333333333,
+          "lon": 75.70558833333334
+        },
+        {
+          "uuid": "0D4D7AB7-524E-4A7C-9D4B-E6C5BB5C1943",
+          "filename": "0D4D7AB7-524E-4A7C-9D4B-E6C5BB5C1943.jpeg",
+          "lat": 30.748013333333333,
+          "lon": 75.70558833333334
+        },
+        {
+          "uuid": "C4B34A8B-5650-4BEB-A234-9A72D24B1629",
+          "filename": "C4B34A8B-5650-4BEB-A234-9A72D24B1629.jpeg",
+          "lat": 30.748183333333333,
+          "lon": 75.70558
+        },
+        {
+          "uuid": "993DE7F4-39C8-43C4-8C86-3CC75C11575A",
+          "filename": "993DE7F4-39C8-43C4-8C86-3CC75C11575A.jpeg",
+          "lat": 30.748013333333333,
+          "lon": 75.70558833333334
+        },
+        {
+          "uuid": "41D2AF18-721D-4221-9C7E-73BF4A1A4131",
+          "filename": "41D2AF18-721D-4221-9C7E-73BF4A1A4131.heic",
+          "lat": 30.748008333333335,
+          "lon": 75.70541333333334
+        },
+        {
+          "uuid": "AA680C9C-28EC-4BAD-AB05-6265039A3CDE",
+          "filename": "AA680C9C-28EC-4BAD-AB05-6265039A3CDE.heic",
+          "lat": 30.748061666666665,
+          "lon": 75.70533833333333
+        },
+        {
+          "uuid": "D8993801-EDDD-4D00-B1DD-145FE964969C",
+          "filename": "D8993801-EDDD-4D00-B1DD-145FE964969C.heic",
+          "lat": 30.748061666666665,
+          "lon": 75.70539166666667
+        },
+        {
+          "uuid": "24CEB778-2708-4D66-9977-79892965D41A",
+          "filename": "24CEB778-2708-4D66-9977-79892965D41A.heic",
+          "lat": 30.748036666666668,
+          "lon": 75.705405
+        },
+        {
+          "uuid": "C00FC00D-656F-4267-87C3-56630AB4E5E8",
+          "filename": "C00FC00D-656F-4267-87C3-56630AB4E5E8.heic",
+          "lat": 30.748153333333335,
+          "lon": 75.70541333333334
+        },
+        {
+          "uuid": "A5E82BB8-18D4-43C1-A66D-C6FC58EE9240",
+          "filename": "A5E82BB8-18D4-43C1-A66D-C6FC58EE9240.mov",
+          "lat": 30.7481,
+          "lon": 75.7055
+        }
+      ],
+      "place_name": "Raikot Tahsil"
+    },
+    {
+      "lat": 47.5,
+      "lon": 13.0,
+      "count": 7,
+      "photos": [
+        {
+          "uuid": "4EEDF6B5-2D96-4BCF-AAE1-3007837C33AC",
+          "filename": "4EEDF6B5-2D96-4BCF-AAE1-3007837C33AC.jpeg",
+          "lat": 47.544158333333336,
+          "lon": 12.973511666666667
+        },
+        {
+          "uuid": "34A332A5-B877-4C8E-AD4E-A98D5ABB4EF9",
+          "filename": "34A332A5-B877-4C8E-AD4E-A98D5ABB4EF9.jpeg",
+          "lat": 47.510463333333334,
+          "lon": 12.998166666666666
+        },
+        {
+          "uuid": "77A6A8E4-EFD1-4451-B4CC-3FFD32D98B96",
+          "filename": "77A6A8E4-EFD1-4451-B4CC-3FFD32D98B96.jpeg",
+          "lat": 47.54449666666667,
+          "lon": 12.9725
+        },
+        {
+          "uuid": "2C397D39-A060-4353-BEFB-918093F543D2",
+          "filename": "2C397D39-A060-4353-BEFB-918093F543D2.jpeg",
+          "lat": 47.537975,
+          "lon": 12.981186666666666
+        },
+        {
+          "uuid": "0D8917E5-7F5D-4274-A29C-51D1FAFF65D8",
+          "filename": "0D8917E5-7F5D-4274-A29C-51D1FAFF65D8.jpeg",
+          "lat": 47.53903666666667,
+          "lon": 12.977411666666667
+        },
+        {
+          "uuid": "C333DAB7-06DF-44B2-AE27-2E28078ECA1F",
+          "filename": "C333DAB7-06DF-44B2-AE27-2E28078ECA1F.jpeg",
+          "lat": 47.544783333333335,
+          "lon": 12.972688333333334
+        },
+        {
+          "uuid": "F7B8E3B3-8C0C-48DF-BB2E-DCFAA20256FC",
+          "filename": "F7B8E3B3-8C0C-48DF-BB2E-DCFAA20256FC.jpeg",
+          "lat": 47.51943833333333,
+          "lon": 12.981021666666667
+        }
+      ],
+      "place_name": "Sch\u00f6nau am K\u00f6nigssee"
+    },
+    {
+      "lat": 47.4,
+      "lon": 9.4,
+      "count": 42,
+      "photos": [
+        {
+          "uuid": "4531731D-E020-4E69-ACFD-D312EE89172D",
+          "filename": "4531731D-E020-4E69-ACFD-D312EE89172D.jpeg",
+          "lat": 47.421505,
+          "lon": 9.386016666666666
+        },
+        {
+          "uuid": "F162FBAE-236B-498E-A58A-FF6F024F1938",
+          "filename": "F162FBAE-236B-498E-A58A-FF6F024F1938.jpeg",
+          "lat": 47.420833333333334,
+          "lon": 9.38387
+        },
+        {
+          "uuid": "1C649251-C2FD-417C-AA4E-13A4B7955CBA",
+          "filename": "1C649251-C2FD-417C-AA4E-13A4B7955CBA.jpeg",
+          "lat": 47.42231666666667,
+          "lon": 9.376786666666666
+        },
+        {
+          "uuid": "BD95F925-9B20-4FD3-8A80-70D2E0FEF94A",
+          "filename": "BD95F925-9B20-4FD3-8A80-70D2E0FEF94A.jpeg",
+          "lat": 47.422305,
+          "lon": 9.37673
+        },
+        {
+          "uuid": "717FBA25-C100-40A9-A320-CA09F4E3E507",
+          "filename": "717FBA25-C100-40A9-A320-CA09F4E3E507.jpeg",
+          "lat": 47.422305,
+          "lon": 9.37673
+        },
+        {
+          "uuid": "B0E9640B-F0F9-4CF5-B295-38721D69D3BA",
+          "filename": "B0E9640B-F0F9-4CF5-B295-38721D69D3BA.jpeg",
+          "lat": 47.42901166666667,
+          "lon": 9.373753333333333
+        },
+        {
+          "uuid": "54408AEC-A46F-49DC-BC2F-9A63A9CE7FD8",
+          "filename": "54408AEC-A46F-49DC-BC2F-9A63A9CE7FD8.jpeg",
+          "lat": 47.432053333333336,
+          "lon": 9.374933333333333
+        },
+        {
+          "uuid": "A42C40F5-08B9-4917-8B88-7C2E66792A98",
+          "filename": "A42C40F5-08B9-4917-8B88-7C2E66792A98.jpeg",
+          "lat": 47.422295,
+          "lon": 9.376788333333334
+        },
+        {
+          "uuid": "D610C3A8-9B95-42E3-B785-3990A6D32EBA",
+          "filename": "D610C3A8-9B95-42E3-B785-3990A6D32EBA.jpeg",
+          "lat": 47.427175,
+          "lon": 9.373661666666667
+        },
+        {
+          "uuid": "9A3EB30C-FF38-423D-B9A9-C11693A8537B",
+          "filename": "9A3EB30C-FF38-423D-B9A9-C11693A8537B.jpeg",
+          "lat": 47.422358333333335,
+          "lon": 9.376711666666667
+        }
+      ],
+      "place_name": "Teufen (AR)"
+    },
+    {
+      "lat": 41.9,
+      "lon": 12.5,
+      "count": 15,
+      "photos": [
+        {
+          "uuid": "D39B2E53-B500-4DDF-B05E-7BC1A28D7E91",
+          "filename": "D39B2E53-B500-4DDF-B05E-7BC1A28D7E91.jpeg",
+          "lat": 41.893575,
+          "lon": 12.482445
+        },
+        {
+          "uuid": "0EDB8309-1A12-4796-965E-517DC8702C33",
+          "filename": "0EDB8309-1A12-4796-965E-517DC8702C33.jpeg",
+          "lat": 41.90694666666667,
+          "lon": 12.453596666666666
+        },
+        {
+          "uuid": "C3452C9E-6D6E-4497-8609-E5A31FE871AE",
+          "filename": "C3452C9E-6D6E-4497-8609-E5A31FE871AE.jpeg",
+          "lat": 41.90365333333333,
+          "lon": 12.454178333333333
+        },
+        {
+          "uuid": "3592E774-0BAB-4AEE-B36B-9938FF5E13A9",
+          "filename": "3592E774-0BAB-4AEE-B36B-9938FF5E13A9.jpeg",
+          "lat": 41.90479166666667,
+          "lon": 12.453861666666667
+        },
+        {
+          "uuid": "C73261B1-5A2D-4BB5-A59D-3190A36BE422",
+          "filename": "C73261B1-5A2D-4BB5-A59D-3190A36BE422.jpeg",
+          "lat": 41.90090333333333,
+          "lon": 12.483146666666666
+        },
+        {
+          "uuid": "0A310D20-BC60-4B7E-B53C-2F8C6E26EC65",
+          "filename": "0A310D20-BC60-4B7E-B53C-2F8C6E26EC65.jpeg",
+          "lat": 41.89008666666667,
+          "lon": 12.484646666666666
+        },
+        {
+          "uuid": "0965DE8E-6EB5-44D2-9F43-A171324F4907",
+          "filename": "0965DE8E-6EB5-44D2-9F43-A171324F4907.jpeg",
+          "lat": 41.89451666666667,
+          "lon": 12.48533
+        },
+        {
+          "uuid": "F291EA55-72BC-4547-80CB-837473BA6BE9",
+          "filename": "F291EA55-72BC-4547-80CB-837473BA6BE9.jpeg",
+          "lat": 41.905903333333335,
+          "lon": 12.453716666666667
+        },
+        {
+          "uuid": "31A58929-8B26-4185-8456-0FBF0763B7CC",
+          "filename": "31A58929-8B26-4185-8456-0FBF0763B7CC.jpeg",
+          "lat": 41.90566333333334,
+          "lon": 12.452213333333333
+        },
+        {
+          "uuid": "1C343B3C-D33D-428E-8165-F726B7E96FB4",
+          "filename": "1C343B3C-D33D-428E-8165-F726B7E96FB4.jpeg",
+          "lat": 41.890411666666665,
+          "lon": 12.493645
+        }
+      ],
+      "place_name": "Rome"
+    },
+    {
+      "lat": 54.4,
+      "lon": -3.0,
+      "count": 8,
+      "photos": [
+        {
+          "uuid": "E5AED42F-A2D9-4C37-AD51-12A95BEE88CC",
+          "filename": "E5AED42F-A2D9-4C37-AD51-12A95BEE88CC.jpeg",
+          "lat": 54.3713,
+          "lon": -2.96657
+        },
+        {
+          "uuid": "BD4514E0-7F30-43E4-8EDB-C2C17A74E74F",
+          "filename": "BD4514E0-7F30-43E4-8EDB-C2C17A74E74F.jpeg",
+          "lat": 54.37125833333333,
+          "lon": -2.966546666666667
+        },
+        {
+          "uuid": "2587E732-1984-491C-866D-FB68E38386FC",
+          "filename": "2587E732-1984-491C-866D-FB68E38386FC.jpeg",
+          "lat": 54.37528833333333,
+          "lon": -2.962305
+        },
+        {
+          "uuid": "FA8130DD-C203-4754-9B58-75BFD9668D9D",
+          "filename": "FA8130DD-C203-4754-9B58-75BFD9668D9D.jpeg",
+          "lat": 54.369521666666664,
+          "lon": -2.9697383333333334
+        },
+        {
+          "uuid": "7B4D421A-A5E9-4167-BA2C-DDE4823A50C0",
+          "filename": "7B4D421A-A5E9-4167-BA2C-DDE4823A50C0.jpeg",
+          "lat": 54.37128333333333,
+          "lon": -2.9691883333333333
+        },
+        {
+          "uuid": "0E832C05-F2DB-4EEC-ADFD-431776D3A59B",
+          "filename": "0E832C05-F2DB-4EEC-ADFD-431776D3A59B.jpeg",
+          "lat": 54.37150833333333,
+          "lon": -2.965745
+        },
+        {
+          "uuid": "FA879D3E-62BB-4ED0-9490-FA82B3C84A4C",
+          "filename": "FA879D3E-62BB-4ED0-9490-FA82B3C84A4C.jpeg",
+          "lat": 54.375325,
+          "lon": -2.9621666666666666
+        },
+        {
+          "uuid": "9C73FA4D-CA7C-4C5D-A816-3A5BD27E8277",
+          "filename": "9C73FA4D-CA7C-4C5D-A816-3A5BD27E8277.jpeg",
+          "lat": 54.37098666666667,
+          "lon": -2.969246666666667
+        }
+      ],
+      "place_name": "Westmorland and Furness"
+    },
+    {
+      "lat": 48.2,
+      "lon": 16.3,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "9C169C15-EAB9-434F-9E2A-41187D324D65",
+          "filename": "9C169C15-EAB9-434F-9E2A-41187D324D65.jpeg",
+          "lat": 48.18555833333333,
+          "lon": 16.313496666666666
+        },
+        {
+          "uuid": "464F987E-BB8A-446C-8372-FEE9A2687618",
+          "filename": "464F987E-BB8A-446C-8372-FEE9A2687618.jpeg",
+          "lat": 48.18655833333333,
+          "lon": 16.313161666666666
+        },
+        {
+          "uuid": "14005B4B-DF94-400D-A943-45AE8D3A5373",
+          "filename": "14005B4B-DF94-400D-A943-45AE8D3A5373.jpeg",
+          "lat": 48.18537166666667,
+          "lon": 16.313403333333333
+        },
+        {
+          "uuid": "9119E419-4E3A-48EC-99C9-2657B70CAD98",
+          "filename": "9119E419-4E3A-48EC-99C9-2657B70CAD98.jpeg",
+          "lat": 48.18615833333333,
+          "lon": 16.313105
+        }
+      ],
+      "place_name": "Vienna"
+    },
+    {
+      "lat": 25.1,
+      "lon": 55.1,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "AADB5930-D478-4503-93B3-974B4A879CCC",
+          "filename": "AADB5930-D478-4503-93B3-974B4A879CCC.jpeg",
+          "lat": 25.073547166666668,
+          "lon": 55.13664716666667
+        },
+        {
+          "uuid": "9FC6F813-AE8C-4676-83C1-84D84AB79CFF",
+          "filename": "9FC6F813-AE8C-4676-83C1-84D84AB79CFF.jpeg",
+          "lat": 25.073377833333332,
+          "lon": 55.136427833333336
+        }
+      ],
+      "place_name": "Dubai"
+    },
+    {
+      "lat": 43.8,
+      "lon": 11.3,
+      "count": 9,
+      "photos": [
+        {
+          "uuid": "BDA1AF9B-7D9D-4EA2-B9B0-5FB260B1FA84",
+          "filename": "BDA1AF9B-7D9D-4EA2-B9B0-5FB260B1FA84.jpeg",
+          "lat": 43.762775,
+          "lon": 11.263936666666666
+        },
+        {
+          "uuid": "7F69BFC1-43FA-47C6-B441-7D7417C194EC",
+          "filename": "7F69BFC1-43FA-47C6-B441-7D7417C194EC.jpeg",
+          "lat": 43.77111166666667,
+          "lon": 11.254558333333334
+        },
+        {
+          "uuid": "42EBB03E-C51B-4CD0-A9D4-624D345913EF",
+          "filename": "42EBB03E-C51B-4CD0-A9D4-624D345913EF.jpeg",
+          "lat": 43.763263333333335,
+          "lon": 11.2641
+        },
+        {
+          "uuid": "7C2CB008-D6F3-4284-A5F5-3FA9945DF74C",
+          "filename": "7C2CB008-D6F3-4284-A5F5-3FA9945DF74C.jpeg",
+          "lat": 43.77280833333333,
+          "lon": 11.2557
+        },
+        {
+          "uuid": "330E1EC2-6D20-47CF-A315-816F9EE95729",
+          "filename": "330E1EC2-6D20-47CF-A315-816F9EE95729.jpeg",
+          "lat": 43.76343,
+          "lon": 11.263688333333333
+        },
+        {
+          "uuid": "ACC9604F-337E-4F63-9702-5BBD21AC35D7",
+          "filename": "ACC9604F-337E-4F63-9702-5BBD21AC35D7.jpeg",
+          "lat": 43.773255,
+          "lon": 11.256216666666667
+        },
+        {
+          "uuid": "4026CDCD-A5F5-4D7E-A87C-ABE8471C5361",
+          "filename": "4026CDCD-A5F5-4D7E-A87C-ABE8471C5361.jpeg",
+          "lat": 43.769238333333334,
+          "lon": 11.250363333333333
+        },
+        {
+          "uuid": "861E3648-C91A-4DA4-9A28-28BE7614FFD9",
+          "filename": "861E3648-C91A-4DA4-9A28-28BE7614FFD9.jpeg",
+          "lat": 43.766425,
+          "lon": 11.256083333333333
+        },
+        {
+          "uuid": "F83E4DFD-A1C7-44B8-87FD-579E868A583A",
+          "filename": "F83E4DFD-A1C7-44B8-87FD-579E868A583A.jpeg",
+          "lat": 43.77337833333333,
+          "lon": 11.255463333333333
+        }
+      ],
+      "place_name": "Fiesole"
+    },
+    {
+      "lat": 55.7,
+      "lon": 12.6,
+      "count": 7,
+      "photos": [
+        {
+          "uuid": "E54A5586-63EA-4363-95A4-4370A82252DC",
+          "filename": "E54A5586-63EA-4363-95A4-4370A82252DC.jpeg",
+          "lat": 55.680571666666665,
+          "lon": 12.578863333333333
+        },
+        {
+          "uuid": "CC6C457C-D3E0-4F19-AB89-C462F7F82FD3",
+          "filename": "CC6C457C-D3E0-4F19-AB89-C462F7F82FD3.jpeg",
+          "lat": 55.685786666666665,
+          "lon": 12.579745
+        },
+        {
+          "uuid": "D38034A4-902F-4BD5-9554-391BA37EC1D1",
+          "filename": "D38034A4-902F-4BD5-9554-391BA37EC1D1.jpeg",
+          "lat": 55.685721666666666,
+          "lon": 12.578746666666667
+        },
+        {
+          "uuid": "3D9DC021-1461-4F2F-98EB-096353B9EEEB",
+          "filename": "3D9DC021-1461-4F2F-98EB-096353B9EEEB.jpeg",
+          "lat": 55.685786666666665,
+          "lon": 12.579745
+        },
+        {
+          "uuid": "757B8411-FCFC-422A-9ACF-9B0E7E1783CD",
+          "filename": "757B8411-FCFC-422A-9ACF-9B0E7E1783CD.jpeg",
+          "lat": 55.680275,
+          "lon": 12.567663333333334
+        },
+        {
+          "uuid": "476509AD-9B77-42AD-BB70-82B67414E3EA",
+          "filename": "476509AD-9B77-42AD-BB70-82B67414E3EA.jpeg",
+          "lat": 55.68044166666667,
+          "lon": 12.581961666666666
+        },
+        {
+          "uuid": "510F8EB1-A976-407D-BB63-E7300DF99467",
+          "filename": "510F8EB1-A976-407D-BB63-E7300DF99467.jpeg",
+          "lat": 55.68051666666667,
+          "lon": 12.581725
+        }
+      ],
+      "place_name": "Copenhagen"
+    },
+    {
+      "lat": 48.5,
+      "lon": 9.1,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "87DB2BAC-E0DC-4640-9D70-C9B75D29451F",
+          "filename": "87DB2BAC-E0DC-4640-9D70-C9B75D29451F.jpeg",
+          "lat": 48.520345,
+          "lon": 9.0560945
+        },
+        {
+          "uuid": "A4372934-C773-4D42-A518-62F3B7724291",
+          "filename": "A4372934-C773-4D42-A518-62F3B7724291.jpeg",
+          "lat": 48.51920333333333,
+          "lon": 9.058033333333332
+        },
+        {
+          "uuid": "014F926C-6D8C-4727-91F2-7C313C63F673",
+          "filename": "014F926C-6D8C-4727-91F2-7C313C63F673.jpeg",
+          "lat": 48.518928333333335,
+          "lon": 9.0580445
+        },
+        {
+          "uuid": "5EE860EA-771D-47F5-B38D-9C17F1A243B7",
+          "filename": "5EE860EA-771D-47F5-B38D-9C17F1A243B7.jpeg",
+          "lat": 48.51902,
+          "lon": 9.0582305
+        }
+      ],
+      "place_name": "Kusterdingen"
+    },
+    {
+      "lat": 53.8,
+      "lon": -1.5,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "A5548B61-5924-45DB-8520-0D81F6931DAD",
+          "filename": "A5548B61-5924-45DB-8520-0D81F6931DAD.jpeg",
+          "lat": 53.79647833333333,
+          "lon": -1.5452166666666667
+        }
+      ],
+      "place_name": "Leeds"
+    },
+    {
+      "lat": 46.1,
+      "lon": 14.5,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "CA4DDD05-1E09-4E57-A990-5DB2506BD0E5",
+          "filename": "CA4DDD05-1E09-4E57-A990-5DB2506BD0E5.jpeg",
+          "lat": 46.0515945,
+          "lon": 14.50968
+        },
+        {
+          "uuid": "FE33446F-E7AF-4332-98E6-3921CEE6C32C",
+          "filename": "FE33446F-E7AF-4332-98E6-3921CEE6C32C.jpeg",
+          "lat": 46.05070833333333,
+          "lon": 14.505903333333332
+        },
+        {
+          "uuid": "ECA4D1AB-75EA-4490-A6E2-A1F06EF583F5",
+          "filename": "ECA4D1AB-75EA-4490-A6E2-A1F06EF583F5.jpeg",
+          "lat": 46.05201383333333,
+          "lon": 14.510096666666666
+        },
+        {
+          "uuid": "24369F3C-5E38-4424-AC5C-FB2C479A2631",
+          "filename": "24369F3C-5E38-4424-AC5C-FB2C479A2631.jpeg",
+          "lat": 46.051388833333334,
+          "lon": 14.506078333333333
+        },
+        {
+          "uuid": "65BCA6A0-D5AB-4449-9FED-7460472B6ADC",
+          "filename": "65BCA6A0-D5AB-4449-9FED-7460472B6ADC.jpeg",
+          "lat": 46.05083333333334,
+          "lon": 14.505988333333333
+        }
+      ],
+      "place_name": "Slovenia"
+    },
+    {
+      "lat": 54.3,
+      "lon": -2.7,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "14D50E66-3995-484B-BA8B-8F921C95040D",
+          "filename": "14D50E66-3995-484B-BA8B-8F921C95040D.jpeg",
+          "lat": 54.29947166666667,
+          "lon": -2.6986383333333333
+        }
+      ],
+      "place_name": "Westmorland and Furness"
+    },
+    {
+      "lat": 54.3,
+      "lon": -2.9,
+      "count": 14,
+      "photos": [
+        {
+          "uuid": "81DE2034-A90F-4E38-A217-478FC6917F85",
+          "filename": "81DE2034-A90F-4E38-A217-478FC6917F85.jpeg",
+          "lat": 54.28859666666666,
+          "lon": -2.93888
+        },
+        {
+          "uuid": "F815C3E3-68CD-4A3C-83A8-0822CD6F5A27",
+          "filename": "F815C3E3-68CD-4A3C-83A8-0822CD6F5A27.jpeg",
+          "lat": 54.29362833333333,
+          "lon": -2.9197216666666668
+        },
+        {
+          "uuid": "E7DFCFB2-D4B3-4877-ACCA-6D7875CECA7F",
+          "filename": "E7DFCFB2-D4B3-4877-ACCA-6D7875CECA7F.jpeg",
+          "lat": 54.28671666666666,
+          "lon": -2.93885
+        },
+        {
+          "uuid": "A5ED7600-E861-4B75-ACE1-876CA15F3426",
+          "filename": "A5ED7600-E861-4B75-ACE1-876CA15F3426.jpeg",
+          "lat": 54.28196333333333,
+          "lon": -2.9383133333333333
+        },
+        {
+          "uuid": "5A022036-1F35-47D8-8ECF-1C6049DA8394",
+          "filename": "5A022036-1F35-47D8-8ECF-1C6049DA8394.jpeg",
+          "lat": 54.293105,
+          "lon": -2.9193533333333335
+        },
+        {
+          "uuid": "691DC923-4C31-48A9-89B4-8C96D2F5F355",
+          "filename": "691DC923-4C31-48A9-89B4-8C96D2F5F355.jpeg",
+          "lat": 54.281708333333334,
+          "lon": -2.9382033333333335
+        },
+        {
+          "uuid": "A769F5DA-8624-4A6A-B665-02FD5C8E9EAD",
+          "filename": "A769F5DA-8624-4A6A-B665-02FD5C8E9EAD.jpeg",
+          "lat": 54.28858666666667,
+          "lon": -2.9388383333333334
+        },
+        {
+          "uuid": "3F467935-36B2-42B3-BBBB-03F556CF6A1E",
+          "filename": "3F467935-36B2-42B3-BBBB-03F556CF6A1E.jpeg",
+          "lat": 54.28637833333333,
+          "lon": -2.938508333333333
+        },
+        {
+          "uuid": "C6C50F32-75ED-4F8F-945E-2576034506BB",
+          "filename": "C6C50F32-75ED-4F8F-945E-2576034506BB.jpeg",
+          "lat": 54.295005,
+          "lon": -2.912561666666667
+        },
+        {
+          "uuid": "5D90D85C-1B9C-484B-945A-2BEF0C2910F2",
+          "filename": "5D90D85C-1B9C-484B-945A-2BEF0C2910F2.jpeg",
+          "lat": 54.295033333333336,
+          "lon": -2.9126616666666667
+        }
+      ],
+      "place_name": "Westmorland and Furness"
+    },
+    {
+      "lat": 25.3,
+      "lon": 55.4,
+      "count": 8,
+      "photos": [
+        {
+          "uuid": "8A8169E1-6EA4-456A-9570-7B36CE144D29",
+          "filename": "8A8169E1-6EA4-456A-9570-7B36CE144D29.jpeg",
+          "lat": 25.333528333333334,
+          "lon": 55.38815
+        },
+        {
+          "uuid": "00643E3D-442E-464D-84DE-93AAFE2AF883",
+          "filename": "00643E3D-442E-464D-84DE-93AAFE2AF883.jpeg",
+          "lat": 25.333653333333334,
+          "lon": 55.38805
+        },
+        {
+          "uuid": "8C8A3A80-1644-4CE6-A6D9-4F02E8C25820",
+          "filename": "8C8A3A80-1644-4CE6-A6D9-4F02E8C25820.jpeg",
+          "lat": 25.335888333333333,
+          "lon": 55.38773333333334
+        },
+        {
+          "uuid": "478AC732-CEB5-4F85-AEA9-99ABA0081A3A",
+          "filename": "478AC732-CEB5-4F85-AEA9-99ABA0081A3A.jpeg",
+          "lat": 25.328136666666666,
+          "lon": 55.38798
+        },
+        {
+          "uuid": "F927B73C-909F-4D40-B51C-71D869194130",
+          "filename": "F927B73C-909F-4D40-B51C-71D869194130.jpeg",
+          "lat": 25.328158333333334,
+          "lon": 55.388016666666665
+        },
+        {
+          "uuid": "105636E4-9F48-4090-B0A2-0BA22FC0C780",
+          "filename": "105636E4-9F48-4090-B0A2-0BA22FC0C780.jpeg",
+          "lat": 25.33362,
+          "lon": 55.38802
+        },
+        {
+          "uuid": "36619779-CA07-4D08-B124-D9BBE6771670",
+          "filename": "36619779-CA07-4D08-B124-D9BBE6771670.jpeg",
+          "lat": 25.3271,
+          "lon": 55.387341666666664
+        },
+        {
+          "uuid": "7CE70FBE-42FF-4115-8EA2-49F160AC8B40",
+          "filename": "7CE70FBE-42FF-4115-8EA2-49F160AC8B40.jpeg",
+          "lat": 25.333746666666666,
+          "lon": 55.38815
+        }
+      ],
+      "place_name": "Sharjah"
+    },
+    {
+      "lat": 53.7,
+      "lon": -2.1,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "23C5A583-0048-4BEB-BCBA-2A9C1D52EB37",
+          "filename": "23C5A583-0048-4BEB-BCBA-2A9C1D52EB37.jpeg",
+          "lat": 53.72902833333333,
+          "lon": -2.1295166666666665
+        },
+        {
+          "uuid": "EB7B22CC-3A4F-4460-90B8-4E9AD767C61A",
+          "filename": "EB7B22CC-3A4F-4460-90B8-4E9AD767C61A.jpeg",
+          "lat": 53.72902833333333,
+          "lon": -2.1295166666666665
+        },
+        {
+          "uuid": "FAF61147-6D78-4C5A-8CBB-1BFF720C82D1",
+          "filename": "FAF61147-6D78-4C5A-8CBB-1BFF720C82D1.jpeg",
+          "lat": 53.73267,
+          "lon": -2.1441861666666666
+        },
+        {
+          "uuid": "861FD881-2F26-4278-82DD-025EA19E1864",
+          "filename": "861FD881-2F26-4278-82DD-025EA19E1864.jpeg",
+          "lat": 53.73282,
+          "lon": -2.1426055
+        },
+        {
+          "uuid": "051603EC-93B5-4BAF-9E0D-B33B475D6DCB",
+          "filename": "051603EC-93B5-4BAF-9E0D-B33B475D6DCB.jpeg",
+          "lat": 53.73304666666667,
+          "lon": -2.1398361666666665
+        }
+      ],
+      "place_name": "Calderdale"
+    },
+    {
+      "lat": 54.3,
+      "lon": -3.0,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "6FE864C0-BC24-4532-84B7-6ED1C18955E2",
+          "filename": "6FE864C0-BC24-4532-84B7-6ED1C18955E2.jpeg",
+          "lat": 54.27601166666667,
+          "lon": -2.952175
+        },
+        {
+          "uuid": "78DA8411-9F81-435D-BDEE-811444F3855D",
+          "filename": "78DA8411-9F81-435D-BDEE-811444F3855D.jpeg",
+          "lat": 54.278713333333336,
+          "lon": -2.9540116666666667
+        },
+        {
+          "uuid": "AB084179-EAC9-4A69-94DF-CD3E2DA22594",
+          "filename": "AB084179-EAC9-4A69-94DF-CD3E2DA22594.jpeg",
+          "lat": 54.278713333333336,
+          "lon": -2.9540116666666667
+        },
+        {
+          "uuid": "D863DE82-542F-43AF-8BC6-D7F1DC9E9A49",
+          "filename": "D863DE82-542F-43AF-8BC6-D7F1DC9E9A49.jpeg",
+          "lat": 54.27605833333333,
+          "lon": -2.9521616666666666
+        }
+      ],
+      "place_name": "Westmorland and Furness"
+    },
+    {
+      "lat": 52.5,
+      "lon": 13.4,
+      "count": 22,
+      "photos": [
+        {
+          "uuid": "9A662C4F-D95B-4121-BD9C-BE3FFC56D402",
+          "filename": "9A662C4F-D95B-4121-BD9C-BE3FFC56D402.jpeg",
+          "lat": 52.51652166666667,
+          "lon": 13.379353333333333
+        },
+        {
+          "uuid": "5D52F1A9-7856-4FBA-A866-A2C0F8F1C5A4",
+          "filename": "5D52F1A9-7856-4FBA-A866-A2C0F8F1C5A4.jpeg",
+          "lat": 52.513938333333336,
+          "lon": 13.377858333333334
+        },
+        {
+          "uuid": "ABA7F548-E747-4A71-A9B3-707B24C48876",
+          "filename": "ABA7F548-E747-4A71-A9B3-707B24C48876.jpeg",
+          "lat": 52.51345,
+          "lon": 13.392608333333333
+        },
+        {
+          "uuid": "C5524887-60E3-4F95-9BA6-8EFB6E40E7DD",
+          "filename": "C5524887-60E3-4F95-9BA6-8EFB6E40E7DD.jpeg",
+          "lat": 52.513345,
+          "lon": 13.392545
+        },
+        {
+          "uuid": "1846580E-F0D5-401A-A0E9-13B2A0377BDF",
+          "filename": "1846580E-F0D5-401A-A0E9-13B2A0377BDF.jpeg",
+          "lat": 52.518375,
+          "lon": 13.374153333333334
+        },
+        {
+          "uuid": "A821AEE8-3464-4BFB-86A8-5B09F3835CB2",
+          "filename": "A821AEE8-3464-4BFB-86A8-5B09F3835CB2.jpeg",
+          "lat": 52.54017,
+          "lon": 13.417438333333333
+        },
+        {
+          "uuid": "38DA2FD3-44B2-40BE-8B7E-556D59D402EE",
+          "filename": "38DA2FD3-44B2-40BE-8B7E-556D59D402EE.jpeg",
+          "lat": 52.54022,
+          "lon": 13.41742
+        },
+        {
+          "uuid": "3C13DE17-26A0-400E-B60D-E92B9DEC8E9F",
+          "filename": "3C13DE17-26A0-400E-B60D-E92B9DEC8E9F.jpeg",
+          "lat": 52.540153333333336,
+          "lon": 13.418028333333334
+        },
+        {
+          "uuid": "8C99E7FA-E63A-4411-BAFF-53A95869880B",
+          "filename": "8C99E7FA-E63A-4411-BAFF-53A95869880B.jpeg",
+          "lat": 52.540213333333334,
+          "lon": 13.417391666666667
+        },
+        {
+          "uuid": "7B6DAA9D-72E5-4742-A5F4-EA013284BC2D",
+          "filename": "7B6DAA9D-72E5-4742-A5F4-EA013284BC2D.jpeg",
+          "lat": 52.528308333333335,
+          "lon": 13.410733333333333
+        }
+      ],
+      "place_name": "Berlin"
+    },
+    {
+      "lat": 45.8,
+      "lon": 16.0,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "2A0ACA8C-224A-45F1-9FAD-0A87CD8D9F68",
+          "filename": "2A0ACA8C-224A-45F1-9FAD-0A87CD8D9F68.jpeg",
+          "lat": 45.816046666666665,
+          "lon": 15.976513333333333
+        },
+        {
+          "uuid": "E92D12F0-A528-42E8-8882-36CA21F2A2DC",
+          "filename": "E92D12F0-A528-42E8-8882-36CA21F2A2DC.jpeg",
+          "lat": 45.80960833333334,
+          "lon": 15.969508333333334
+        },
+        {
+          "uuid": "8D921F91-A912-43A5-8A0E-2960BF3E9758",
+          "filename": "8D921F91-A912-43A5-8A0E-2960BF3E9758.jpeg",
+          "lat": 45.81304166666666,
+          "lon": 15.977553333333333
+        },
+        {
+          "uuid": "5ADCFB26-6CE0-4F1B-83D2-4DED75EF7AB8",
+          "filename": "5ADCFB26-6CE0-4F1B-83D2-4DED75EF7AB8.jpeg",
+          "lat": 45.814546666666665,
+          "lon": 15.978928333333334
+        }
+      ],
+      "place_name": "City of Zagreb"
+    },
+    {
+      "lat": 44.9,
+      "lon": 15.6,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "5FDB6E0D-5297-4CF7-852C-09C252191754",
+          "filename": "5FDB6E0D-5297-4CF7-852C-09C252191754.jpeg",
+          "lat": 44.902211666666666,
+          "lon": 15.610016666666667
+        },
+        {
+          "uuid": "07F0C4F1-5580-4876-82BE-9A50BCA82B33",
+          "filename": "07F0C4F1-5580-4876-82BE-9A50BCA82B33.jpeg",
+          "lat": 44.89917833333333,
+          "lon": 15.610975
+        },
+        {
+          "uuid": "59568C89-570F-4737-B9F1-6057CB5FE72C",
+          "filename": "59568C89-570F-4737-B9F1-6057CB5FE72C.jpeg",
+          "lat": 44.90208333333333,
+          "lon": 15.609475
+        },
+        {
+          "uuid": "8B417885-47F4-429B-9B1F-4492310B10B2",
+          "filename": "8B417885-47F4-429B-9B1F-4492310B10B2.jpeg",
+          "lat": 44.904316666666666,
+          "lon": 15.610936666666667
+        },
+        {
+          "uuid": "F8B14086-1514-4BBF-9C11-02D0FC8F3C6C",
+          "filename": "F8B14086-1514-4BBF-9C11-02D0FC8F3C6C.jpeg",
+          "lat": 44.90203,
+          "lon": 15.609586666666667
+        }
+      ],
+      "place_name": "Plitvica Selo"
+    },
+    {
+      "lat": 1.3,
+      "lon": 103.9,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "122162C3-B516-4357-9D6E-869AE40A19A3",
+          "filename": "122162C3-B516-4357-9D6E-869AE40A19A3.jpeg",
+          "lat": 1.2856033333333334,
+          "lon": 103.85888666666666
+        }
+      ],
+      "place_name": "Singapore"
+    },
+    {
+      "lat": 47.8,
+      "lon": 13.0,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "85960E06-9526-406D-A874-284C2E9DF344",
+          "filename": "85960E06-9526-406D-A874-284C2E9DF344.jpeg",
+          "lat": 47.800003333333336,
+          "lon": 13.04215
+        },
+        {
+          "uuid": "7C409595-3E3B-4131-9F23-653C4DE59743",
+          "filename": "7C409595-3E3B-4131-9F23-653C4DE59743.jpeg",
+          "lat": 47.80160333333333,
+          "lon": 13.046241666666667
+        },
+        {
+          "uuid": "2A910A64-4F59-4537-8805-4DD3E331B5B9",
+          "filename": "2A910A64-4F59-4537-8805-4DD3E331B5B9.jpeg",
+          "lat": 47.792388333333335,
+          "lon": 13.0386305
+        },
+        {
+          "uuid": "91CD5DF1-1CB7-4048-A018-A73ABF9405E7",
+          "filename": "91CD5DF1-1CB7-4048-A018-A73ABF9405E7.jpeg",
+          "lat": 47.80264666666667,
+          "lon": 13.045516666666666
+        },
+        {
+          "uuid": "0EE49FB4-305D-42FC-A4C9-6F1613A9A148",
+          "filename": "0EE49FB4-305D-42FC-A4C9-6F1613A9A148.heic",
+          "lat": 47.81406333333334,
+          "lon": 13.0445
+        }
+      ],
+      "place_name": "Salzburg"
+    },
+    {
+      "lat": 47.5,
+      "lon": 11.1,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "6A04C395-12DF-47DF-BFC2-7CB2FA83871D",
+          "filename": "6A04C395-12DF-47DF-BFC2-7CB2FA83871D.jpeg",
+          "lat": 47.483486666666664,
+          "lon": 11.112636166666666
+        },
+        {
+          "uuid": "68DD3214-7400-40D5-B295-568C01DC3251",
+          "filename": "68DD3214-7400-40D5-B295-568C01DC3251.jpeg",
+          "lat": 47.48312,
+          "lon": 11.1152445
+        },
+        {
+          "uuid": "FE0722C4-10B0-4B15-9D6A-6078FDDBE8DA",
+          "filename": "FE0722C4-10B0-4B15-9D6A-6078FDDBE8DA.jpeg",
+          "lat": 47.46022,
+          "lon": 11.124138833333333
+        },
+        {
+          "uuid": "7C0F4C52-3C62-49EB-985B-287960E95C96",
+          "filename": "7C0F4C52-3C62-49EB-985B-287960E95C96.jpeg",
+          "lat": 47.46713833333333,
+          "lon": 11.1200305
+        },
+        {
+          "uuid": "4D18F46D-B5BA-4D0F-B39F-75888F63AEE7",
+          "filename": "4D18F46D-B5BA-4D0F-B39F-75888F63AEE7.jpeg",
+          "lat": 47.485263333333336,
+          "lon": 11.111038833333334
+        }
+      ],
+      "place_name": "Garmisch-Partenkirchen"
+    },
+    {
+      "lat": 51.5,
+      "lon": -0.1,
+      "count": 40,
+      "photos": [
+        {
+          "uuid": "43D6C198-F053-4A15-9E48-1E083508C361",
+          "filename": "43D6C198-F053-4A15-9E48-1E083508C361.jpeg",
+          "lat": 51.513711666666666,
+          "lon": -0.0874195
+        },
+        {
+          "uuid": "B77AAB4A-4E6B-4C8E-B480-4C726ABA0A5A",
+          "filename": "B77AAB4A-4E6B-4C8E-B480-4C726ABA0A5A.jpeg",
+          "lat": 51.51750333333333,
+          "lon": -0.0860055
+        },
+        {
+          "uuid": "F6CD0816-8672-474E-84B1-03C86794B007",
+          "filename": "F6CD0816-8672-474E-84B1-03C86794B007.jpeg",
+          "lat": 51.508203333333334,
+          "lon": -0.09704716666666666
+        },
+        {
+          "uuid": "3A140777-5FD8-4F8E-825D-AFFE4CBE8688",
+          "filename": "3A140777-5FD8-4F8E-825D-AFFE4CBE8688.jpeg",
+          "lat": 51.505028333333335,
+          "lon": -0.11422783333333333
+        },
+        {
+          "uuid": "A590CD48-9EE5-407C-97A9-AC8DF042A68F",
+          "filename": "A590CD48-9EE5-407C-97A9-AC8DF042A68F.jpeg",
+          "lat": 51.505,
+          "lon": -0.1141945
+        },
+        {
+          "uuid": "84F14F40-C228-4AFB-B137-662CA481F6DE",
+          "filename": "84F14F40-C228-4AFB-B137-662CA481F6DE.jpeg",
+          "lat": 51.510803333333335,
+          "lon": -0.07395
+        },
+        {
+          "uuid": "641497F0-82A3-45B9-ADD6-11B81DA72723",
+          "filename": "641497F0-82A3-45B9-ADD6-11B81DA72723.jpeg",
+          "lat": 51.50503833333333,
+          "lon": -0.11426666666666667
+        },
+        {
+          "uuid": "78F4F9D8-B248-41C4-8C49-045BA571081E",
+          "filename": "78F4F9D8-B248-41C4-8C49-045BA571081E.jpeg",
+          "lat": 51.50503,
+          "lon": -0.11425
+        },
+        {
+          "uuid": "D04A8E75-19C5-4B73-807F-1392BAB8F045",
+          "filename": "D04A8E75-19C5-4B73-807F-1392BAB8F045.jpeg",
+          "lat": 51.50776666666667,
+          "lon": -0.0994945
+        },
+        {
+          "uuid": "AE90A5C8-5EB4-4E86-ADC0-54767A1099E4",
+          "filename": "AE90A5C8-5EB4-4E86-ADC0-54767A1099E4.jpeg",
+          "lat": 51.51546166666667,
+          "lon": -0.13546666666666668
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 46.4,
+      "lon": 14.1,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "9F6CDCC3-71A0-43E0-A307-1AE321AE09E3",
+          "filename": "9F6CDCC3-71A0-43E0-A307-1AE321AE09E3.jpeg",
+          "lat": 46.38495,
+          "lon": 14.0950195
+        },
+        {
+          "uuid": "681866A7-6D34-43AE-9AD2-8577139D7B3C",
+          "filename": "681866A7-6D34-43AE-9AD2-8577139D7B3C.jpeg",
+          "lat": 46.36703,
+          "lon": 14.108033333333333
+        },
+        {
+          "uuid": "1FF48FA0-7081-4298-A713-C041B65EDEF7",
+          "filename": "1FF48FA0-7081-4298-A713-C041B65EDEF7.jpeg",
+          "lat": 46.368388333333336,
+          "lon": 14.106186166666667
+        },
+        {
+          "uuid": "877C2207-3B67-4376-974D-B1A3E79A2A44",
+          "filename": "877C2207-3B67-4376-974D-B1A3E79A2A44.jpeg",
+          "lat": 46.369238333333335,
+          "lon": 14.1069305
+        },
+        {
+          "uuid": "6B7177B8-104F-42F7-A588-ACE00C7C4A3E",
+          "filename": "6B7177B8-104F-42F7-A588-ACE00C7C4A3E.jpeg",
+          "lat": 46.362,
+          "lon": 14.0823555
+        }
+      ],
+      "place_name": "Slovenia"
+    },
+    {
+      "lat": 45.1,
+      "lon": 15.6,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "AE2D52B4-7C70-4A70-A6A0-D70C5C22CC30",
+          "filename": "AE2D52B4-7C70-4A70-A6A0-D70C5C22CC30.jpeg",
+          "lat": 45.114802833333336,
+          "lon": 15.585811666666666
+        }
+      ],
+      "place_name": "Grad Slunj"
+    },
+    {
+      "lat": 45.5,
+      "lon": 9.2,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "4AFC061A-FA8D-4437-B3E7-00732323EAEA",
+          "filename": "4AFC061A-FA8D-4437-B3E7-00732323EAEA.jpeg",
+          "lat": 45.46564166666667,
+          "lon": 9.189661666666666
+        },
+        {
+          "uuid": "DDB8AA4A-7861-4052-9227-6BFEA777528B",
+          "filename": "DDB8AA4A-7861-4052-9227-6BFEA777528B.jpeg",
+          "lat": 45.464011666666664,
+          "lon": 9.189845
+        },
+        {
+          "uuid": "C009EFEA-B5C1-41D0-B949-35B703DA4251",
+          "filename": "C009EFEA-B5C1-41D0-B949-35B703DA4251.jpeg",
+          "lat": 45.464011666666664,
+          "lon": 9.189845
+        },
+        {
+          "uuid": "846F64CA-A697-470F-9AAD-BC67491C8CE3",
+          "filename": "846F64CA-A697-470F-9AAD-BC67491C8CE3.jpeg",
+          "lat": 45.464438333333334,
+          "lon": 9.19023
+        },
+        {
+          "uuid": "3AD02D9B-40AA-4431-95C9-346DB2A6C606",
+          "filename": "3AD02D9B-40AA-4431-95C9-346DB2A6C606.jpeg",
+          "lat": 45.46564166666667,
+          "lon": 9.189661666666666
+        },
+        {
+          "uuid": "F3653206-AD8A-4692-A6C0-50834B889482",
+          "filename": "F3653206-AD8A-4692-A6C0-50834B889482.jpeg",
+          "lat": 45.464546666666664,
+          "lon": 9.190041666666666
+        }
+      ],
+      "place_name": "Milan"
+    },
+    {
+      "lat": 52.3,
+      "lon": -1.5,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "0F65B4A1-C4D4-4C04-BE23-629E05666CE7",
+          "filename": "0F65B4A1-C4D4-4C04-BE23-629E05666CE7.jpeg",
+          "lat": 52.266695,
+          "lon": -1.5461200000000002
+        },
+        {
+          "uuid": "1E135E99-E1F6-4D2C-832E-0EB887CDEE1C",
+          "filename": "1E135E99-E1F6-4D2C-832E-0EB887CDEE1C.jpeg",
+          "lat": 52.26680833333333,
+          "lon": -1.54613
+        },
+        {
+          "uuid": "D49A928D-54B4-49DE-A798-D20803124FDA",
+          "filename": "D49A928D-54B4-49DE-A798-D20803124FDA.jpeg",
+          "lat": 52.26695333333333,
+          "lon": -1.5461583333333333
+        }
+      ],
+      "place_name": "Warwick"
+    },
+    {
+      "lat": 50.8,
+      "lon": 4.4,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "031F5426-6009-4215-B4C6-3F38392EE6B0",
+          "filename": "031F5426-6009-4215-B4C6-3F38392EE6B0.jpeg",
+          "lat": 50.849,
+          "lon": 4.354546666666667
+        }
+      ],
+      "place_name": "Watermael-Boitsfort - Watermaal-Bosvoorde"
+    },
+    {
+      "lat": 52.3,
+      "lon": -1.6,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "D574E355-4E03-48F8-97C1-1C529778F15E",
+          "filename": "D574E355-4E03-48F8-97C1-1C529778F15E.jpeg",
+          "lat": 52.280721666666665,
+          "lon": -1.591245
+        }
+      ],
+      "place_name": "Warwick"
+    },
+    {
+      "lat": 46.0,
+      "lon": 14.5,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "A05D48CF-8DDF-48B5-97C5-EDD1CF734BCA",
+          "filename": "A05D48CF-8DDF-48B5-97C5-EDD1CF734BCA.jpeg",
+          "lat": 46.049033333333334,
+          "lon": 14.507703333333334
+        },
+        {
+          "uuid": "B209B5FE-1779-46CB-A38A-61C3D2FE4169",
+          "filename": "B209B5FE-1779-46CB-A38A-61C3D2FE4169.jpeg",
+          "lat": 46.0471,
+          "lon": 14.502713333333332
+        }
+      ],
+      "place_name": "Slovenia"
+    },
+    {
+      "lat": 31.2,
+      "lon": -7.7,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "CECDBE64-8985-4514-9A24-1E61E98C14F1",
+          "filename": "CECDBE64-8985-4514-9A24-1E61E98C14F1.jpeg",
+          "lat": 31.222155,
+          "lon": -7.671271666666667
+        }
+      ],
+      "place_name": "Sti Fadma"
+    },
+    {
+      "lat": 28.5,
+      "lon": 77.3,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "80077C79-5B6C-40D3-A562-20E2C71D441E",
+          "filename": "80077C79-5B6C-40D3-A562-20E2C71D441E.jpeg",
+          "lat": 28.487513333333332,
+          "lon": 77.29032166666667
+        },
+        {
+          "uuid": "EF73ED92-D247-4DBA-A8ED-F6672ED3D1FB",
+          "filename": "EF73ED92-D247-4DBA-A8ED-F6672ED3D1FB.jpeg",
+          "lat": 28.48752,
+          "lon": 77.29033666666666
+        },
+        {
+          "uuid": "E01A7886-1592-4E0F-8169-1ECA0AD3CB75",
+          "filename": "E01A7886-1592-4E0F-8169-1ECA0AD3CB75.jpeg",
+          "lat": 28.487513333333332,
+          "lon": 77.29032166666667
+        }
+      ],
+      "place_name": "Delhi"
+    },
+    {
+      "lat": 25.4,
+      "lon": 55.4,
+      "count": 40,
+      "photos": [
+        {
+          "uuid": "1EB8B690-9AB9-45E0-9455-09501A46B14F",
+          "filename": "1EB8B690-9AB9-45E0-9455-09501A46B14F.jpeg",
+          "lat": 25.3913,
+          "lon": 55.43692
+        },
+        {
+          "uuid": "F709E969-770A-47BF-B1FC-8BB21FCC16E2",
+          "filename": "F709E969-770A-47BF-B1FC-8BB21FCC16E2.jpeg",
+          "lat": 25.391053333333332,
+          "lon": 55.43656166666667
+        },
+        {
+          "uuid": "65C4E865-C688-4380-A176-3956D6C60FAA",
+          "filename": "65C4E865-C688-4380-A176-3956D6C60FAA.jpeg",
+          "lat": 25.391091666666668,
+          "lon": 55.43653833333333
+        },
+        {
+          "uuid": "3E8C48EE-24E1-4134-A400-15F8E5DDD5F4",
+          "filename": "3E8C48EE-24E1-4134-A400-15F8E5DDD5F4.jpeg",
+          "lat": 25.391058333333334,
+          "lon": 55.43657
+        },
+        {
+          "uuid": "8AE89ECE-8F86-424D-8F61-E1F4296E0AA0",
+          "filename": "8AE89ECE-8F86-424D-8F61-E1F4296E0AA0.jpeg",
+          "lat": 25.391183333333334,
+          "lon": 55.436546666666665
+        },
+        {
+          "uuid": "FC9AA00A-6059-4C13-8C98-7BFE68356FBC",
+          "filename": "FC9AA00A-6059-4C13-8C98-7BFE68356FBC.jpeg",
+          "lat": 25.391171666666665,
+          "lon": 55.43647833333333
+        },
+        {
+          "uuid": "5A085792-D20D-4574-B84E-2A2989519427",
+          "filename": "5A085792-D20D-4574-B84E-2A2989519427.jpeg",
+          "lat": 25.391303333333333,
+          "lon": 55.43651666666667
+        },
+        {
+          "uuid": "F956219A-FB2D-43D0-89B4-50BA6B20437C",
+          "filename": "F956219A-FB2D-43D0-89B4-50BA6B20437C.jpeg",
+          "lat": 25.391303333333333,
+          "lon": 55.43667
+        },
+        {
+          "uuid": "9D79A456-FE05-4ED4-AA8B-F6449E339C12",
+          "filename": "9D79A456-FE05-4ED4-AA8B-F6449E339C12.jpeg",
+          "lat": 25.391233333333332,
+          "lon": 55.436663333333335
+        },
+        {
+          "uuid": "FF832E98-1D34-453C-A5B2-93925FE4FCFB",
+          "filename": "FF832E98-1D34-453C-A5B2-93925FE4FCFB.jpeg",
+          "lat": 25.391195,
+          "lon": 55.436675
+        }
+      ],
+      "place_name": "Sharjah Emirate"
+    },
+    {
+      "lat": 28.5,
+      "lon": 77.2,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "49A76CCE-2D0F-4602-9E67-AAB8A31FBBC5",
+          "filename": "49A76CCE-2D0F-4602-9E67-AAB8A31FBBC5.jpeg",
+          "lat": 28.533421666666666,
+          "lon": 77.21479666666667
+        },
+        {
+          "uuid": "31515983-C664-448B-A204-FE41DC9F97D8",
+          "filename": "31515983-C664-448B-A204-FE41DC9F97D8.jpeg",
+          "lat": 28.533211666666666,
+          "lon": 77.21468333333334
+        }
+      ],
+      "place_name": "Delhi"
+    },
+    {
+      "lat": 52.4,
+      "lon": 4.9,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "FE1977AE-82BE-41D0-B2FD-D6CEA84A3AEA",
+          "filename": "FE1977AE-82BE-41D0-B2FD-D6CEA84A3AEA.jpeg",
+          "lat": 52.374028333333335,
+          "lon": 4.88483
+        },
+        {
+          "uuid": "0B293F77-BD1B-4D61-9E53-573FFC14F861",
+          "filename": "0B293F77-BD1B-4D61-9E53-573FFC14F861.jpeg",
+          "lat": 52.366705,
+          "lon": 4.892633333333333
+        },
+        {
+          "uuid": "437DAE69-6DD5-4177-B446-B57BED39D4F6",
+          "filename": "437DAE69-6DD5-4177-B446-B57BED39D4F6.jpeg",
+          "lat": 52.365305,
+          "lon": 4.892716666666667
+        },
+        {
+          "uuid": "28D5FE79-C66C-4006-8FF1-4F4E434477C8",
+          "filename": "28D5FE79-C66C-4006-8FF1-4F4E434477C8.jpeg",
+          "lat": 52.36531166666666,
+          "lon": 4.89262
+        }
+      ],
+      "place_name": "Amsterdam"
+    },
+    {
+      "lat": 46.0,
+      "lon": 9.3,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "79A5683D-AE84-447F-A170-0CCDC23B75EF",
+          "filename": "79A5683D-AE84-447F-A170-0CCDC23B75EF.jpeg",
+          "lat": 46.010625,
+          "lon": 9.282755
+        }
+      ],
+      "place_name": "Varenna"
+    },
+    {
+      "lat": 25.2,
+      "lon": 55.3,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "0104DB0A-103F-4A28-B8E5-8871DC6F9103",
+          "filename": "0104DB0A-103F-4A28-B8E5-8871DC6F9103.jpeg",
+          "lat": 25.19440833333333,
+          "lon": 55.278121666666664
+        },
+        {
+          "uuid": "EAE5AB79-9C61-4210-B50A-5D568FEA9170",
+          "filename": "EAE5AB79-9C61-4210-B50A-5D568FEA9170.jpeg",
+          "lat": 25.195433333333334,
+          "lon": 55.2772
+        },
+        {
+          "uuid": "5568A74B-1C28-4AE3-BFDD-03DD2F0A9407",
+          "filename": "5568A74B-1C28-4AE3-BFDD-03DD2F0A9407.jpeg",
+          "lat": 25.195236666666666,
+          "lon": 55.278325
+        },
+        {
+          "uuid": "887703F6-FC14-4A9F-837F-B9BE56FFB3C3",
+          "filename": "887703F6-FC14-4A9F-837F-B9BE56FFB3C3.jpeg",
+          "lat": 25.195461666666667,
+          "lon": 55.277205
+        },
+        {
+          "uuid": "A7F9E78F-0E72-4ECF-A0F7-976C89278040",
+          "filename": "A7F9E78F-0E72-4ECF-A0F7-976C89278040.jpeg",
+          "lat": 25.21845,
+          "lon": 55.282311666666665
+        },
+        {
+          "uuid": "C1023F1E-E4F0-4779-8754-A2C3AF9554F8",
+          "filename": "C1023F1E-E4F0-4779-8754-A2C3AF9554F8.jpeg",
+          "lat": 25.218566666666668,
+          "lon": 55.28227
+        }
+      ],
+      "place_name": "Dubai"
+    },
+    {
+      "lat": 47.7,
+      "lon": 9.2,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "A82267B4-FAFF-4549-BF1E-CED06210D776",
+          "filename": "A82267B4-FAFF-4549-BF1E-CED06210D776.jpeg",
+          "lat": 47.657505,
+          "lon": 9.176441666666667
+        }
+      ],
+      "place_name": "Baden-W\u00fcrttemberg"
+    },
+    {
+      "lat": 47.5,
+      "lon": 19.0,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "EF96465A-54C0-461C-8945-211FAA7AB8C4",
+          "filename": "EF96465A-54C0-461C-8945-211FAA7AB8C4.jpeg",
+          "lat": 47.505046666666665,
+          "lon": 19.04500833333333
+        },
+        {
+          "uuid": "2C53F77C-2043-48DF-AC20-E1FB251C36C1",
+          "filename": "2C53F77C-2043-48DF-AC20-E1FB251C36C1.jpeg",
+          "lat": 47.504983333333335,
+          "lon": 19.04435
+        }
+      ],
+      "place_name": "Budapest"
+    },
+    {
+      "lat": 54.4,
+      "lon": -2.9,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "2678FDD0-934C-4476-8EA6-967624C67930",
+          "filename": "2678FDD0-934C-4476-8EA6-967624C67930.jpeg",
+          "lat": 54.360528333333335,
+          "lon": -2.9420466666666667
+        },
+        {
+          "uuid": "180877E3-B3F7-4401-91B8-CEB08C46D9CE",
+          "filename": "180877E3-B3F7-4401-91B8-CEB08C46D9CE.jpeg",
+          "lat": 54.351371666666665,
+          "lon": -2.941655
+        },
+        {
+          "uuid": "A4FE74E3-C113-4AC9-A08F-BB8101DC7C5F",
+          "filename": "A4FE74E3-C113-4AC9-A08F-BB8101DC7C5F.jpeg",
+          "lat": 54.36707833333333,
+          "lon": -2.943995
+        }
+      ],
+      "place_name": "Westmorland and Furness"
+    },
+    {
+      "lat": 51.6,
+      "lon": -0.3,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "6321F2D2-FF75-476A-8FE3-7EF4A210D1B9",
+          "filename": "6321F2D2-FF75-476A-8FE3-7EF4A210D1B9.jpeg",
+          "lat": 51.56047,
+          "lon": -0.28037500000000004
+        },
+        {
+          "uuid": "27EBD7D9-2355-415F-B623-8B6DDA0ED51B",
+          "filename": "27EBD7D9-2355-415F-B623-8B6DDA0ED51B.mov",
+          "lat": 51.6016,
+          "lon": -0.2911
+        },
+        {
+          "uuid": "96E64C5B-F6EF-4997-94BA-AC768226E402",
+          "filename": "96E64C5B-F6EF-4997-94BA-AC768226E402.mov",
+          "lat": 51.6016,
+          "lon": -0.2911
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 30.1,
+      "lon": 31.2,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "619D4259-B3C1-47DD-B8F0-E601DC3A3002",
+          "filename": "619D4259-B3C1-47DD-B8F0-E601DC3A3002.jpeg",
+          "lat": 30.073277833333332,
+          "lon": 31.222641666666668
+        }
+      ],
+      "place_name": "Giza"
+    },
+    {
+      "lat": 28.6,
+      "lon": 77.2,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "AB4571D1-0B68-4B83-B121-1B2AAF45E28E",
+          "filename": "AB4571D1-0B68-4B83-B121-1B2AAF45E28E.jpeg",
+          "lat": 28.573166666666665,
+          "lon": 77.20858833333334
+        }
+      ],
+      "place_name": "New Delhi"
+    },
+    {
+      "lat": 41.7,
+      "lon": 44.8,
+      "count": 36,
+      "photos": [
+        {
+          "uuid": "5688DB4E-58BA-4258-9C1C-D34B05F2908F",
+          "filename": "5688DB4E-58BA-4258-9C1C-D34B05F2908F.jpeg",
+          "lat": 41.68803833333333,
+          "lon": 44.809333333333335
+        },
+        {
+          "uuid": "211F4075-9802-4FD5-8DA4-566EA84A967D",
+          "filename": "211F4075-9802-4FD5-8DA4-566EA84A967D.jpeg",
+          "lat": 41.6888,
+          "lon": 44.808705
+        },
+        {
+          "uuid": "B19413FC-DB2E-4F05-88B6-29BDD5584F80",
+          "filename": "B19413FC-DB2E-4F05-88B6-29BDD5584F80.jpeg",
+          "lat": 41.688045,
+          "lon": 44.809295
+        },
+        {
+          "uuid": "B51CD9F5-B556-43D9-8F47-F7F0085E6146",
+          "filename": "B51CD9F5-B556-43D9-8F47-F7F0085E6146.jpeg",
+          "lat": 41.688021666666664,
+          "lon": 44.80932
+        },
+        {
+          "uuid": "9F0269B8-28FD-4994-BB0C-E2A9898F14CE",
+          "filename": "9F0269B8-28FD-4994-BB0C-E2A9898F14CE.jpeg",
+          "lat": 41.68937,
+          "lon": 44.809145
+        },
+        {
+          "uuid": "589CBD3F-E3F0-4959-BE72-67E1CECE2A20",
+          "filename": "589CBD3F-E3F0-4959-BE72-67E1CECE2A20.jpeg",
+          "lat": 41.68798833333334,
+          "lon": 44.81001666666667
+        },
+        {
+          "uuid": "89A2DB09-44FE-4DD1-9973-7B5D5D498725",
+          "filename": "89A2DB09-44FE-4DD1-9973-7B5D5D498725.jpeg",
+          "lat": 41.68806166666667,
+          "lon": 44.80925333333333
+        },
+        {
+          "uuid": "5BB1E27D-F8A3-4C82-8ECE-E6ACEFFCF6C7",
+          "filename": "5BB1E27D-F8A3-4C82-8ECE-E6ACEFFCF6C7.jpeg",
+          "lat": 41.68808333333333,
+          "lon": 44.80921166666667
+        },
+        {
+          "uuid": "CA18042F-082A-42FA-B181-6CAC04FBB98A",
+          "filename": "CA18042F-082A-42FA-B181-6CAC04FBB98A.jpeg",
+          "lat": 41.68798833333334,
+          "lon": 44.809241666666665
+        },
+        {
+          "uuid": "DB9D55DF-7453-48A3-B1EA-4150FC13C106",
+          "filename": "DB9D55DF-7453-48A3-B1EA-4150FC13C106.jpeg",
+          "lat": 41.68816666666667,
+          "lon": 44.8093
+        }
+      ],
+      "place_name": "Tbilisi"
+    },
+    {
+      "lat": 41.8,
+      "lon": 44.7,
+      "count": 13,
+      "photos": [
+        {
+          "uuid": "59F02070-6A01-42C8-9847-7D70A6287471",
+          "filename": "59F02070-6A01-42C8-9847-7D70A6287471.jpeg",
+          "lat": 41.842245,
+          "lon": 44.72055833333334
+        },
+        {
+          "uuid": "7A9A19B1-894E-422F-8E6F-5B44F9D1BB3B",
+          "filename": "7A9A19B1-894E-422F-8E6F-5B44F9D1BB3B.jpeg",
+          "lat": 41.84193833333333,
+          "lon": 44.71998333333333
+        },
+        {
+          "uuid": "B5BABA73-3828-49FC-B245-8FCCBD71D737",
+          "filename": "B5BABA73-3828-49FC-B245-8FCCBD71D737.jpeg",
+          "lat": 41.84194166666666,
+          "lon": 44.72007
+        },
+        {
+          "uuid": "D2FAAB6A-2E08-4CFF-B50F-2F016D1E3647",
+          "filename": "D2FAAB6A-2E08-4CFF-B50F-2F016D1E3647.jpeg",
+          "lat": 41.841728333333336,
+          "lon": 44.72174666666667
+        },
+        {
+          "uuid": "F7C5A9EB-56C5-46E0-BDC4-0B8687A3FA94",
+          "filename": "F7C5A9EB-56C5-46E0-BDC4-0B8687A3FA94.jpeg",
+          "lat": 41.84216333333333,
+          "lon": 44.719966666666664
+        },
+        {
+          "uuid": "0B8D20BF-1009-42B4-A5BD-440FBC7248AE",
+          "filename": "0B8D20BF-1009-42B4-A5BD-440FBC7248AE.jpeg",
+          "lat": 41.842045,
+          "lon": 44.7203
+        },
+        {
+          "uuid": "9E5221FB-1DD5-40B9-9368-56C204CD9D11",
+          "filename": "9E5221FB-1DD5-40B9-9368-56C204CD9D11.jpeg",
+          "lat": 41.84171666666667,
+          "lon": 44.72200333333333
+        },
+        {
+          "uuid": "0B03453F-7D5C-48D2-A766-C937A2E5B593",
+          "filename": "0B03453F-7D5C-48D2-A766-C937A2E5B593.jpeg",
+          "lat": 41.841703333333335,
+          "lon": 44.722155
+        },
+        {
+          "uuid": "333B86D5-CD56-4F95-BE54-1B32668BDD0A",
+          "filename": "333B86D5-CD56-4F95-BE54-1B32668BDD0A.jpeg",
+          "lat": 41.84217833333334,
+          "lon": 44.720641666666666
+        },
+        {
+          "uuid": "912B2387-3EA1-48C1-8FD3-CCC7D3E8FD99",
+          "filename": "912B2387-3EA1-48C1-8FD3-CCC7D3E8FD99.jpeg",
+          "lat": 41.84217833333334,
+          "lon": 44.720641666666666
+        }
+      ],
+      "place_name": "Tbilisi"
+    },
+    {
+      "lat": 42.7,
+      "lon": 44.6,
+      "count": 12,
+      "photos": [
+        {
+          "uuid": "EB2C916A-F910-4AE5-8158-F0CE6DB8A7FB",
+          "filename": "EB2C916A-F910-4AE5-8158-F0CE6DB8A7FB.jpeg",
+          "lat": 42.658566666666665,
+          "lon": 44.638711666666666
+        },
+        {
+          "uuid": "76122B11-713E-4589-8091-01D16C8B2DD8",
+          "filename": "76122B11-713E-4589-8091-01D16C8B2DD8.jpeg",
+          "lat": 42.658675,
+          "lon": 44.638845
+        },
+        {
+          "uuid": "85F6C56C-DD3A-433A-8929-128BD78275FB",
+          "filename": "85F6C56C-DD3A-433A-8929-128BD78275FB.jpeg",
+          "lat": 42.65857166666667,
+          "lon": 44.638783333333336
+        },
+        {
+          "uuid": "46EC4638-B180-4F91-B4B0-D4EF5516A508",
+          "filename": "46EC4638-B180-4F91-B4B0-D4EF5516A508.jpeg",
+          "lat": 42.658521666666665,
+          "lon": 44.63878666666667
+        },
+        {
+          "uuid": "26CF2F1B-30A3-4AB8-9BC8-3D0131D87A99",
+          "filename": "26CF2F1B-30A3-4AB8-9BC8-3D0131D87A99.jpeg",
+          "lat": 42.658611666666665,
+          "lon": 44.63874166666667
+        },
+        {
+          "uuid": "1BD0DD2A-2AAD-4542-8EE7-D0BF5A1391FA",
+          "filename": "1BD0DD2A-2AAD-4542-8EE7-D0BF5A1391FA.jpeg",
+          "lat": 42.65853833333333,
+          "lon": 44.638691666666666
+        },
+        {
+          "uuid": "08887FCE-9892-4BFA-8C27-16874C8CE12B",
+          "filename": "08887FCE-9892-4BFA-8C27-16874C8CE12B.jpeg",
+          "lat": 42.658588333333334,
+          "lon": 44.638663333333334
+        },
+        {
+          "uuid": "B9AFFA5E-0519-4A57-8529-D8BAEBF5FDC5",
+          "filename": "B9AFFA5E-0519-4A57-8529-D8BAEBF5FDC5.jpeg",
+          "lat": 42.65862,
+          "lon": 44.638745
+        },
+        {
+          "uuid": "DD5F74D1-F947-419F-83A9-62D91266DD90",
+          "filename": "DD5F74D1-F947-419F-83A9-62D91266DD90.jpeg",
+          "lat": 42.658521666666665,
+          "lon": 44.63874666666667
+        },
+        {
+          "uuid": "417DBABC-4DDF-4D9B-959B-EB08A9F5AAD7",
+          "filename": "417DBABC-4DDF-4D9B-959B-EB08A9F5AAD7.jpeg",
+          "lat": 42.658541666666665,
+          "lon": 44.638711666666666
+        }
+      ],
+      "place_name": "Kazbegi Municipality"
+    },
+    {
+      "lat": 47.1,
+      "lon": 8.3,
+      "count": 10,
+      "photos": [
+        {
+          "uuid": "267C1E1B-D9B1-4743-9F5B-B60459797B01",
+          "filename": "267C1E1B-D9B1-4743-9F5B-B60459797B01.jpeg",
+          "lat": 47.0535,
+          "lon": 8.309766666666667
+        },
+        {
+          "uuid": "9E0EA3BA-A8ED-44DC-993A-67871C3B5BF2",
+          "filename": "9E0EA3BA-A8ED-44DC-993A-67871C3B5BF2.jpeg",
+          "lat": 47.05334716666667,
+          "lon": 8.33267
+        },
+        {
+          "uuid": "23F647B2-F354-4291-8819-4ECED44B00FF",
+          "filename": "23F647B2-F354-4291-8819-4ECED44B00FF.jpeg",
+          "lat": 47.050975,
+          "lon": 8.311896666666666
+        },
+        {
+          "uuid": "5C9BA372-7BC9-4B46-B274-855A97E75B17",
+          "filename": "5C9BA372-7BC9-4B46-B274-855A97E75B17.jpeg",
+          "lat": 47.05522216666667,
+          "lon": 8.322953333333333
+        },
+        {
+          "uuid": "5D5C704F-266B-4636-A83C-8E39592D3182",
+          "filename": "5D5C704F-266B-4636-A83C-8E39592D3182.jpeg",
+          "lat": 47.05375,
+          "lon": 8.309658333333333
+        },
+        {
+          "uuid": "C41EDEA7-0791-496D-A4AA-EF747243E08D",
+          "filename": "C41EDEA7-0791-496D-A4AA-EF747243E08D.jpeg",
+          "lat": 47.0511195,
+          "lon": 8.311983333333334
+        },
+        {
+          "uuid": "9C713920-08A7-42A9-A85B-777CFAC6E2B8",
+          "filename": "9C713920-08A7-42A9-A85B-777CFAC6E2B8.jpeg",
+          "lat": 47.051522166666665,
+          "lon": 8.308466666666666
+        },
+        {
+          "uuid": "217E8130-61FF-4677-A81E-C35C17E0B0F7",
+          "filename": "217E8130-61FF-4677-A81E-C35C17E0B0F7.jpeg",
+          "lat": 47.05110833333333,
+          "lon": 8.311995
+        },
+        {
+          "uuid": "ECE1B859-F9F4-4B1E-BBB1-7E16EAEFD584",
+          "filename": "ECE1B859-F9F4-4B1E-BBB1-7E16EAEFD584.jpeg",
+          "lat": 47.055952833333336,
+          "lon": 8.319005
+        },
+        {
+          "uuid": "CD19AE98-3A73-4F1C-BAAB-D78A38CB1190",
+          "filename": "CD19AE98-3A73-4F1C-BAAB-D78A38CB1190.jpeg",
+          "lat": 47.05292216666667,
+          "lon": 8.309061666666667
+        }
+      ],
+      "place_name": "Emmen"
+    },
+    {
+      "lat": 46.8,
+      "lon": 9.8,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "63BFA893-2A3A-4579-B2DC-A0B211F12405",
+          "filename": "63BFA893-2A3A-4579-B2DC-A0B211F12405.jpeg",
+          "lat": 46.79065833333333,
+          "lon": 9.815071666666666
+        },
+        {
+          "uuid": "3EAE8727-FCF5-481C-B6A6-F8C897582BEC",
+          "filename": "3EAE8727-FCF5-481C-B6A6-F8C897582BEC.jpeg",
+          "lat": 46.790661666666665,
+          "lon": 9.81508
+        }
+      ],
+      "place_name": "Davos"
+    },
+    {
+      "lat": 48.1,
+      "lon": 11.5,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "FEF0196C-2749-49EB-B6A4-7A490348C845",
+          "filename": "FEF0196C-2749-49EB-B6A4-7A490348C845.jpeg",
+          "lat": 48.13536116666667,
+          "lon": 11.548971666666667
+        }
+      ],
+      "place_name": "Munich"
+    },
+    {
+      "lat": 47.4,
+      "lon": 8.5,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "E38C9B27-3D96-43D6-BD8F-AEBAE39124F6",
+          "filename": "E38C9B27-3D96-43D6-BD8F-AEBAE39124F6.jpeg",
+          "lat": 47.36607,
+          "lon": 8.541313333333333
+        }
+      ],
+      "place_name": "Zurich"
+    },
+    {
+      "lat": -34.1,
+      "lon": 18.4,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "E38B71D2-A887-4C43-95CF-62FA578DAA3D",
+          "filename": "E38B71D2-A887-4C43-95CF-62FA578DAA3D.jpeg",
+          "lat": -34.07763333333333,
+          "lon": 18.35675
+        },
+        {
+          "uuid": "4BFAAECF-3EA4-45BC-AB47-532984FD65DD",
+          "filename": "4BFAAECF-3EA4-45BC-AB47-532984FD65DD.jpeg",
+          "lat": -34.07763333333333,
+          "lon": 18.35675
+        },
+        {
+          "uuid": "6B52F670-3199-4AD0-A92A-9AA952921026",
+          "filename": "6B52F670-3199-4AD0-A92A-9AA952921026.mov",
+          "lat": -34.0776,
+          "lon": 18.3567
+        }
+      ],
+      "place_name": "City of Cape Town"
+    },
+    {
+      "lat": 47.1,
+      "lon": 8.1,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "C83C0322-6749-401C-80ED-4628F7A43464",
+          "filename": "C83C0322-6749-401C-80ED-4628F7A43464.jpeg",
+          "lat": 47.091125,
+          "lon": 8.1048945
+        }
+      ],
+      "place_name": "Ruswil"
+    },
+    {
+      "lat": 42.2,
+      "lon": 44.7,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "DF6353D3-3174-4C9D-AD13-65A585F33A6C",
+          "filename": "DF6353D3-3174-4C9D-AD13-65A585F33A6C.jpeg",
+          "lat": 42.15076116666667,
+          "lon": 44.73905333333333
+        }
+      ],
+      "place_name": "Dusheti Municipality"
+    },
+    {
+      "lat": 42.1,
+      "lon": 44.8,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "B10015CC-F53F-40D2-A046-2650D47F1725",
+          "filename": "B10015CC-F53F-40D2-A046-2650D47F1725.jpeg",
+          "lat": 42.145602833333335,
+          "lon": 44.764795
+        }
+      ],
+      "place_name": "Dusheti Municipality"
+    },
+    {
+      "lat": -33.4,
+      "lon": 19.9,
+      "count": 9,
+      "photos": [
+        {
+          "uuid": "E73AD436-D128-4724-9307-36D54146774C",
+          "filename": "E73AD436-D128-4724-9307-36D54146774C.jpeg",
+          "lat": -33.35085333333333,
+          "lon": 19.928938333333335
+        },
+        {
+          "uuid": "49053DAA-2C25-4F45-BD9C-C0846C7A8F2B",
+          "filename": "49053DAA-2C25-4F45-BD9C-C0846C7A8F2B.jpeg",
+          "lat": -33.350883333333336,
+          "lon": 19.928958333333334
+        },
+        {
+          "uuid": "0FDA4A1D-944E-4F4B-88B1-B7CD0FC28CDF",
+          "filename": "0FDA4A1D-944E-4F4B-88B1-B7CD0FC28CDF.jpeg",
+          "lat": -33.36161666666667,
+          "lon": 19.924746666666667
+        },
+        {
+          "uuid": "87111CFB-3369-4D9F-9FF9-4C9D7B29D458",
+          "filename": "87111CFB-3369-4D9F-9FF9-4C9D7B29D458.jpeg",
+          "lat": -33.359413333333336,
+          "lon": 19.926936666666666
+        },
+        {
+          "uuid": "2A09A415-5136-4574-A119-1B731B7D3DB3",
+          "filename": "2A09A415-5136-4574-A119-1B731B7D3DB3.jpeg",
+          "lat": -33.35085333333333,
+          "lon": 19.928938333333335
+        },
+        {
+          "uuid": "696CD70E-32F9-4C2D-81AE-52F3151E53B2",
+          "filename": "696CD70E-32F9-4C2D-81AE-52F3151E53B2.jpeg",
+          "lat": -33.35800833333333,
+          "lon": 19.92917
+        },
+        {
+          "uuid": "7768A7E2-292B-437C-AADE-5E37B69A68EC",
+          "filename": "7768A7E2-292B-437C-AADE-5E37B69A68EC.jpeg",
+          "lat": -33.369011666666665,
+          "lon": 19.895546666666668
+        },
+        {
+          "uuid": "7CAD4BAD-8FC6-4967-BC98-91AFD08D990C",
+          "filename": "7CAD4BAD-8FC6-4967-BC98-91AFD08D990C.jpeg",
+          "lat": -33.350845,
+          "lon": 19.929013333333334
+        },
+        {
+          "uuid": "38ED4270-5372-4282-B3EE-0911ABAE3185",
+          "filename": "38ED4270-5372-4282-B3EE-0911ABAE3185.jpeg",
+          "lat": -33.359413333333336,
+          "lon": 19.926936666666666
+        }
+      ],
+      "place_name": "Breede Valley Local Municipality"
+    },
+    {
+      "lat": -34.2,
+      "lon": 18.5,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "469232B3-FBAA-498D-88F7-81B551F6E5AA",
+          "filename": "469232B3-FBAA-498D-88F7-81B551F6E5AA.jpeg",
+          "lat": -34.196025,
+          "lon": 18.45047
+        },
+        {
+          "uuid": "FA16A8B1-45B4-433A-B66E-200D349333E2",
+          "filename": "FA16A8B1-45B4-433A-B66E-200D349333E2.jpeg",
+          "lat": -34.19602166666667,
+          "lon": 18.450455
+        }
+      ],
+      "place_name": "Western Cape"
+    },
+    {
+      "lat": -34.4,
+      "lon": 19.2,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "F59BF933-29C5-4991-8154-7B481878B7DC",
+          "filename": "F59BF933-29C5-4991-8154-7B481878B7DC.jpeg",
+          "lat": -34.41647,
+          "lon": 19.1649445
+        }
+      ],
+      "place_name": "Overstrand Local Municipality"
+    },
+    {
+      "lat": 47.5,
+      "lon": 9.7,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "DFC01D58-D840-4134-8527-EFCC904B6D0C",
+          "filename": "DFC01D58-D840-4134-8527-EFCC904B6D0C.jpeg",
+          "lat": 47.54418666666667,
+          "lon": 9.684021666666666
+        }
+      ],
+      "place_name": "Bregenz"
+    },
+    {
+      "lat": 47.6,
+      "lon": 9.6,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "D75E7705-E4CA-43CF-B03F-BF498B516F03",
+          "filename": "D75E7705-E4CA-43CF-B03F-BF498B516F03.heic",
+          "lat": 47.583038333333334,
+          "lon": 9.615196666666666
+        }
+      ],
+      "place_name": "Kressbronn am Bodensee"
+    },
+    {
+      "lat": 52.5,
+      "lon": 13.5,
+      "count": 17,
+      "photos": [
+        {
+          "uuid": "1553C6AB-7D94-4AF1-AAF2-667771D4DA72",
+          "filename": "1553C6AB-7D94-4AF1-AAF2-667771D4DA72.jpeg",
+          "lat": 52.509463333333336,
+          "lon": 13.45833
+        },
+        {
+          "uuid": "53D69963-B9EB-498A-BF43-99026C64E7DF",
+          "filename": "53D69963-B9EB-498A-BF43-99026C64E7DF.jpeg",
+          "lat": 52.50947,
+          "lon": 13.458216666666667
+        },
+        {
+          "uuid": "ACC2E1B7-6037-4488-8F1A-4602FEA0612A",
+          "filename": "ACC2E1B7-6037-4488-8F1A-4602FEA0612A.jpeg",
+          "lat": 52.50949166666667,
+          "lon": 13.458296666666667
+        },
+        {
+          "uuid": "16357E45-5721-4F07-B2B2-62C698B043A3",
+          "filename": "16357E45-5721-4F07-B2B2-62C698B043A3.jpeg",
+          "lat": 52.50945,
+          "lon": 13.45835
+        },
+        {
+          "uuid": "EB373AE3-8AC0-4D82-A055-BCB427D8996B",
+          "filename": "EB373AE3-8AC0-4D82-A055-BCB427D8996B.jpeg",
+          "lat": 52.511495,
+          "lon": 13.455738333333333
+        },
+        {
+          "uuid": "C0B73E37-5A58-41DF-8DD3-521B595D23D7",
+          "filename": "C0B73E37-5A58-41DF-8DD3-521B595D23D7.jpeg",
+          "lat": 52.511403333333334,
+          "lon": 13.455841666666666
+        },
+        {
+          "uuid": "1979CBCC-CC95-4945-9C6C-0CD255EB0D0F",
+          "filename": "1979CBCC-CC95-4945-9C6C-0CD255EB0D0F.jpeg",
+          "lat": 52.51145833333333,
+          "lon": 13.455925
+        },
+        {
+          "uuid": "FC293B77-27B0-48F0-822D-793AE8A87233",
+          "filename": "FC293B77-27B0-48F0-822D-793AE8A87233.jpeg",
+          "lat": 52.512345,
+          "lon": 13.454811666666666
+        },
+        {
+          "uuid": "6324DFC4-9629-4E91-BF11-D55C6481B918",
+          "filename": "6324DFC4-9629-4E91-BF11-D55C6481B918.jpeg",
+          "lat": 52.511646666666664,
+          "lon": 13.455778333333333
+        },
+        {
+          "uuid": "B218D63A-7F74-4457-BAF8-BE358C80042E",
+          "filename": "B218D63A-7F74-4457-BAF8-BE358C80042E.jpeg",
+          "lat": 52.51167,
+          "lon": 13.455788333333333
+        }
+      ],
+      "place_name": "Berlin"
+    },
+    {
+      "lat": 40.4,
+      "lon": -3.7,
+      "count": 22,
+      "photos": [
+        {
+          "uuid": "54AE6FE1-4EFF-4D12-8485-C67E5B7FD863",
+          "filename": "54AE6FE1-4EFF-4D12-8485-C67E5B7FD863.jpeg",
+          "lat": 40.42238833333333,
+          "lon": -3.7016883333333332
+        },
+        {
+          "uuid": "D544DC4F-8B83-48BD-9C94-4F217ED4D41D",
+          "filename": "D544DC4F-8B83-48BD-9C94-4F217ED4D41D.jpeg",
+          "lat": 40.42119666666667,
+          "lon": -3.697155
+        },
+        {
+          "uuid": "922CDFF9-A2DA-44EB-A66D-562059C5DCFA",
+          "filename": "922CDFF9-A2DA-44EB-A66D-562059C5DCFA.jpeg",
+          "lat": 40.42117833333333,
+          "lon": -3.6970533333333333
+        },
+        {
+          "uuid": "FBFA77C2-A7BC-4FF2-870D-520265F3D2BA",
+          "filename": "FBFA77C2-A7BC-4FF2-870D-520265F3D2BA.jpeg",
+          "lat": 40.406778333333335,
+          "lon": -3.6897416666666665
+        },
+        {
+          "uuid": "5064FA8F-DA42-4033-9B9D-541396643BEA",
+          "filename": "5064FA8F-DA42-4033-9B9D-541396643BEA.jpeg",
+          "lat": 40.42119666666667,
+          "lon": -3.697075
+        },
+        {
+          "uuid": "E9048817-A3E7-40C6-B8A2-87778EF229E3",
+          "filename": "E9048817-A3E7-40C6-B8A2-87778EF229E3.jpeg",
+          "lat": 40.42118833333333,
+          "lon": -3.6970883333333333
+        },
+        {
+          "uuid": "D774626B-6BE1-4884-9B72-3E071D629553",
+          "filename": "D774626B-6BE1-4884-9B72-3E071D629553.jpeg",
+          "lat": 40.42120333333333,
+          "lon": -3.69707
+        },
+        {
+          "uuid": "1BD98D76-5663-49F5-BC9E-EE2B607AEB19",
+          "filename": "1BD98D76-5663-49F5-BC9E-EE2B607AEB19.jpeg",
+          "lat": 40.423705,
+          "lon": -3.7054716666666665
+        },
+        {
+          "uuid": "1EE5439A-C03F-41E2-B5D6-6BC9BD817E45",
+          "filename": "1EE5439A-C03F-41E2-B5D6-6BC9BD817E45.jpeg",
+          "lat": 40.42118,
+          "lon": -3.697208333333333
+        },
+        {
+          "uuid": "F64F97B3-0E3B-42F6-BD08-1F7EF78D6DBB",
+          "filename": "F64F97B3-0E3B-42F6-BD08-1F7EF78D6DBB.jpeg",
+          "lat": 40.42118,
+          "lon": -3.697208333333333
+        }
+      ],
+      "place_name": "Madrid"
+    },
+    {
+      "lat": 39.5,
+      "lon": 2.5,
+      "count": 11,
+      "photos": [
+        {
+          "uuid": "B3BDDCCE-F534-4703-86EE-2ECC465FC19F",
+          "filename": "B3BDDCCE-F534-4703-86EE-2ECC465FC19F.jpeg",
+          "lat": 39.475071666666665,
+          "lon": 2.522736666666667
+        },
+        {
+          "uuid": "BC3A2755-66B5-4420-A51A-41BD0BD0E962",
+          "filename": "BC3A2755-66B5-4420-A51A-41BD0BD0E962.jpeg",
+          "lat": 39.475071666666665,
+          "lon": 2.5207283333333335
+        },
+        {
+          "uuid": "DA2F20EF-FFFB-412C-8A1B-939BF0F49EFF",
+          "filename": "DA2F20EF-FFFB-412C-8A1B-939BF0F49EFF.jpeg",
+          "lat": 39.47508666666667,
+          "lon": 2.5206666666666666
+        },
+        {
+          "uuid": "32673A9D-2AA2-40E1-A488-B4C558C53AFB",
+          "filename": "32673A9D-2AA2-40E1-A488-B4C558C53AFB.jpeg",
+          "lat": 39.47503666666667,
+          "lon": 2.5206333333333335
+        },
+        {
+          "uuid": "F90ECF96-4F6C-463E-8666-3986576DAC56",
+          "filename": "F90ECF96-4F6C-463E-8666-3986576DAC56.jpeg",
+          "lat": 39.47508666666667,
+          "lon": 2.5206666666666666
+        },
+        {
+          "uuid": "B7065F66-D439-4E6F-99D3-5C82A313EB8D",
+          "filename": "B7065F66-D439-4E6F-99D3-5C82A313EB8D.jpeg",
+          "lat": 39.475071666666665,
+          "lon": 2.5207283333333335
+        },
+        {
+          "uuid": "1AAB228C-4404-4C86-AE3C-722EB122CBC9",
+          "filename": "1AAB228C-4404-4C86-AE3C-722EB122CBC9.jpeg",
+          "lat": 39.47508666666667,
+          "lon": 2.5206666666666666
+        },
+        {
+          "uuid": "D26E2815-5966-4257-876D-C723D550801C",
+          "filename": "D26E2815-5966-4257-876D-C723D550801C.jpeg",
+          "lat": 39.475071666666665,
+          "lon": 2.5207283333333335
+        },
+        {
+          "uuid": "BF483766-7DF1-4781-A47E-41DCF98BBD7F",
+          "filename": "BF483766-7DF1-4781-A47E-41DCF98BBD7F.jpeg",
+          "lat": 39.475055,
+          "lon": 2.520653333333333
+        },
+        {
+          "uuid": "42AC3938-E951-42CD-9F99-F194A7509211",
+          "filename": "42AC3938-E951-42CD-9F99-F194A7509211.jpeg",
+          "lat": 39.475071666666665,
+          "lon": 2.5207283333333335
+        }
+      ],
+      "place_name": "Calvi\u00e0"
+    },
+    {
+      "lat": 39.9,
+      "lon": -4.0,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "1A32BB5F-68E1-4A34-BA0B-3E6D038C91D3",
+          "filename": "1A32BB5F-68E1-4A34-BA0B-3E6D038C91D3.jpeg",
+          "lat": 39.85973333333333,
+          "lon": -4.0212195
+        },
+        {
+          "uuid": "64B61120-EB8F-4022-A4C0-790349F6CC6C",
+          "filename": "64B61120-EB8F-4022-A4C0-790349F6CC6C.jpeg",
+          "lat": 39.85976333333333,
+          "lon": -4.02085
+        },
+        {
+          "uuid": "8B3098DB-CC58-4806-AED3-55C22F5B41F3",
+          "filename": "8B3098DB-CC58-4806-AED3-55C22F5B41F3.jpeg",
+          "lat": 39.859745,
+          "lon": -4.0212695
+        },
+        {
+          "uuid": "9212EECF-F9A7-43B8-9F51-80337CBC6BAA",
+          "filename": "9212EECF-F9A7-43B8-9F51-80337CBC6BAA.jpeg",
+          "lat": 39.859766666666665,
+          "lon": -4.0212195
+        }
+      ],
+      "place_name": "Toledo"
+    },
+    {
+      "lat": 48.2,
+      "lon": 11.6,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "F7EBEE58-08C3-4826-9F2B-B081099E826D",
+          "filename": "F7EBEE58-08C3-4826-9F2B-B081099E826D.jpeg",
+          "lat": 48.15972216666667,
+          "lon": 11.569958333333334
+        }
+      ],
+      "place_name": "Munich"
+    },
+    {
+      "lat": 28.6,
+      "lon": 77.1,
+      "count": 14,
+      "photos": [
+        {
+          "uuid": "D0954CF3-6B8C-452E-9FEF-E774C0CA4C97",
+          "filename": "D0954CF3-6B8C-452E-9FEF-E774C0CA4C97.jpeg",
+          "lat": 28.555845,
+          "lon": 77.08532783333334
+        },
+        {
+          "uuid": "8F2E8943-A59C-4F7F-A24F-9C01842BB585",
+          "filename": "8F2E8943-A59C-4F7F-A24F-9C01842BB585.jpeg",
+          "lat": 28.556003333333333,
+          "lon": 77.08519716666666
+        },
+        {
+          "uuid": "3D1199F3-45E4-47F3-8D7A-4B2E254B5BD9",
+          "filename": "3D1199F3-45E4-47F3-8D7A-4B2E254B5BD9.jpeg",
+          "lat": 28.555655,
+          "lon": 77.0854555
+        },
+        {
+          "uuid": "EC047605-A8B1-45E1-A121-BCE1C36FDF13",
+          "filename": "EC047605-A8B1-45E1-A121-BCE1C36FDF13.jpeg",
+          "lat": 28.55598833333333,
+          "lon": 77.0852055
+        },
+        {
+          "uuid": "3E3D2574-7492-4335-B56B-893AD3814910",
+          "filename": "3E3D2574-7492-4335-B56B-893AD3814910.jpeg",
+          "lat": 28.555908333333335,
+          "lon": 77.0852805
+        },
+        {
+          "uuid": "6BDCFB20-8B59-4DF3-993B-16ACF490C27B",
+          "filename": "6BDCFB20-8B59-4DF3-993B-16ACF490C27B.jpeg",
+          "lat": 28.555875,
+          "lon": 77.08529716666666
+        },
+        {
+          "uuid": "9D873B87-FB97-4604-8871-67F6851D72A4",
+          "filename": "9D873B87-FB97-4604-8871-67F6851D72A4.jpeg",
+          "lat": 28.5557,
+          "lon": 77.08543333333333
+        },
+        {
+          "uuid": "EBCC9723-3629-47D4-B50B-7C495C81BC9C",
+          "filename": "EBCC9723-3629-47D4-B50B-7C495C81BC9C.jpeg",
+          "lat": 28.555913333333333,
+          "lon": 77.08525833333333
+        },
+        {
+          "uuid": "554EE7B7-B25A-4972-AFA2-42A068E5FE0E",
+          "filename": "554EE7B7-B25A-4972-AFA2-42A068E5FE0E.jpeg",
+          "lat": 28.556,
+          "lon": 77.08521383333333
+        },
+        {
+          "uuid": "10222C60-7BD0-48CC-9B6D-DA2932CA347C",
+          "filename": "10222C60-7BD0-48CC-9B6D-DA2932CA347C.jpeg",
+          "lat": 28.555721666666667,
+          "lon": 77.08541116666666
+        }
+      ],
+      "place_name": "New Delhi"
+    },
+    {
+      "lat": 30.2,
+      "lon": 74.2,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "EDE099B7-477D-478B-B30E-B31B2B3CBE1F",
+          "filename": "EDE099B7-477D-478B-B30E-B31B2B3CBE1F.jpeg",
+          "lat": 30.150011166666665,
+          "lon": 74.20545833333334
+        },
+        {
+          "uuid": "4C91842F-FC93-48C0-8150-B316F180218B",
+          "filename": "4C91842F-FC93-48C0-8150-B316F180218B.jpeg",
+          "lat": 30.160647166666667,
+          "lon": 74.22636333333334
+        }
+      ],
+      "place_name": "Abohar"
+    },
+    {
+      "lat": 30.1,
+      "lon": 74.2,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "83443944-6007-468F-BE6B-2FD67C74E6F5",
+          "filename": "83443944-6007-468F-BE6B-2FD67C74E6F5.jpeg",
+          "lat": 30.149736166666667,
+          "lon": 74.20588666666667
+        }
+      ],
+      "place_name": "Abohar"
+    },
+    {
+      "lat": 55.7,
+      "lon": 12.5,
+      "count": 17,
+      "photos": [
+        {
+          "uuid": "63DF07E6-1E15-41EF-9F20-FF772DAEB659",
+          "filename": "63DF07E6-1E15-41EF-9F20-FF772DAEB659.jpeg",
+          "lat": 55.663175,
+          "lon": 12.509555
+        },
+        {
+          "uuid": "E8C63618-C611-45E7-8882-F66E5B22E0F5",
+          "filename": "E8C63618-C611-45E7-8882-F66E5B22E0F5.jpeg",
+          "lat": 55.66319166666667,
+          "lon": 12.509516666666666
+        },
+        {
+          "uuid": "EF39EE65-4215-4731-9377-6839D3192E33",
+          "filename": "EF39EE65-4215-4731-9377-6839D3192E33.jpeg",
+          "lat": 55.65888666666667,
+          "lon": 12.535325
+        },
+        {
+          "uuid": "FBF7491C-B841-44B3-A5A7-6865560F6B56",
+          "filename": "FBF7491C-B841-44B3-A5A7-6865560F6B56.jpeg",
+          "lat": 55.65884666666667,
+          "lon": 12.53525
+        },
+        {
+          "uuid": "C0188B1E-B1EA-44CA-9B10-36BD305303F8",
+          "filename": "C0188B1E-B1EA-44CA-9B10-36BD305303F8.jpeg",
+          "lat": 55.658858333333335,
+          "lon": 12.535238333333334
+        },
+        {
+          "uuid": "601C9BC9-085A-42CF-87C0-247A002035B5",
+          "filename": "601C9BC9-085A-42CF-87C0-247A002035B5.jpeg",
+          "lat": 55.658858333333335,
+          "lon": 12.535295
+        },
+        {
+          "uuid": "CE252EA9-F6A6-42DC-8A90-D813B3660837",
+          "filename": "CE252EA9-F6A6-42DC-8A90-D813B3660837.jpeg",
+          "lat": 55.65887,
+          "lon": 12.53522
+        },
+        {
+          "uuid": "898F448C-B357-48B5-8F40-03C97AE877EE",
+          "filename": "898F448C-B357-48B5-8F40-03C97AE877EE.jpeg",
+          "lat": 55.658855,
+          "lon": 12.535366666666667
+        },
+        {
+          "uuid": "D5FD177E-DB1C-4F28-A571-BF2348451ECE",
+          "filename": "D5FD177E-DB1C-4F28-A571-BF2348451ECE.jpeg",
+          "lat": 55.65885333333333,
+          "lon": 12.535288333333334
+        },
+        {
+          "uuid": "E7A89EE6-CD23-4480-92B9-B0E667889477",
+          "filename": "E7A89EE6-CD23-4480-92B9-B0E667889477.jpeg",
+          "lat": 55.658905,
+          "lon": 12.53523
+        }
+      ],
+      "place_name": "Copenhagen"
+    },
+    {
+      "lat": 15.6,
+      "lon": 73.7,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "340C88AD-1509-478D-B4DA-AD0CC27914C5",
+          "filename": "340C88AD-1509-478D-B4DA-AD0CC27914C5.jpeg",
+          "lat": 15.570038333333333,
+          "lon": 73.74301166666666
+        }
+      ],
+      "place_name": "India"
+    },
+    {
+      "lat": 51.6,
+      "lon": -0.1,
+      "count": 304,
+      "photos": [
+        {
+          "uuid": "3B64EAB0-7247-40D8-8990-996EAAC9190B",
+          "filename": "3B64EAB0-7247-40D8-8990-996EAAC9190B.heic",
+          "lat": 51.56796333333333,
+          "lon": -0.1286805
+        },
+        {
+          "uuid": "B79A6E08-BBFA-4566-BF30-9F3081953295",
+          "filename": "B79A6E08-BBFA-4566-BF30-9F3081953295.heic",
+          "lat": 51.567946666666664,
+          "lon": -0.1286805
+        },
+        {
+          "uuid": "A62B9477-3E38-4A0F-9809-2720713D730E",
+          "filename": "A62B9477-3E38-4A0F-9809-2720713D730E.heic",
+          "lat": 51.567945,
+          "lon": -0.12869166666666668
+        },
+        {
+          "uuid": "52E05BB5-1D40-4DEB-BD9A-391F4DB91EDF",
+          "filename": "52E05BB5-1D40-4DEB-BD9A-391F4DB91EDF.heic",
+          "lat": 51.56778333333333,
+          "lon": -0.12853333333333333
+        },
+        {
+          "uuid": "FCB7C659-1141-4E18-8122-7A8CB47C78E9",
+          "filename": "FCB7C659-1141-4E18-8122-7A8CB47C78E9.heic",
+          "lat": 51.567995,
+          "lon": -0.12892216666666667
+        },
+        {
+          "uuid": "8C6429D3-9E15-4F9B-B35B-34219600896B",
+          "filename": "8C6429D3-9E15-4F9B-B35B-34219600896B.heic",
+          "lat": 51.56797,
+          "lon": -0.12876116666666668
+        },
+        {
+          "uuid": "33A993CB-C171-494C-ABCC-5ABB7435F888",
+          "filename": "33A993CB-C171-494C-ABCC-5ABB7435F888.heic",
+          "lat": 51.567995,
+          "lon": -0.1284445
+        },
+        {
+          "uuid": "0EF1382D-2AA3-448E-A8B2-E9EFC0A4C1D5",
+          "filename": "0EF1382D-2AA3-448E-A8B2-E9EFC0A4C1D5.heic",
+          "lat": 51.567875,
+          "lon": -0.1284695
+        },
+        {
+          "uuid": "2F8458C8-FAE7-4F87-8E4D-DF26DCD19C72",
+          "filename": "2F8458C8-FAE7-4F87-8E4D-DF26DCD19C72.heic",
+          "lat": 51.568005,
+          "lon": -0.12866383333333334
+        },
+        {
+          "uuid": "366F572E-CE1A-40C5-8E9C-A261B7728BCB",
+          "filename": "366F572E-CE1A-40C5-8E9C-A261B7728BCB.heic",
+          "lat": 51.56781333333333,
+          "lon": -0.12853333333333333
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 51.5,
+      "lon": -0.2,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "E31E1B58-0EF8-48C0-9FAC-1FD7A12308EC",
+          "filename": "E31E1B58-0EF8-48C0-9FAC-1FD7A12308EC.heic",
+          "lat": 51.521678333333334,
+          "lon": -0.1603695
+        },
+        {
+          "uuid": "143B07E8-180C-4ACF-89D7-A0CB6F151361",
+          "filename": "143B07E8-180C-4ACF-89D7-A0CB6F151361.heic",
+          "lat": 51.52290833333333,
+          "lon": -0.16249450000000001
+        },
+        {
+          "uuid": "33886890-4059-4548-988C-35F1DAFAB2D7",
+          "filename": "33886890-4059-4548-988C-35F1DAFAB2D7.heic",
+          "lat": 51.52131333333333,
+          "lon": -0.1602305
+        },
+        {
+          "uuid": "CEC383BD-CF12-40D0-BE47-2FC181B15750",
+          "filename": "CEC383BD-CF12-40D0-BE47-2FC181B15750.heic",
+          "lat": 51.45788,
+          "lon": -0.243805
+        },
+        {
+          "uuid": "D83BDEB6-2886-4F7D-8545-AEAC65FF9A83",
+          "filename": "D83BDEB6-2886-4F7D-8545-AEAC65FF9A83.heic",
+          "lat": 51.516525,
+          "lon": -0.1536111666666667
+        },
+        {
+          "uuid": "3FC741C9-8193-40B1-84E3-3B8C954A0329",
+          "filename": "3FC741C9-8193-40B1-84E3-3B8C954A0329.heic",
+          "lat": 51.51733,
+          "lon": -0.15394166666666667
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 51.6,
+      "lon": -0.2,
+      "count": 12,
+      "photos": [
+        {
+          "uuid": "5DFC19AD-B962-4FEB-B9C9-250A252B6A65",
+          "filename": "5DFC19AD-B962-4FEB-B9C9-250A252B6A65.mov",
+          "lat": 51.6238,
+          "lon": -0.1807
+        },
+        {
+          "uuid": "78C339CB-8830-4B20-A001-E6F0AF325628",
+          "filename": "78C339CB-8830-4B20-A001-E6F0AF325628.mov",
+          "lat": 51.6238,
+          "lon": -0.1808
+        },
+        {
+          "uuid": "853A1A39-22B8-4BDD-BA41-877E94E97552",
+          "filename": "853A1A39-22B8-4BDD-BA41-877E94E97552.heic",
+          "lat": 51.570928333333335,
+          "lon": -0.193995
+        },
+        {
+          "uuid": "87BE5994-D635-47E9-96E0-B2D5327BF36D",
+          "filename": "87BE5994-D635-47E9-96E0-B2D5327BF36D.mov",
+          "lat": 51.5666,
+          "lon": -0.187
+        },
+        {
+          "uuid": "8E52271F-CC90-4BF6-8200-8B76346CC7F5",
+          "filename": "8E52271F-CC90-4BF6-8200-8B76346CC7F5.mov",
+          "lat": 51.5666,
+          "lon": -0.1872
+        },
+        {
+          "uuid": "835AF88F-11E4-4318-9E47-8F9383BD8AE0",
+          "filename": "835AF88F-11E4-4318-9E47-8F9383BD8AE0.heic",
+          "lat": 51.57118833333333,
+          "lon": -0.19373333333333334
+        },
+        {
+          "uuid": "6C758F0E-5A19-401A-9D4A-6D6F96DE7BEE",
+          "filename": "6C758F0E-5A19-401A-9D4A-6D6F96DE7BEE.heic",
+          "lat": 51.59513,
+          "lon": -0.247795
+        },
+        {
+          "uuid": "A7DD69B1-752A-485C-BA7F-236F179D591F",
+          "filename": "A7DD69B1-752A-485C-BA7F-236F179D591F.mov",
+          "lat": 51.5612,
+          "lon": -0.155
+        },
+        {
+          "uuid": "5F3159A1-6CEB-42C0-B0CE-5EA318631D58",
+          "filename": "5F3159A1-6CEB-42C0-B0CE-5EA318631D58.mov",
+          "lat": 51.5717,
+          "lon": -0.1932
+        },
+        {
+          "uuid": "76BC0529-0A93-4F6B-A74B-16A13084CF3F",
+          "filename": "76BC0529-0A93-4F6B-A74B-16A13084CF3F.mov",
+          "lat": 51.5718,
+          "lon": -0.1932
+        }
+      ],
+      "place_name": "Greater London"
+    },
+    {
+      "lat": 30.9,
+      "lon": 75.8,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "3596BCA7-6723-46F8-9E13-3FA1066D232A",
+          "filename": "3596BCA7-6723-46F8-9E13-3FA1066D232A.mov",
+          "lat": 30.9019,
+          "lon": 75.8296
+        },
+        {
+          "uuid": "38D0106C-5B30-4B0F-8C98-FDE79ECCAA2A",
+          "filename": "38D0106C-5B30-4B0F-8C98-FDE79ECCAA2A.heic",
+          "lat": 30.88688,
+          "lon": 75.823655
+        },
+        {
+          "uuid": "17872EA0-72EB-4DB2-9714-EF77AF0B34E0",
+          "filename": "17872EA0-72EB-4DB2-9714-EF77AF0B34E0.heic",
+          "lat": 30.886905,
+          "lon": 75.82350333333333
+        },
+        {
+          "uuid": "1806A523-5EB0-4880-A15B-FC59F23A6580",
+          "filename": "1806A523-5EB0-4880-A15B-FC59F23A6580.heic",
+          "lat": 30.888661666666668,
+          "lon": 75.836625
+        },
+        {
+          "uuid": "F79C0734-6192-4B1B-94A5-882C2617AD62",
+          "filename": "F79C0734-6192-4B1B-94A5-882C2617AD62.heic",
+          "lat": 30.888578333333335,
+          "lon": 75.83657
+        }
+      ],
+      "place_name": "Ludhiana"
+    },
+    {
+      "lat": 30.9,
+      "lon": 74.8,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "540A2DA6-F3C1-42AB-A1FD-4250C0A79992",
+          "filename": "540A2DA6-F3C1-42AB-A1FD-4250C0A79992.heic",
+          "lat": 30.87023,
+          "lon": 74.76926333333333
+        },
+        {
+          "uuid": "3192F68D-82A6-4B49-B85F-1F70128C9978",
+          "filename": "3192F68D-82A6-4B49-B85F-1F70128C9978.heic",
+          "lat": 30.870316666666668,
+          "lon": 74.76841666666667
+        }
+      ],
+      "place_name": "Firozpur Tahsil"
+    },
+    {
+      "lat": 30.8,
+      "lon": 75.7,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "DCAE22C9-C4C0-4D9F-8DEC-995395694E5F",
+          "filename": "DCAE22C9-C4C0-4D9F-8DEC-995395694E5F.mov",
+          "lat": 30.8034,
+          "lon": 75.6545
+        },
+        {
+          "uuid": "99AB53FE-8166-4002-A76B-9C49D96E708F",
+          "filename": "99AB53FE-8166-4002-A76B-9C49D96E708F.heic",
+          "lat": 30.803233333333335,
+          "lon": 75.65439666666667
+        },
+        {
+          "uuid": "7834581A-55F3-419F-BF5E-F719B5D0F2C3",
+          "filename": "7834581A-55F3-419F-BF5E-F719B5D0F2C3.heic",
+          "lat": 30.803238333333333,
+          "lon": 75.65439666666667
+        }
+      ],
+      "place_name": "Ludhiana (West) Tahsil"
+    },
+    {
+      "lat": 25.2,
+      "lon": 55.6,
+      "count": 14,
+      "photos": [
+        {
+          "uuid": "BEC0AE0A-5B2F-4E1D-8BDD-B6B6516F18AF",
+          "filename": "BEC0AE0A-5B2F-4E1D-8BDD-B6B6516F18AF.heic",
+          "lat": 25.179388333333332,
+          "lon": 55.62921333333333
+        },
+        {
+          "uuid": "7BF87251-F4A1-43EE-AA92-D396479CF662",
+          "filename": "7BF87251-F4A1-43EE-AA92-D396479CF662.heic",
+          "lat": 25.181805,
+          "lon": 55.62957
+        },
+        {
+          "uuid": "5DDD0FC4-2C26-40C9-A913-E1FD1A026EF8",
+          "filename": "5DDD0FC4-2C26-40C9-A913-E1FD1A026EF8.heic",
+          "lat": 25.179496666666665,
+          "lon": 55.628525
+        },
+        {
+          "uuid": "6090D8B5-4F4F-4F27-8EE5-A5FC2AC49284",
+          "filename": "6090D8B5-4F4F-4F27-8EE5-A5FC2AC49284.heic",
+          "lat": 25.181863333333332,
+          "lon": 55.629241666666665
+        },
+        {
+          "uuid": "60201C07-6284-4287-A35E-038138A6BBA0",
+          "filename": "60201C07-6284-4287-A35E-038138A6BBA0.mov",
+          "lat": 25.1795,
+          "lon": 55.6285
+        },
+        {
+          "uuid": "67F96EE2-4EC1-466E-BE1D-1ACD876CF1DE",
+          "filename": "67F96EE2-4EC1-466E-BE1D-1ACD876CF1DE.heic",
+          "lat": 25.180183333333332,
+          "lon": 55.62871666666667
+        },
+        {
+          "uuid": "AB4081B9-8478-4E4D-96EC-3253FB0948B1",
+          "filename": "AB4081B9-8478-4E4D-96EC-3253FB0948B1.mov",
+          "lat": 25.1795,
+          "lon": 55.6285
+        },
+        {
+          "uuid": "9EA69F48-E7E9-491C-9D49-049E2F50C2E5",
+          "filename": "9EA69F48-E7E9-491C-9D49-049E2F50C2E5.mov",
+          "lat": 25.1795,
+          "lon": 55.6285
+        },
+        {
+          "uuid": "B4A5CA5F-6D51-45E6-8CCE-3B7B0D861EA1",
+          "filename": "B4A5CA5F-6D51-45E6-8CCE-3B7B0D861EA1.heic",
+          "lat": 25.18038,
+          "lon": 55.62851333333333
+        },
+        {
+          "uuid": "8361DF0D-15D3-45E9-A825-22AFC8F35994",
+          "filename": "8361DF0D-15D3-45E9-A825-22AFC8F35994.heic",
+          "lat": 25.179258333333333,
+          "lon": 55.629508333333334
+        }
+      ],
+      "place_name": "Dubai"
+    },
+    {
+      "lat": 25.3,
+      "lon": 55.3,
+      "count": 9,
+      "photos": [
+        {
+          "uuid": "141A78E4-D18C-4E9F-9DEE-3ABB7A704D47",
+          "filename": "141A78E4-D18C-4E9F-9DEE-3ABB7A704D47.mov",
+          "lat": 25.2651,
+          "lon": 55.3005
+        },
+        {
+          "uuid": "DF8287E1-429F-4C0F-9DBF-0A32CB734838",
+          "filename": "DF8287E1-429F-4C0F-9DBF-0A32CB734838.mov",
+          "lat": 25.265,
+          "lon": 55.3005
+        },
+        {
+          "uuid": "17C9C6DC-686B-48AD-A3C2-B46B05DA2802",
+          "filename": "17C9C6DC-686B-48AD-A3C2-B46B05DA2802.mov",
+          "lat": 25.2651,
+          "lon": 55.3004
+        },
+        {
+          "uuid": "5ADDE88B-447E-421B-A113-A4B9B77B5A26",
+          "filename": "5ADDE88B-447E-421B-A113-A4B9B77B5A26.heic",
+          "lat": 25.263196666666666,
+          "lon": 55.299591666666664
+        },
+        {
+          "uuid": "75A80C88-884E-4B84-88AE-27E3D15FFB6D",
+          "filename": "75A80C88-884E-4B84-88AE-27E3D15FFB6D.mov",
+          "lat": 25.2652,
+          "lon": 55.3005
+        },
+        {
+          "uuid": "C382DF59-0E78-499C-89C1-58BA2FCD10EC",
+          "filename": "C382DF59-0E78-499C-89C1-58BA2FCD10EC.mov",
+          "lat": 25.2652,
+          "lon": 55.3005
+        },
+        {
+          "uuid": "1ACF3D54-48A8-4FD1-A7B4-32181FD127CB",
+          "filename": "1ACF3D54-48A8-4FD1-A7B4-32181FD127CB.mov",
+          "lat": 25.2647,
+          "lon": 55.3009
+        },
+        {
+          "uuid": "04A12D7A-2425-4DE2-AFE9-E91B7F1282BD",
+          "filename": "04A12D7A-2425-4DE2-AFE9-E91B7F1282BD.mov",
+          "lat": 25.2651,
+          "lon": 55.3005
+        },
+        {
+          "uuid": "8ED1E13D-790C-4223-964C-1D6817727E85",
+          "filename": "8ED1E13D-790C-4223-964C-1D6817727E85.heic",
+          "lat": 25.26218,
+          "lon": 55.296305
+        }
+      ],
+      "place_name": "Dubai"
+    },
+    {
+      "lat": 30.0,
+      "lon": 74.0,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "4F933B1E-7C93-41C7-B923-34131114B20A",
+          "filename": "4F933B1E-7C93-41C7-B923-34131114B20A.heic",
+          "lat": 30.00448055,
+          "lon": 73.965875
+        },
+        {
+          "uuid": "D7C72AA9-4CA0-4C18-AB77-2E9FC7887F30",
+          "filename": "D7C72AA9-4CA0-4C18-AB77-2E9FC7887F30.mov",
+          "lat": 30.0047,
+          "lon": 73.9659
+        },
+        {
+          "uuid": "03A3458E-9572-477F-90B1-8ADB32E32445",
+          "filename": "03A3458E-9572-477F-90B1-8ADB32E32445.heic",
+          "lat": 30.004513883333335,
+          "lon": 73.96589666666667
+        }
+      ],
+      "place_name": "Abohar Tahsil"
+    },
+    {
+      "lat": 43.7,
+      "lon": 7.3,
+      "count": 15,
+      "photos": [
+        {
+          "uuid": "4B24DC0B-F7FA-4ED1-9389-E2253DEA01EE",
+          "filename": "4B24DC0B-F7FA-4ED1-9389-E2253DEA01EE.heic",
+          "lat": 43.69489166666666,
+          "lon": 7.2821
+        },
+        {
+          "uuid": "9BAE7F60-313C-416E-94F6-5ECEDBB04F62",
+          "filename": "9BAE7F60-313C-416E-94F6-5ECEDBB04F62.mov",
+          "lat": 43.6949,
+          "lon": 7.2721
+        },
+        {
+          "uuid": "5B873212-1B2E-486F-89CD-FECA6930B360",
+          "filename": "5B873212-1B2E-486F-89CD-FECA6930B360.heic",
+          "lat": 43.69578,
+          "lon": 7.2744116666666665
+        },
+        {
+          "uuid": "0BBA31BD-7DB4-4A37-839F-404AE10B965F",
+          "filename": "0BBA31BD-7DB4-4A37-839F-404AE10B965F.heic",
+          "lat": 43.696063333333335,
+          "lon": 7.279633333333333
+        },
+        {
+          "uuid": "5C608889-9CF0-4B2E-8707-B6F452111AFB",
+          "filename": "5C608889-9CF0-4B2E-8707-B6F452111AFB.heic",
+          "lat": 43.69594166666667,
+          "lon": 7.276133333333333
+        },
+        {
+          "uuid": "515A4230-154E-4C16-A04D-EFEF6CE0F550",
+          "filename": "515A4230-154E-4C16-A04D-EFEF6CE0F550.mov",
+          "lat": 43.6938,
+          "lon": 7.2792
+        },
+        {
+          "uuid": "2BA0E82F-69C5-4CFB-86ED-EEA8113A093A",
+          "filename": "2BA0E82F-69C5-4CFB-86ED-EEA8113A093A.mov",
+          "lat": 43.6958,
+          "lon": 7.2771
+        },
+        {
+          "uuid": "22796794-54A7-413D-B395-36D443ACBB23",
+          "filename": "22796794-54A7-413D-B395-36D443ACBB23.heic",
+          "lat": 43.69445,
+          "lon": 7.261311666666667
+        },
+        {
+          "uuid": "9A417E23-0C6A-455C-B340-D037135413F7",
+          "filename": "9A417E23-0C6A-455C-B340-D037135413F7.heic",
+          "lat": 43.69488833333333,
+          "lon": 7.28208
+        },
+        {
+          "uuid": "E4D4602F-D850-4D12-B364-3F27D9D906C1",
+          "filename": "E4D4602F-D850-4D12-B364-3F27D9D906C1.heic",
+          "lat": 43.69430833333333,
+          "lon": 7.279461666666666
+        }
+      ],
+      "place_name": "Nice"
+    },
+    {
+      "lat": 43.7,
+      "lon": 7.4,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "147B72A9-557A-475A-AF11-318E9EE4B638",
+          "filename": "147B72A9-557A-475A-AF11-318E9EE4B638.mov",
+          "lat": 43.7279,
+          "lon": 7.3614
+        },
+        {
+          "uuid": "AE2CA5A2-6630-4565-8EC6-0F040F0392DB",
+          "filename": "AE2CA5A2-6630-4565-8EC6-0F040F0392DB.mov",
+          "lat": 43.7275,
+          "lon": 7.362
+        },
+        {
+          "uuid": "A600AA7B-0D29-4D39-BA4D-A62F82958B51",
+          "filename": "A600AA7B-0D29-4D39-BA4D-A62F82958B51.heic",
+          "lat": 43.728245,
+          "lon": 7.362275
+        },
+        {
+          "uuid": "97FCB171-2918-4B98-BBFB-59C19B43E095",
+          "filename": "97FCB171-2918-4B98-BBFB-59C19B43E095.heic",
+          "lat": 43.728455,
+          "lon": 7.360903333333333
+        },
+        {
+          "uuid": "F7ED1AB4-A13C-4BC8-88D3-76DEF7D77F73",
+          "filename": "F7ED1AB4-A13C-4BC8-88D3-76DEF7D77F73.mov",
+          "lat": 43.7283,
+          "lon": 7.3613
+        },
+        {
+          "uuid": "9BA14FFB-2DCC-41A7-8501-839AF2E6430B",
+          "filename": "9BA14FFB-2DCC-41A7-8501-839AF2E6430B.mov",
+          "lat": 43.7283,
+          "lon": 7.3612
+        }
+      ],
+      "place_name": "France"
+    },
+    {
+      "lat": 44.1,
+      "lon": 7.6,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "BA7F5ED4-0963-4234-8AB6-1BB1EEB561B0",
+          "filename": "BA7F5ED4-0963-4234-8AB6-1BB1EEB561B0.mov",
+          "lat": 44.0843,
+          "lon": 7.591
+        },
+        {
+          "uuid": "BDCC23B8-1753-494F-92B5-E8CEF538760D",
+          "filename": "BDCC23B8-1753-494F-92B5-E8CEF538760D.heic",
+          "lat": 44.0623695,
+          "lon": 7.605345
+        },
+        {
+          "uuid": "5405DB7C-0112-49AA-B096-A4EAB8390B03",
+          "filename": "5405DB7C-0112-49AA-B096-A4EAB8390B03.mov",
+          "lat": 44.0855,
+          "lon": 7.5933
+        },
+        {
+          "uuid": "1B3FE7ED-E356-44C8-AFA8-D57F665D39B8",
+          "filename": "1B3FE7ED-E356-44C8-AFA8-D57F665D39B8.mov",
+          "lat": 44.0825,
+          "lon": 7.5935
+        }
+      ],
+      "place_name": "Tende"
+    },
+    {
+      "lat": 43.9,
+      "lon": 7.5,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "187701C8-D6EF-4723-B765-A53D10BDF74D",
+          "filename": "187701C8-D6EF-4723-B765-A53D10BDF74D.mov",
+          "lat": 43.9462,
+          "lon": 7.5100999999999996
+        }
+      ],
+      "place_name": "Breil-sur-Roya"
+    },
+    {
+      "lat": 44.0,
+      "lon": 7.6,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "69D4385A-8D17-44C9-89FA-72898E9DF385",
+          "filename": "69D4385A-8D17-44C9-89FA-72898E9DF385.mov",
+          "lat": 43.9904,
+          "lon": 7.5501000000000005
+        }
+      ],
+      "place_name": "Fontan"
+    },
+    {
+      "lat": 46.6,
+      "lon": 9.8,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "7056DE0A-7A77-4C73-AB6E-113F143641B5",
+          "filename": "7056DE0A-7A77-4C73-AB6E-113F143641B5.mov",
+          "lat": 46.6087,
+          "lon": 9.7631
+        }
+      ],
+      "place_name": "Berg\u00fcn Filisur"
+    },
+    {
+      "lat": 46.7,
+      "lon": 7.7,
+      "count": 8,
+      "photos": [
+        {
+          "uuid": "29DA342A-76B1-41B1-B34A-7446B5846BAE",
+          "filename": "29DA342A-76B1-41B1-B34A-7446B5846BAE.mov",
+          "lat": 46.7266,
+          "lon": 7.6777999999999995
+        },
+        {
+          "uuid": "5CA063D9-2DD4-4348-AFF3-26DBC3BDE6BB",
+          "filename": "5CA063D9-2DD4-4348-AFF3-26DBC3BDE6BB.heic",
+          "lat": 46.71364166666667,
+          "lon": 7.719596666666667
+        },
+        {
+          "uuid": "85EBDC13-D72B-4D0B-83F8-E0C561BF5D22",
+          "filename": "85EBDC13-D72B-4D0B-83F8-E0C561BF5D22.mov",
+          "lat": 46.7144,
+          "lon": 7.7042
+        },
+        {
+          "uuid": "A6E43DDD-9B1B-46A1-90C4-5382A3FB9C4F",
+          "filename": "A6E43DDD-9B1B-46A1-90C4-5382A3FB9C4F.mov",
+          "lat": 46.7275,
+          "lon": 7.6731
+        },
+        {
+          "uuid": "60510FD0-F33C-4967-B876-BD378DF3995E",
+          "filename": "60510FD0-F33C-4967-B876-BD378DF3995E.heic",
+          "lat": 46.70948833333333,
+          "lon": 7.7293
+        },
+        {
+          "uuid": "73469EB8-EF7A-4D23-8A89-B78763DCF74F",
+          "filename": "73469EB8-EF7A-4D23-8A89-B78763DCF74F.mov",
+          "lat": 46.7024,
+          "lon": 7.7359
+        },
+        {
+          "uuid": "751885A9-BCDB-4205-A73E-C2C0D2E9EB92",
+          "filename": "751885A9-BCDB-4205-A73E-C2C0D2E9EB92.heic",
+          "lat": 46.713075,
+          "lon": 7.720871666666667
+        },
+        {
+          "uuid": "A1B52473-EB4D-4FDD-9C56-DE62F9745056",
+          "filename": "A1B52473-EB4D-4FDD-9C56-DE62F9745056.heic",
+          "lat": 46.71438833333333,
+          "lon": 7.703978333333334
+        }
+      ],
+      "place_name": "Lake Thun"
+    },
+    {
+      "lat": 46.6,
+      "lon": 7.9,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "6EA38503-B949-4360-B519-CE5B9EAE2541",
+          "filename": "6EA38503-B949-4360-B519-CE5B9EAE2541.heic",
+          "lat": 46.590175,
+          "lon": 7.908036666666667
+        },
+        {
+          "uuid": "324EF413-9403-489A-B619-CEC64E1C7C33",
+          "filename": "324EF413-9403-489A-B619-CEC64E1C7C33.mov",
+          "lat": 46.5787,
+          "lon": 7.9091000000000005
+        },
+        {
+          "uuid": "25B08F90-9D6D-4B55-B2C2-F0FE27139B1C",
+          "filename": "25B08F90-9D6D-4B55-B2C2-F0FE27139B1C.mov",
+          "lat": 46.5902,
+          "lon": 7.908
+        },
+        {
+          "uuid": "CBCA9B35-F39F-40E5-96E1-47783C679BBB",
+          "filename": "CBCA9B35-F39F-40E5-96E1-47783C679BBB.heic",
+          "lat": 46.59021666666666,
+          "lon": 7.907988333333334
+        }
+      ],
+      "place_name": "Lauterbrunnen"
+    },
+    {
+      "lat": 45.9,
+      "lon": 9.2,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "D2CFFD37-CFDE-4D42-95EF-C6EA7EA5BDD2",
+          "filename": "D2CFFD37-CFDE-4D42-95EF-C6EA7EA5BDD2.heic",
+          "lat": 45.94058666666667,
+          "lon": 9.166402833333333
+        },
+        {
+          "uuid": "7B67B05F-D361-4127-B099-065893480AE2",
+          "filename": "7B67B05F-D361-4127-B099-065893480AE2.heic",
+          "lat": 45.940583333333336,
+          "lon": 9.166411166666666
+        },
+        {
+          "uuid": "A29806E6-DACF-4F47-B565-3330DE17EB66",
+          "filename": "A29806E6-DACF-4F47-B565-3330DE17EB66.heic",
+          "lat": 45.94056333333333,
+          "lon": 9.166427833333334
+        }
+      ],
+      "place_name": "Zelbio"
+    },
+    {
+      "lat": 46.2,
+      "lon": 6.1,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "87201E64-7381-4BB5-BF84-5410379B08DC",
+          "filename": "87201E64-7381-4BB5-BF84-5410379B08DC.heic",
+          "lat": 46.21055333333333,
+          "lon": 6.1431138333333335
+        }
+      ],
+      "place_name": "Vernier"
+    },
+    {
+      "lat": 46.6,
+      "lon": 8.6,
+      "count": 4,
+      "photos": [
+        {
+          "uuid": "B5B88DF4-CDD8-4358-98D3-FE72E2D062A2",
+          "filename": "B5B88DF4-CDD8-4358-98D3-FE72E2D062A2.mov",
+          "lat": 46.6419,
+          "lon": 8.6059
+        },
+        {
+          "uuid": "1DA31CD5-FA7B-4DD8-B2A1-2FA463A8AFAA",
+          "filename": "1DA31CD5-FA7B-4DD8-B2A1-2FA463A8AFAA.mov",
+          "lat": 46.6166,
+          "lon": 8.5552
+        },
+        {
+          "uuid": "A280262F-B625-49BA-80B1-A7C4ECD12734",
+          "filename": "A280262F-B625-49BA-80B1-A7C4ECD12734.mov",
+          "lat": 46.6423,
+          "lon": 8.6083
+        },
+        {
+          "uuid": "EAF34A9B-E32D-48EE-B11E-58E79BFFCFF7",
+          "filename": "EAF34A9B-E32D-48EE-B11E-58E79BFFCFF7.mov",
+          "lat": 46.641,
+          "lon": 8.6154
+        }
+      ],
+      "place_name": "Hospental"
+    },
+    {
+      "lat": 46.6,
+      "lon": 8.5,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "51DA6B61-B6F9-44C1-A530-0E379CF10B1B",
+          "filename": "51DA6B61-B6F9-44C1-A530-0E379CF10B1B.mov",
+          "lat": 46.6152,
+          "lon": 8.5459
+        }
+      ],
+      "place_name": "Realp"
+    },
+    {
+      "lat": 46.0,
+      "lon": 8.9,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "AF2D5591-8381-435C-B2F5-47EBDC055992",
+          "filename": "AF2D5591-8381-435C-B2F5-47EBDC055992.heic",
+          "lat": 46.004983333333335,
+          "lon": 8.947713333333333
+        }
+      ],
+      "place_name": "Agno"
+    },
+    {
+      "lat": 46.2,
+      "lon": 10.2,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "DE8069AE-0787-4C46-9DE0-EA09AE8B7918",
+          "filename": "DE8069AE-0787-4C46-9DE0-EA09AE8B7918.heic",
+          "lat": 46.215691666666665,
+          "lon": 10.167061666666667
+        },
+        {
+          "uuid": "40EE1EE2-3E0E-48E5-84A5-290FE41255E3",
+          "filename": "40EE1EE2-3E0E-48E5-84A5-290FE41255E3.heic",
+          "lat": 46.211175,
+          "lon": 10.161538833333333
+        },
+        {
+          "uuid": "C4C63A0E-0F62-4248-A024-CDAB9E17866B",
+          "filename": "C4C63A0E-0F62-4248-A024-CDAB9E17866B.heic",
+          "lat": 46.21427166666667,
+          "lon": 10.162375
+        }
+      ],
+      "place_name": "Tirano"
+    },
+    {
+      "lat": 46.4,
+      "lon": 6.9,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "569E39BF-FDD5-4EE3-8F20-2B4EABE9AD4F",
+          "filename": "569E39BF-FDD5-4EE3-8F20-2B4EABE9AD4F.mov",
+          "lat": 46.4466,
+          "lon": 6.8766
+        }
+      ],
+      "place_name": "Noville"
+    },
+    {
+      "lat": 52.8,
+      "lon": 0.5,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "AEF76463-6B81-4EDA-A750-06F26C433165",
+          "filename": "AEF76463-6B81-4EDA-A750-06F26C433165.heic",
+          "lat": 52.79702,
+          "lon": 0.5214783333333333
+        },
+        {
+          "uuid": "951E45AF-B740-4404-9179-7493BA28B350",
+          "filename": "951E45AF-B740-4404-9179-7493BA28B350.heic",
+          "lat": 52.796975,
+          "lon": 0.51958
+        },
+        {
+          "uuid": "5468E8E1-3619-4915-8CBC-7ADADD97FE04",
+          "filename": "5468E8E1-3619-4915-8CBC-7ADADD97FE04.heic",
+          "lat": 52.79752166666667,
+          "lon": 0.517625
+        },
+        {
+          "uuid": "20C83C1B-9D4B-43F7-B030-4AF676BA49B5",
+          "filename": "20C83C1B-9D4B-43F7-B030-4AF676BA49B5.heic",
+          "lat": 52.79759166666667,
+          "lon": 0.5176916666666667
+        },
+        {
+          "uuid": "52665E44-D586-4884-AEF2-3707B181D66A",
+          "filename": "52665E44-D586-4884-AEF2-3707B181D66A.heic",
+          "lat": 52.797511666666665,
+          "lon": 0.51763
+        }
+      ],
+      "place_name": "King's Lynn and West Norfolk"
+    },
+    {
+      "lat": 51.9,
+      "lon": -2.0,
+      "count": 6,
+      "photos": [
+        {
+          "uuid": "8EC212B0-F07B-4C9B-88DE-45C773EC1F6E",
+          "filename": "8EC212B0-F07B-4C9B-88DE-45C773EC1F6E.heic",
+          "lat": 51.895455,
+          "lon": -1.9547833333333333
+        },
+        {
+          "uuid": "E7D591C8-9F3C-4393-B3CF-7173C4CCAEF5",
+          "filename": "E7D591C8-9F3C-4393-B3CF-7173C4CCAEF5.heic",
+          "lat": 51.894508333333334,
+          "lon": -1.954205
+        },
+        {
+          "uuid": "5462A799-2A97-4C57-98E2-DE800CBB6C96",
+          "filename": "5462A799-2A97-4C57-98E2-DE800CBB6C96.heic",
+          "lat": 51.899013333333336,
+          "lon": -1.9548666666666668
+        },
+        {
+          "uuid": "D41D64F7-B05F-4F69-A002-073A2617EE8C",
+          "filename": "D41D64F7-B05F-4F69-A002-073A2617EE8C.heic",
+          "lat": 51.89895333333333,
+          "lon": -1.9547833333333333
+        },
+        {
+          "uuid": "E17CCB3A-9A1B-4678-B5F9-560C56E2843A",
+          "filename": "E17CCB3A-9A1B-4678-B5F9-560C56E2843A.heic",
+          "lat": 51.895455,
+          "lon": -1.9548533333333333
+        },
+        {
+          "uuid": "5EBF4792-6C72-4EE5-8852-CF972EAB2690",
+          "filename": "5EBF4792-6C72-4EE5-8852-CF972EAB2690.mov",
+          "lat": 51.8937,
+          "lon": -1.9538
+        }
+      ],
+      "place_name": "Cotswold District"
+    },
+    {
+      "lat": 51.9,
+      "lon": -1.9,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "75ADEDC6-60B3-4524-95E8-E10F80BB9EC3",
+          "filename": "75ADEDC6-60B3-4524-95E8-E10F80BB9EC3.mov",
+          "lat": 51.9047,
+          "lon": -1.9132
+        },
+        {
+          "uuid": "D6D1ADE4-069F-4699-98B7-87D28BC7DFCB",
+          "filename": "D6D1ADE4-069F-4699-98B7-87D28BC7DFCB.mov",
+          "lat": 51.9044,
+          "lon": -1.9129
+        },
+        {
+          "uuid": "92BD803A-185F-442F-9A24-565AFD27C595",
+          "filename": "92BD803A-185F-442F-9A24-565AFD27C595.mov",
+          "lat": 51.9035,
+          "lon": -1.9134
+        },
+        {
+          "uuid": "76393B20-633B-4867-875E-C9595D6DE689",
+          "filename": "76393B20-633B-4867-875E-C9595D6DE689.heic",
+          "lat": 51.893721666666664,
+          "lon": -1.8740133333333335
+        },
+        {
+          "uuid": "C6CA4938-660C-4D7A-8829-C974D57BE035",
+          "filename": "C6CA4938-660C-4D7A-8829-C974D57BE035.mov",
+          "lat": 51.8937,
+          "lon": -1.8738000000000001
+        }
+      ],
+      "place_name": "Tewkesbury"
+    },
+    {
+      "lat": 51.9,
+      "lon": -1.8,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "12F71FE2-01FA-490E-B7DF-34D102C8E0FB",
+          "filename": "12F71FE2-01FA-490E-B7DF-34D102C8E0FB.heic",
+          "lat": 51.886786666666666,
+          "lon": -1.7659083333333334
+        }
+      ],
+      "place_name": "Cotswold District"
+    },
+    {
+      "lat": 50.9,
+      "lon": -0.4,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "A28424DC-0CCF-4ED6-A7DE-FE135A42D06F",
+          "filename": "A28424DC-0CCF-4ED6-A7DE-FE135A42D06F.heic",
+          "lat": 50.90038333333333,
+          "lon": -0.3523116666666667
+        }
+      ],
+      "place_name": "Horsham"
+    },
+    {
+      "lat": 51.7,
+      "lon": 0.1,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "879A06C6-885F-4544-BDE2-353E5D0F2465",
+          "filename": "879A06C6-885F-4544-BDE2-353E5D0F2465.heic",
+          "lat": 51.67187166666667,
+          "lon": 0.099
+        }
+      ],
+      "place_name": "Epping Forest"
+    },
+    {
+      "lat": 51.6,
+      "lon": -0.8,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "122F560A-7B2A-4F49-BC5D-A458BCBAD1B6",
+          "filename": "122F560A-7B2A-4F49-BC5D-A458BCBAD1B6.mov",
+          "lat": 51.5675,
+          "lon": -0.7735
+        },
+        {
+          "uuid": "32179039-249F-466F-83DC-99F08AE15849",
+          "filename": "32179039-249F-466F-83DC-99F08AE15849.heic",
+          "lat": 51.56905,
+          "lon": -0.7740616666666666
+        },
+        {
+          "uuid": "83058CD8-91AC-42A4-8E23-DDD121A6A6B8",
+          "filename": "83058CD8-91AC-42A4-8E23-DDD121A6A6B8.heic",
+          "lat": 51.56905,
+          "lon": -0.7740616666666666
+        },
+        {
+          "uuid": "D93FFF06-4C20-4095-9847-AE03FE54723D",
+          "filename": "D93FFF06-4C20-4095-9847-AE03FE54723D.heic",
+          "lat": 51.56901666666667,
+          "lon": -0.7739333333333334
+        },
+        {
+          "uuid": "B466A899-E062-4470-8E85-2889EB9A3C5E",
+          "filename": "B466A899-E062-4470-8E85-2889EB9A3C5E.mov",
+          "lat": 51.5713,
+          "lon": -0.7759
+        }
+      ],
+      "place_name": "Buckinghamshire"
+    },
+    {
+      "lat": 37.9,
+      "lon": 15.3,
+      "count": 11,
+      "photos": [
+        {
+          "uuid": "102BFC4C-685B-443C-99BD-3FA1EFE496B9",
+          "filename": "102BFC4C-685B-443C-99BD-3FA1EFE496B9.mov",
+          "lat": 37.853,
+          "lon": 15.2889
+        },
+        {
+          "uuid": "346CF13A-0067-4674-84DC-277138533329",
+          "filename": "346CF13A-0067-4674-84DC-277138533329.heic",
+          "lat": 37.852295,
+          "lon": 15.2868
+        },
+        {
+          "uuid": "58E2068C-9CA2-48A0-8159-C3009671A073",
+          "filename": "58E2068C-9CA2-48A0-8159-C3009671A073.mov",
+          "lat": 37.8525,
+          "lon": 15.2893
+        },
+        {
+          "uuid": "A26D3CAA-E0A7-41BA-B14A-6B9C45140E64",
+          "filename": "A26D3CAA-E0A7-41BA-B14A-6B9C45140E64.heic",
+          "lat": 37.85265,
+          "lon": 15.289203333333333
+        },
+        {
+          "uuid": "C6A0DD37-0005-4E5F-BF12-E3BE04E42491",
+          "filename": "C6A0DD37-0005-4E5F-BF12-E3BE04E42491.heic",
+          "lat": 37.854503333333334,
+          "lon": 15.28955
+        },
+        {
+          "uuid": "3E4D30D7-5FF3-43E7-85ED-70A91093574A",
+          "filename": "3E4D30D7-5FF3-43E7-85ED-70A91093574A.heic",
+          "lat": 37.851616666666665,
+          "lon": 15.285628333333333
+        },
+        {
+          "uuid": "0131B6D8-4706-4100-A5FA-D3A5CFB74C6E",
+          "filename": "0131B6D8-4706-4100-A5FA-D3A5CFB74C6E.heic",
+          "lat": 37.852295,
+          "lon": 15.286745
+        },
+        {
+          "uuid": "2C3DE8BB-770A-4F13-B388-EAAA9EB037CC",
+          "filename": "2C3DE8BB-770A-4F13-B388-EAAA9EB037CC.mov",
+          "lat": 37.8527,
+          "lon": 15.2894
+        },
+        {
+          "uuid": "414A32AA-A4A7-4D43-82CD-6DDD818832BF",
+          "filename": "414A32AA-A4A7-4D43-82CD-6DDD818832BF.heic",
+          "lat": 37.852608333333336,
+          "lon": 15.289188333333334
+        },
+        {
+          "uuid": "241A04F3-E391-4D26-96B8-29ED56A403A5",
+          "filename": "241A04F3-E391-4D26-96B8-29ED56A403A5.heic",
+          "lat": 37.854855,
+          "lon": 15.289178333333334
+        }
+      ],
+      "place_name": "Gallodoro"
+    },
+    {
+      "lat": 37.5,
+      "lon": 15.1,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "EE682CA4-E2C3-44A3-91F6-96BC7B83E774",
+          "filename": "EE682CA4-E2C3-44A3-91F6-96BC7B83E774.mov",
+          "lat": 37.5018,
+          "lon": 15.0928
+        },
+        {
+          "uuid": "C08C56DC-194B-4780-B06C-620B0B7A5109",
+          "filename": "C08C56DC-194B-4780-B06C-620B0B7A5109.mov",
+          "lat": 37.5018,
+          "lon": 15.0928
+        },
+        {
+          "uuid": "848E4232-3C0B-4C7B-8DC4-8CE3C0171FC4",
+          "filename": "848E4232-3C0B-4C7B-8DC4-8CE3C0171FC4.mov",
+          "lat": 37.5106,
+          "lon": 15.0843
+        },
+        {
+          "uuid": "87FCEB48-8454-4FC6-A6B8-E705B9290D1C",
+          "filename": "87FCEB48-8454-4FC6-A6B8-E705B9290D1C.mov",
+          "lat": 37.5108,
+          "lon": 15.0841
+        },
+        {
+          "uuid": "C5AA82DF-7AE9-4EAD-A7AF-83A92A6C1954",
+          "filename": "C5AA82DF-7AE9-4EAD-A7AF-83A92A6C1954.mov",
+          "lat": 37.5027,
+          "lon": 15.0874
+        }
+      ],
+      "place_name": "Italy"
+    },
+    {
+      "lat": 38.1,
+      "lon": 13.4,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "845F924A-C1A2-47BD-A53B-7DFD9052F0D2",
+          "filename": "845F924A-C1A2-47BD-A53B-7DFD9052F0D2.mov",
+          "lat": 38.114,
+          "lon": 13.3567
+        },
+        {
+          "uuid": "B0BF9031-0DAE-4B78-90C2-EE3E7CF61EE7",
+          "filename": "B0BF9031-0DAE-4B78-90C2-EE3E7CF61EE7.heic",
+          "lat": 38.117272166666666,
+          "lon": 13.375875
+        },
+        {
+          "uuid": "21B09A10-66BE-494A-BA84-B1FBA39716AD",
+          "filename": "21B09A10-66BE-494A-BA84-B1FBA39716AD.mov",
+          "lat": 38.1172,
+          "lon": 13.3759
+        }
+      ],
+      "place_name": "Palermo"
+    },
+    {
+      "lat": 47.9,
+      "lon": 13.0,
+      "count": 2,
+      "photos": [
+        {
+          "uuid": "B599A47A-5E42-4E0C-A6E8-D4320308B3E5",
+          "filename": "B599A47A-5E42-4E0C-A6E8-D4320308B3E5.heic",
+          "lat": 47.873178333333335,
+          "lon": 13.015611116666667
+        },
+        {
+          "uuid": "02CB90A9-6ABF-49F4-AA6C-E3B10244A0D1",
+          "filename": "02CB90A9-6ABF-49F4-AA6C-E3B10244A0D1.heic",
+          "lat": 47.873688333333334,
+          "lon": 13.015497216666667
+        }
+      ],
+      "place_name": "Anthering"
+    },
+    {
+      "lat": 47.8,
+      "lon": 13.4,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "19123A7E-0871-4836-8323-D9EFB229AAEB",
+          "filename": "19123A7E-0871-4836-8323-D9EFB229AAEB.mov",
+          "lat": 47.7537,
+          "lon": 13.3724
+        }
+      ],
+      "place_name": "Mondsee"
+    },
+    {
+      "lat": 51.5,
+      "lon": -1.0,
+      "count": 5,
+      "photos": [
+        {
+          "uuid": "B62697F0-99E8-4482-9A2C-7A9529D57DC0",
+          "filename": "B62697F0-99E8-4482-9A2C-7A9529D57DC0.heic",
+          "lat": 51.46250333333333,
+          "lon": -1.0086166666666667
+        },
+        {
+          "uuid": "6BB87500-FB38-4894-8402-4C21BE71D12E",
+          "filename": "6BB87500-FB38-4894-8402-4C21BE71D12E.heic",
+          "lat": 51.462605,
+          "lon": -1.0084222166666668
+        },
+        {
+          "uuid": "C8476A04-D530-478A-8B50-4C11C2A17297",
+          "filename": "C8476A04-D530-478A-8B50-4C11C2A17297.heic",
+          "lat": 51.46257,
+          "lon": -1.0084527833333334
+        },
+        {
+          "uuid": "C7818869-5D60-4837-883B-85F5D35E0C15",
+          "filename": "C7818869-5D60-4837-883B-85F5D35E0C15.heic",
+          "lat": 51.454616666666666,
+          "lon": -0.9825633333333333
+        },
+        {
+          "uuid": "F1CED043-EB35-4350-9408-64FF4329B995",
+          "filename": "F1CED043-EB35-4350-9408-64FF4329B995.heic",
+          "lat": 51.457096666666665,
+          "lon": -0.9780283333333333
+        }
+      ],
+      "place_name": "South Oxfordshire"
+    },
+    {
+      "lat": 52.6,
+      "lon": 13.4,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "2BD17577-6EF4-4965-A814-861690868243",
+          "filename": "2BD17577-6EF4-4965-A814-861690868243.heic",
+          "lat": 52.56789666666667,
+          "lon": 13.370813333333333
+        }
+      ],
+      "place_name": "Berlin"
+    },
+    {
+      "lat": 53.4,
+      "lon": 12.5,
+      "count": 3,
+      "photos": [
+        {
+          "uuid": "7B2F953D-E8D1-4439-86DA-92E3DE4B52F2",
+          "filename": "7B2F953D-E8D1-4439-86DA-92E3DE4B52F2.heic",
+          "lat": 53.39833333333333,
+          "lon": 12.482836666666667
+        },
+        {
+          "uuid": "B015537C-C979-4BB3-B234-C7D5D0F71705",
+          "filename": "B015537C-C979-4BB3-B234-C7D5D0F71705.heic",
+          "lat": 53.39922,
+          "lon": 12.476241666666667
+        },
+        {
+          "uuid": "2904276A-0707-49F3-802B-0B03EC2474FD",
+          "filename": "2904276A-0707-49F3-802B-0B03EC2474FD.heic",
+          "lat": 53.39898,
+          "lon": 12.48227
+        }
+      ],
+      "place_name": "Leizen"
+    },
+    {
+      "lat": 52.4,
+      "lon": 13.5,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "D141849E-7B47-44FE-8EBC-14686D02DD55",
+          "filename": "D141849E-7B47-44FE-8EBC-14686D02DD55.heic",
+          "lat": 52.364466666666665,
+          "lon": 13.509103333333334
+        }
+      ],
+      "place_name": "Berlin"
+    },
+    {
+      "lat": 51.4,
+      "lon": -0.9,
+      "count": 1,
+      "photos": [
+        {
+          "uuid": "D5C3EEB1-D02D-4985-816E-03B22617B5F4",
+          "filename": "D5C3EEB1-D02D-4985-816E-03B22617B5F4.heic",
+          "lat": 51.447975,
+          "lon": -0.9042033333333334
+        }
+      ],
+      "place_name": "Borough of Wokingham"
+    },
+    {
+      "lat": 13.8,
+      "lon": 100.5,
+      "count": 1,
+      "photos": [],
+      "place_name": "Bangkok, Thailand"
+    },
+    {
+      "lat": 18.8,
+      "lon": 99.0,
+      "count": 1,
+      "photos": [],
+      "place_name": "Chiang Mai, Thailand"
+    },
+    {
+      "lat": 22.3,
+      "lon": 103.8,
+      "count": 1,
+      "photos": [],
+      "place_name": "Sapa, Vietnam"
+    },
+    {
+      "lat": 20.9,
+      "lon": 107.2,
+      "count": 1,
+      "photos": [],
+      "place_name": "Halong Bay, Vietnam"
+    },
+    {
+      "lat": 21.0,
+      "lon": 105.9,
+      "count": 1,
+      "photos": [],
+      "place_name": "Hanoi, Vietnam"
+    },
+    {
+      "lat": 3.1,
+      "lon": 101.7,
+      "count": 1,
+      "photos": [],
+      "place_name": "Kuala Lumpur, Malaysia"
+    },
+    {
+      "lat": 41.9,
+      "lon": -93.1,
+      "count": 1,
+      "photos": [],
+      "place_name": "Iowa, United States"
+    },
+    {
+      "lat": 41.9,
+      "lon": -87.6,
+      "count": 1,
+      "photos": [],
+      "place_name": "Chicago, United States"
+    },
+    {
+      "lat": 32.8,
+      "lon": -96.8,
+      "count": 1,
+      "photos": [],
+      "place_name": "Dallas, United States"
+    },
+    {
+      "lat": 32.7,
+      "lon": -117.2,
+      "count": 1,
+      "photos": [],
+      "place_name": "San Diego, United States"
+    },
+    {
+      "lat": 39.8,
+      "lon": -86.2,
+      "count": 1,
+      "photos": [],
+      "place_name": "Indiana, United States"
+    },
+    {
+      "lat": 40.7,
+      "lon": -74.0,
+      "count": 1,
+      "photos": [],
+      "place_name": "New York, United States"
+    },
+    {
+      "lat": 23.1,
+      "lon": -82.4,
+      "count": 1,
+      "photos": [],
+      "place_name": "Havana, Cuba"
+    },
+    {
+      "lat": -33.4,
+      "lon": -70.7,
+      "count": 1,
+      "photos": [],
+      "place_name": "Santiago, Chile"
+    },
+    {
+      "lat": -50.0,
+      "lon": -72.3,
+      "count": 1,
+      "photos": [],
+      "place_name": "Patagonia, Chile"
+    },
+    {
+      "lat": -34.6,
+      "lon": -58.4,
+      "count": 1,
+      "photos": [],
+      "place_name": "Buenos Aires, Argentina"
+    },
+    {
+      "lat": -12.0,
+      "lon": -77.0,
+      "count": 1,
+      "photos": [],
+      "place_name": "Lima, Peru"
+    },
+    {
+      "lat": -13.2,
+      "lon": -72.5,
+      "count": 1,
+      "photos": [],
+      "place_name": "Machu Picchu, Peru"
+    },
+    {
+      "lat": 41.0,
+      "lon": 29.0,
+      "count": 1,
+      "photos": [],
+      "place_name": "Istanbul, Turkey"
+    },
+    {
+      "lat": 35.9,
+      "lon": 14.4,
+      "count": 1,
+      "photos": [],
+      "place_name": "Malta, Malta"
+    },
+    {
+      "lat": 40.9,
+      "lon": 14.3,
+      "count": 1,
+      "photos": [],
+      "place_name": "Naples, Italy"
+    },
+    {
+      "lat": 60.4,
+      "lon": 5.3,
+      "count": 1,
+      "photos": [],
+      "place_name": "Bergen, Norway"
+    },
+    {
+      "lat": 42.4,
+      "lon": 18.8,
+      "count": 1,
+      "photos": [],
+      "place_name": "Kotor, Montenegro"
+    },
+    {
+      "lat": 42.7,
+      "lon": 18.1,
+      "count": 1,
+      "photos": [],
+      "place_name": "Dubrovnik, Croatia"
+    },
+    {
+      "lat": 43.3,
+      "lon": 17.8,
+      "count": 1,
+      "photos": [],
+      "place_name": "Mostar, Bosnia and Herzegovina"
+    },
+    {
+      "lat": 43.9,
+      "lon": 18.4,
+      "count": 1,
+      "photos": [],
+      "place_name": "Sarajevo, Bosnia and Herzegovina"
+    },
+    {
+      "lat": 38.7,
+      "lon": -9.1,
+      "count": 1,
+      "photos": [],
+      "place_name": "Lisbon, Portugal"
+    },
+    {
+      "lat": 41.4,
+      "lon": 2.2,
+      "count": 1,
+      "photos": [],
+      "place_name": "Barcelona, Spain"
+    },
+    {
+      "lat": 59.3,
+      "lon": 18.1,
+      "count": 1,
+      "photos": [],
+      "place_name": "Stockholm, Sweden"
+    },
+    {
+      "lat": 19.4,
+      "lon": -99.1,
+      "count": 1,
+      "photos": [],
+      "place_name": "Mexico City, Mexico"
+    },
+    {
+      "lat": 19.0,
+      "lon": -98.2,
+      "count": 1,
+      "photos": [],
+      "place_name": "Puebla, Mexico"
+    },
+    {
+      "lat": 53.3,
+      "lon": -6.3,
+      "count": 1,
+      "photos": [],
+      "place_name": "Dublin, Ireland"
+    },
+    {
+      "lat": 43.1,
+      "lon": -79.1,
+      "count": 1,
+      "photos": [],
+      "place_name": "Niagara Falls, Canada"
+    },
+    {
+      "lat": 38.0,
+      "lon": 23.7,
+      "count": 1,
+      "photos": [],
+      "place_name": "Athens, Greece"
+    },
+    {
+      "lat": 52.2,
+      "lon": 21.0,
+      "count": 1,
+      "photos": [],
+      "place_name": "Warsaw, Poland"
+    },
+    {
+      "lat": 47.2,
+      "lon": 9.5,
+      "count": 1,
+      "photos": [],
+      "place_name": "Vaduz, Liechtenstein"
+    },
+    {
+      "lat": 41.9,
+      "lon": 12.4,
+      "count": 1,
+      "photos": [],
+      "place_name": "Vatican City, Vatican City"
+    }
+  ]
+}

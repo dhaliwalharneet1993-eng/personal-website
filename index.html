@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harneet - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS for interactive maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin=""/>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Harneet</a>
+            <ul class="nav-menu">
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#travel" class="nav-link">Travel</a></li>
+                <li><a href="#books" class="nav-link">Books</a></li>
+                <li><a href="#podcasts" class="nav-link">Podcasts</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <img src="profile-photo.jpg" alt="Harneet Dhaliwal" class="profile-photo">
+            <h1>Hello, I'm <span class="highlight">Harneet Dhaliwal</span></h1>
+            <p class="hero-subtitle">VC & Startups | Politics, History & Economics | Theology & Classics | Travel</p>
+            <p class="hero-description">I'm passionate about startups, technology and venture capital, with a background spanning strategy consulting, finance, VC and startup operations. I'm fascinated by the intersection of business, tech, politics, theology and history—topics that shape my reading and podcasts. At heart, I'm an operator: versatile, hands-on, and love to get things done.</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="projects" id="work">
+        <div class="container">
+            <h2 class="section-title">Work Experience 💼</h2>
+            <p class="section-subtitle">Click on any role to see detailed responsibilities</p>
+            <div class="projects-grid">
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=moonpay.com&sz=128" alt="Iron/Moonpay" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=Iron'">
+                        <div class="work-title">
+                            <h3>Iron (by Moonpay)</h3>
+                            <p class="role">Operations Manager</p>
+                            <p class="duration">Jul 2025 - Present | London & Berlin</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for budgeting, accounting, invoicing and partner finance operations, including monthly revenue calculation and reporting to leadership</li>
+                            <li>Led product operations: partner contracts and vendor benchmarking for cost-control and efficiency</li>
+                            <li>Designed and optimised customer/partner onboarding journey, mapping end-to-end processes, defining ownership and standardising documentation</li>
+                            <li>Supported people operations: defined hiring strategy, scoped roles, drafted job descriptions, sourced candidates and organised company offsites, workshops and team events</li>
+                            <li>Supported customer operations: proactively monitored key issues such as transaction times and KYC/KYB performance</li>
+                            <li>Contributed to regulatory readiness by supporting VASP to CASP license migration and ensuring FinProm compliance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <div class="company-logo-text">CF</div>
+                        <div class="work-title">
+                            <h3>Crumbs Food Co.</h3>
+                            <p class="role">Contractor (Fixed Term)</p>
+                            <p class="duration">Apr - Jul 2025 | Reading</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for leading the end-to-end migration of data from a legacy vertical SaaS platform to a new system, ensuring data accuracy, consistency, and proper measurement across both platforms</li>
+                            <li>Acting as the primary liaison with the account manager at Schoolgrid (new verticalized SaaS), managing feature alignment with Crumbs' needs, providing structured feedback, and scoping changes or additions to the tool as required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=numan.com&sz=128" alt="Numan" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=Numan'">
+                        <div class="work-title">
+                            <h3>Numan</h3>
+                            <p class="role">Senior Strategy Manager & Chief of Staff to COO</p>
+                            <p class="duration">Apr - Dec 2022 | London</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for identifying, assessing, and evaluating international expansion opportunities</li>
+                            <li>Responsible for identifying, assessing, and evaluating new product categories for launch</li>
+                            <li>Responsible for getting buy-in and implementation of OKRs across the business</li>
+                            <li>Responsible for leading customer research on brand perceptions in international markets</li>
+                            <li>Responsible for creating materials for the Board, external partners, and investors</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=bain.com&sz=128" alt="Bain & Company" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=Bain'">
+                        <div class="work-title">
+                            <h3>Bain & Company</h3>
+                            <p class="role">Associate Consultant (Intern)</p>
+                            <p class="duration">Jan - Mar 2022 | Copenhagen</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Part of the Private Equity Group (PEG) responsible for carrying out Commercial and Vendor due diligence</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=creandum.com&sz=128" alt="CREANDUM" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=VC'">
+                        <div class="work-title">
+                            <h3>CREANDUM</h3>
+                            <p class="role">Investment Team (Seed & Series A)</p>
+                            <p class="duration">Aug - Dec 2021 | Berlin & Stockholm</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for carrying out market and competitive due diligence on potential investments as part of the Seed and Series A investment team</li>
+                            <li>Responsible for carrying and participating in founders call to assess investment potential of startups</li>
+                            <li>Responsible for supporting portfolio companies in fundraising activities and analysis</li>
+                            <li>Responsible for carrying out analysis and research for thought leadership content (blogs, reports etc.)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=picuscap.com&sz=128" alt="Picus Capital" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=PC'">
+                        <div class="work-title">
+                            <h3>Picus Capital</h3>
+                            <p class="role">Investment Team (Pre-seed)</p>
+                            <p class="duration">May - Jul 2021 | Munich</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for carrying out ideation (including market sizing, competitor due diligence etc.) on several sectors such as social commerce and chat commerce in Asia, LATAM and Europe</li>
+                            <li>Responsible for supporting portfolio companies - sourcing potential co-founders, customer and supplier development partners</li>
+                            <li>Designing mock-ups, newsletters by using tools such as Figma, Mailchimp etc. in order to co-create an ideal MVP for customer development partnerships</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=traderepublic.com&sz=128" alt="Trade Republic" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=TR'">
+                        <div class="work-title">
+                            <h3>Trade Republic</h3>
+                            <p class="role">Accounting & Finance Intern</p>
+                            <p class="duration">Feb - Apr 2021 | Berlin</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for documenting and visualising the Accounting process for internal and external stakeholders; specifically, for those who do not have a finance background</li>
+                            <li>Responsible for improving accounting processes; for example, creating dashboards and reports in Tableau that were previously created in Excel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=kpmg.com&sz=128" alt="KPMG" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=KPMG'">
+                        <div class="work-title">
+                            <h3>KPMG</h3>
+                            <p class="role">Strategy Consultant</p>
+                            <p class="duration">2016 - 2019 (3 years) | London</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Responsible for gathering quantitative and qualitative research, analysing data, driving meaningful insights, and assessing its implication for the client's goal of increasing revenue by £5m in the next 3 years on a growth strategy project</li>
+                            <li>Analysed quality of service delivered by a third-party contractor to the client, a major player in the defence industry; used Power BI to analyse and visually display performance data</li>
+                            <li>Fully responsible for carrying out interviews with industry experts across Private Banking, Discretionary Fund Management, and Independent Financial advisory in order to gather meaningful insights for a Thought Leadership report on passive and index investing for a large player in the asset management industry</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="toggleWorkDetails(this)">
+                    <div class="work-header">
+                        <img src="https://www.google.com/s2/favicons?domain=ibm.com&sz=128" alt="IBM" class="company-logo" onerror="this.src='https://via.placeholder.com/80/7a7461/ffffff?text=IBM'">
+                        <div class="work-title">
+                            <h3>IBM</h3>
+                            <p class="role">Project Management & Operations Intern</p>
+                            <p class="duration">2014 - 2015 (1 year) | Warwick</p>
+                        </div>
+                    </div>
+                    <div class="work-details">
+                        <ul>
+                            <li>Successfully hosted Project Management calls in order to assess the overall health of the projects; discussed the risks faced, milestones achieved, and opportunities capitalised by project managers</li>
+                            <li>Improved processes in my department by creating employee utilisation reports, gathering data on employee skills and performing gap analysis by comparing current skill level to desired skill level</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Section -->
+    <section class="about" id="travel">
+        <div class="container">
+            <h2 class="section-title">My Travel Map 🌍</h2>
+            <p class="section-subtitle" style="margin-top: -30px; margin-bottom: 30px; text-align: center; color: var(--text-light); font-style: italic;">
+                44 countries | 170 cities
+            </p>
+            <div id="travel-map"></div>
+            <div id="map-stats" style="margin-top: 20px; text-align: center; color: var(--text-light); font-size: 0.9rem;">
+                Click on any cluster or marker to explore the locations
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section class="skills" id="books">
+        <div class="container">
+            <h2 class="section-title">Books I've Read</h2>
+
+            <!-- Classics -->
+            <h3 class="book-category">Classics</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780143058144-L.jpg" alt="Crime and Punishment" class="book-cover">
+                    <h4>Crime and Punishment</h4>
+                    <p class="book-author">Fyodor Dostoevsky</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780374528379-L.jpg" alt="The Brothers Karamazov" class="book-cover">
+                    <h4>The Brothers Karamazov</h4>
+                    <p class="book-author">Fyodor Dostoevsky</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780307266934-L.jpg" alt="War and Peace" class="book-cover">
+                    <h4>War and Peace</h4>
+                    <p class="book-author">Leo Tolstoy</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780143035008-L.jpg" alt="Anna Karenina" class="book-cover">
+                    <h4>Anna Karenina</h4>
+                    <p class="book-author">Leo Tolstoy</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780307951335-L.jpg" alt="The Death of Ivan Ilyich" class="book-cover">
+                    <h4>The Death of Ivan Ilyich</h4>
+                    <p class="book-author">Leo Tolstoy</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780679410034-L.jpg" alt="The Master and Margarita" class="book-cover">
+                    <h4>The Master and Margarita</h4>
+                    <p class="book-author">Mikhail Bulgakov</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780142437209-L.jpg" alt="Jane Eyre" class="book-cover">
+                    <h4>Jane Eyre</h4>
+                    <p class="book-author">Charlotte Brontë</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg" alt="Wuthering Heights" class="book-cover">
+                    <h4>Wuthering Heights</h4>
+                    <p class="book-author">Emily Brontë</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780140434743-L.jpg" alt="The Tenant of Wildfell Hall" class="book-cover">
+                    <h4>The Tenant of Wildfell Hall</h4>
+                    <p class="book-author">Anne Brontë</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780140432534-L.jpg" alt="The Professor" class="book-cover">
+                    <h4>The Professor</h4>
+                    <p class="book-author">Charlotte Brontë</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780679783268-L.jpg" alt="Pride and Prejudice" class="book-cover">
+                    <h4>Pride and Prejudice</h4>
+                    <p class="book-author">Jane Austen</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780141439587-L.jpg" alt="Emma" class="book-cover">
+                    <h4>Emma</h4>
+                    <p class="book-author">Jane Austen</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780141196893-L.jpg" alt="Middlemarch" class="book-cover">
+                    <h4>Middlemarch</h4>
+                    <p class="book-author">George Eliot</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780147514011-L.jpg" alt="Little Women" class="book-cover">
+                    <h4>Little Women</h4>
+                    <p class="book-author">Louisa May Alcott</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780684830421-L.jpg" alt="The Great Gatsby" class="book-cover">
+                    <h4>The Great Gatsby</h4>
+                    <p class="book-author">F. Scott Fitzgerald</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780060935467-L.jpg" alt="To Kill a Mockingbird" class="book-cover">
+                    <h4>To Kill a Mockingbird</h4>
+                    <p class="book-author">Harper Lee</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780062409850-L.jpg" alt="Go Set a Watchman" class="book-cover">
+                    <h4>Go Set a Watchman</h4>
+                    <p class="book-author">Harper Lee</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781451635621-L.jpg" alt="Gone with the Wind" class="book-cover">
+                    <h4>Gone with the Wind</h4>
+                    <p class="book-author">Margaret Mitchell</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780345514400-L.jpg" alt="I Know Why the Caged Bird Sings" class="book-cover">
+                    <h4>I Know Why the Caged Bird Sings</h4>
+                    <p class="book-author">Maya Angelou</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780156028356-L.jpg" alt="The Color Purple" class="book-cover">
+                    <h4>The Color Purple</h4>
+                    <p class="book-author">Alice Walker</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg" alt="The Count of Monte Cristo" class="book-cover">
+                    <h4>The Count of Monte Cristo</h4>
+                    <p class="book-author">Alexandre Dumas</p>
+                </div>
+            </div>
+
+            <!-- Dystopian Fiction -->
+            <h3 class="book-category">Dystopian Fiction</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984" class="book-cover">
+                    <h4>1984</h4>
+                    <p class="book-author">George Orwell</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780452284241-L.jpg" alt="Animal Farm" class="book-cover">
+                    <h4>Animal Farm</h4>
+                    <p class="book-author">George Orwell</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780060850524-L.jpg" alt="Brave New World" class="book-cover">
+                    <h4>Brave New World</h4>
+                    <p class="book-author">Aldous Huxley</p>
+                </div>
+            </div>
+
+            <!-- Political Philosophy, Economics & History -->
+            <h3 class="book-category">Political Philosophy, Economics & History</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780465093502-L.jpg" alt="Dominion" class="book-cover">
+                    <h4>Dominion</h4>
+                    <p class="book-author">Tom Holland</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781472958013-L.jpg" alt="The Madness of Crowds" class="book-cover">
+                    <h4>The Madness of Crowds</h4>
+                    <p class="book-author">Douglas Murray</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780226320618-L.jpg" alt="The Road to Serfdom" class="book-cover">
+                    <h4>The Road to Serfdom</h4>
+                    <p class="book-author">Friedrich Hayek</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780465058716-L.jpg" alt="Intellectuals and Race" class="book-cover">
+                    <h4>Intellectuals and Race</h4>
+                    <p class="book-author">Thomas Sowell</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780140449150-L.jpg" alt="The Prince" class="book-cover">
+                    <h4>The Prince</h4>
+                    <p class="book-author">Niccolò Machiavelli</p>
+                </div>
+            </div>
+
+            <!-- Business & Management -->
+            <h3 class="book-category">Business & Management</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781984879950-L.jpg" alt="The Power Law" class="book-cover">
+                    <h4>The Power Law</h4>
+                    <p class="book-author">Sebastian Mallaby</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781501197260-L.jpg" alt="The Founders" class="book-cover">
+                    <h4>The Founders</h4>
+                    <p class="book-author">Jimmy Soni</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780804139298-L.jpg" alt="Zero to One" class="book-cover">
+                    <h4>Zero to One</h4>
+                    <p class="book-author">Peter Thiel</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780062273208-L.jpg" alt="The Hard Thing About Hard Things" class="book-cover">
+                    <h4>The Hard Thing About Hard Things</h4>
+                    <p class="book-author">Ben Horowitz</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780525536222-L.jpg" alt="Measure What Matters" class="book-cover">
+                    <h4>Measure What Matters</h4>
+                    <p class="book-author">John Doerr</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780679762881-L.jpg" alt="High Output Management" class="book-cover">
+                    <h4>High Output Management</h4>
+                    <p class="book-author">Andy Grove</p>
+                </div>
+            </div>
+
+            <!-- War & Holocaust Literature -->
+            <h3 class="book-category">War & Holocaust Literature</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780099387916-L.jpg" alt="Birdsong" class="book-cover">
+                    <h4>Birdsong</h4>
+                    <p class="book-author">Sebastian Faulks</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780553296983-L.jpg" alt="The Diary of a Young Girl" class="book-cover">
+                    <h4>The Diary of a Young Girl</h4>
+                    <p class="book-author">Anne Frank</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780807014295-L.jpg" alt="Man's Search for Meaning" class="book-cover">
+                    <h4>Man's Search for Meaning</h4>
+                    <p class="book-author">Viktor Frankl</p>
+                </div>
+            </div>
+
+            <!-- Middle Eastern Fiction -->
+            <h3 class="book-category">Middle Eastern Fiction</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781594631931-L.jpg" alt="The Kite Runner" class="book-cover">
+                    <h4>The Kite Runner</h4>
+                    <p class="book-author">Khaled Hosseini</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781594489501-L.jpg" alt="A Thousand Splendid Suns" class="book-cover">
+                    <h4>A Thousand Splendid Suns</h4>
+                    <p class="book-author">Khaled Hosseini</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780062440563-L.jpg" alt="The Breadwinner" class="book-cover">
+                    <h4>A Coffee Shop in Kabul</h4>
+                    <p class="book-author">Deborah Rodriguez</p>
+                </div>
+            </div>
+
+            <!-- Young Adult Fiction -->
+            <h3 class="book-category">Young Adult Fiction</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780316015844-L.jpg" alt="Twilight" class="book-cover">
+                    <h4>Twilight Series</h4>
+                    <p class="book-author">Stephenie Meyer</p>
+                </div>
+            </div>
+
+            <!-- Theology & Religion -->
+            <h3 class="book-category">Theology & Religion</h3>
+            <div class="books-grid">
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780310449041-L.jpg" alt="The Bible" class="book-cover">
+                    <h4>The Bible</h4>
+                    <p class="book-author">Various Authors</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780310214090-L.jpg" alt="A Shepherd Looks at Psalm 23" class="book-cover">
+                    <h4>A Shepherd Looks at Psalm 23</h4>
+                    <p class="book-author">W. Phillip Keller</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9780842318426-L.jpg" alt="Hinds' Feet on High Places" class="book-cover">
+                    <h4>Hinds' Feet on High Places</h4>
+                    <p class="book-author">Hannah Hurnard</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://m.media-amazon.com/images/I/71KI4zGEjuL._SY466_.jpg" alt="The God of Tech" class="book-cover">
+                    <h4>The God of Tech</h4>
+                    <p class="book-author">Ryan Collins</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://covers.openlibrary.org/b/isbn/9781894400664-L.jpg" alt="Gospel Culture" class="book-cover">
+                    <h4>Gospel Culture</h4>
+                    <p class="book-author">Joseph Boot</p>
+                </div>
+                <div class="book-card">
+                    <img src="https://m.media-amazon.com/images/I/71y5q9z5NiL._SY466_.jpg" alt="Faith Driven Investor" class="book-cover">
+                    <h4>Faith Driven Investor</h4>
+                    <p class="book-author">Henry Kaestner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Podcasts Section -->
+    <section class="skills" id="podcasts">
+        <div class="container">
+            <h2 class="section-title">Favorite Podcasts</h2>
+
+            <div class="books-grid">
+    
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>ALL-IN</div>
+                    <h4>All-In Podcast</h4>
+                    <p class="book-author">The Besties</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>LEX</div>
+                    <h4>Lex Fridman Podcast</h4>
+                    <p class="book-author">Lex Fridman</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>JRE</div>
+                    <h4>Joe Rogan Experience</h4>
+                    <p class="book-author">Joe Rogan</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>TRIG</div>
+                    <h4>Triggernometry</h4>
+                    <p class="book-author">Francis Foster & Konstantin Kisin</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>WM</div>
+                    <h4>Winston Marshall</h4>
+                    <p class="book-author">Winston Marshall</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>RIH</div>
+                    <h4>The Rest Is History</h4>
+                    <p class="book-author">Tom Holland & Dominic Sandbrook</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>JP</div>
+                    <h4>Jordan Peterson Podcast</h4>
+                    <p class="book-author">Dr. Jordan B. Peterson</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>JO</div>
+                    <h4>James Orr</h4>
+                    <p class="book-author">James Orr</p>
+                </div>
+                <div class="book-card">
+                    <div class="podcast-cover">🎙️<br>ABS</div>
+                    <h4>Relatable</h4>
+                    <p class="book-author">Allie Beth Stuckey</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-intro">
+                    I'm always open to discussing new projects, creative ideas, or opportunities.
+                </p>
+                <div class="contact-methods">
+                    <a href="mailto:harneet_d@hotmail.co.uk" class="contact-method">
+                        <span class="contact-icon">📧</span>
+                        <span>harneet_d@hotmail.co.uk</span>
+                    </a>
+                    <a href="tel:+447555183919" class="contact-method">
+                        <span class="contact-icon">📱</span>
+                        <span>+44 7555 183919</span>
+                    </a>
+                    <a href="https://linkedin.com/in/harneetdhaliwal" class="contact-method" target="_blank">
+                        <span class="contact-icon">💼</span>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Harneet. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>
